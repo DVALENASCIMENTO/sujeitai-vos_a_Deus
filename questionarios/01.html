@@ -1,0 +1,1230 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Avaliação Bíblica — Sujeitar-se a Deus | Ministério Atalaia</title>
+
+<style>
+:root {
+    --azul: #061f39;
+    --azul-claro: #102f4e;
+    --dourado: #c9a45c;
+    --creme: #f7f2e8;
+    --texto: #263445;
+    --verde: #237a4b;
+    --vermelho: #a83232;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #edf0f3;
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: var(--azul);
+    color: white;
+    text-align: center;
+    padding: 42px 20px;
+    border-bottom: 5px solid var(--dourado);
+}
+
+header .ministerio {
+    color: var(--dourado);
+    font-family: Georgia, serif;
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 5vw, 38px);
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+header h2 {
+    font-size: 17px;
+    font-weight: normal;
+    margin: 10px 0 0;
+    color: #e5e5e5;
+}
+
+header p {
+    color: #d4dce5;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+.container {
+    width: min(920px, 94%);
+    margin: 35px auto;
+}
+
+.introducao,
+.questao,
+.resultado {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 14px rgba(0,0,0,.06);
+}
+
+.introducao h3 {
+    color: var(--azul);
+    font-family: Georgia, serif;
+    margin-top: 0;
+}
+
+.referencia {
+    background: var(--creme);
+    border-left: 4px solid var(--dourado);
+    padding: 15px;
+    margin-top: 15px;
+    font-family: Georgia, serif;
+}
+
+.progresso-area {
+    margin: 25px 0;
+}
+
+.progresso-texto {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.progresso {
+    height: 9px;
+    background: #dce2e8;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progresso-barra {
+    height: 100%;
+    width: 0;
+    background: var(--dourado);
+    transition: width .3s;
+}
+
+.questao {
+    border-left: 4px solid var(--dourado);
+}
+
+.questao h3 {
+    color: var(--azul);
+    font-size: 17px;
+    margin: 0 0 15px;
+}
+
+.alternativa {
+    display: flex;
+    gap: 11px;
+    align-items: flex-start;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #e1e5e9;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.alternativa:hover {
+    background: #f7f5ef;
+    border-color: var(--dourado);
+}
+
+.alternativa input {
+    margin-top: 5px;
+    accent-color: var(--azul);
+}
+
+.alternativa.correta {
+    background: #e5f5eb;
+    border-color: var(--verde);
+}
+
+.alternativa.incorreta {
+    background: #fbeaea;
+    border-color: var(--vermelho);
+}
+
+button {
+    border: none;
+    border-radius: 6px;
+    padding: 14px 23px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .2s;
+}
+
+button:hover {
+    opacity: .9;
+    transform: translateY(-1px);
+}
+
+.botao-principal {
+    background: var(--azul);
+    color: white;
+    border: 1px solid var(--dourado);
+}
+
+.botao-secundario {
+    background: var(--dourado);
+    color: var(--azul);
+}
+
+.botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.resultado {
+    display: none;
+    text-align: center;
+    border-top: 5px solid var(--dourado);
+}
+
+.resultado h2 {
+    color: var(--azul);
+    font-family: Georgia, serif;
+}
+
+.nota {
+    font-size: 42px;
+    font-weight: bold;
+    color: var(--azul);
+    margin: 10px;
+}
+
+.status {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.aprovado {
+    color: var(--verde);
+}
+
+.reprovado {
+    color: var(--vermelho);
+}
+
+.nome-area {
+    text-align: left;
+    margin: 25px 0;
+}
+
+.nome-area label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.nome-area input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccd3da;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.certificado {
+    display: none;
+    margin: 35px auto;
+    background: var(--creme);
+    padding: 15px;
+    color: var(--azul);
+}
+
+.certificado-moldura {
+    border: 7px double var(--dourado);
+    padding: 35px 45px;
+    text-align: center;
+    position: relative;
+    background:
+        radial-gradient(circle at center, #fffdf7 0%, #f7f0df 100%);
+    outline: 1px solid var(--dourado);
+    outline-offset: -16px;
+}
+
+.certificado-topo {
+    color: var(--dourado);
+    font-family: Georgia, serif;
+    font-size: 15px;
+    letter-spacing: 5px;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.certificado h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 4vw, 39px);
+    letter-spacing: 2px;
+    margin: 20px 0 5px;
+    color: var(--azul);
+}
+
+.linha-dourada {
+    width: 150px;
+    height: 2px;
+    background: var(--dourado);
+    margin: 18px auto 25px;
+}
+
+.certificado-intro {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+.nome-certificado {
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 4vw, 34px);
+    font-weight: bold;
+    color: var(--azul);
+    border-bottom: 1px solid var(--dourado);
+    padding: 12px 5px;
+    margin: 20px auto;
+    max-width: 700px;
+    overflow-wrap: anywhere;
+}
+
+.texto-certificado {
+    max-width: 750px;
+    margin: 20px auto;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.resultado-certificado {
+    margin: 22px auto;
+    padding: 12px;
+    border-top: 1px solid var(--dourado);
+    border-bottom: 1px solid var(--dourado);
+    max-width: 450px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.versiculo-certificado {
+    max-width: 650px;
+    margin: 25px auto;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    color: var(--azul);
+}
+
+.versiculo-certificado small {
+    display: block;
+    font-size: 13px;
+    font-style: normal;
+    margin-top: 8px;
+}
+
+.assinatura {
+    margin: 35px auto 10px;
+    width: 260px;
+    border-top: 1px solid var(--azul);
+    padding-top: 8px;
+    font-size: 13px;
+}
+
+.assinatura strong {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: var(--azul);
+}
+
+.rodape-certificado {
+    color: var(--dourado);
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin: 25px 0 10px;
+}
+
+footer {
+    background: var(--azul);
+    color: #dbe2e9;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+    border-top: 4px solid var(--dourado);
+}
+
+footer strong {
+    color: var(--dourado);
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+}
+
+@media(max-width:600px) {
+    .introducao,
+    .questao,
+    .resultado {
+        padding: 18px;
+    }
+
+    .certificado-moldura {
+        padding: 28px 22px;
+        outline-offset: -10px;
+    }
+
+    .texto-certificado {
+        font-size: 13px;
+    }
+
+    .certificado-topo {
+        letter-spacing: 3px;
+    }
+}
+
+@media print {
+    @page {
+        size: A4 landscape;
+        margin: 8mm;
+    }
+
+    body {
+        background: white;
+    }
+
+    body * {
+        visibility: hidden !important;
+    }
+
+    #certificado,
+    #certificado * {
+        visibility: visible !important;
+    }
+
+    #certificado {
+        display: block !important;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        background: white;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .certificado-moldura {
+        min-height: 185mm;
+        padding: 25px 50px;
+        break-inside: avoid;
+    }
+
+    .certificado h1 {
+        font-size: 34px;
+    }
+
+    .nome-certificado {
+        font-size: 30px;
+    }
+
+    .texto-certificado {
+        font-size: 14px;
+    }
+
+    .botoes,
+    header,
+    footer,
+    .container {
+        display: none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="ministerio">MINISTÉRIO ATALAIA</div>
+
+    <h1>AVALIAÇÃO BÍBLICA</h1>
+
+    <h2>Sujeitar-se a Deus — A submissão de Jesus no Getsêmani</h2>
+
+    <p>Estudo bíblico fundamentado nas Escrituras Sagradas</p>
+</header>
+
+<main class="container">
+
+<section class="introducao">
+
+    <h3>Orientações da avaliação</h3>
+
+    <p>
+        Esta avaliação tem como objetivo verificar a compreensão dos
+        ensinamentos bíblicos apresentados no estudo
+        <strong>“Sujeitar-se a Deus — A submissão de Jesus no Getsêmani”</strong>.
+    </p>
+
+    <p>
+        Leia atentamente cada questão e selecione apenas uma alternativa.
+        A avaliação contém 40 questões de múltipla escolha.
+    </p>
+
+    <div class="referencia">
+        <strong>Versículo-chave — Lucas 22:42 (ARC)</strong>
+        <p>
+            “Dizendo: Pai, se queres, passa de mim este cálice;
+            todavia, não se faça a minha vontade, mas a tua.”
+        </p>
+    </div>
+
+    <p>
+        <strong>Critério de aprovação:</strong> obter mais de 70% de
+        aproveitamento. É necessário acertar pelo menos 29 questões.
+    </p>
+
+</section>
+
+<div class="progresso-area">
+    <div class="progresso-texto">
+        <span>Progresso da avaliação</span>
+        <strong id="progressoTexto">0 de 40 respondidas</strong>
+    </div>
+
+    <div class="progresso">
+        <div class="progresso-barra" id="progressoBarra"></div>
+    </div>
+</div>
+
+<form id="formulario">
+
+<div id="questoes"></div>
+
+<div class="botoes">
+    <button type="button" class="botao-principal" onclick="corrigirAvaliacao()">
+        Finalizar avaliação
+    </button>
+
+    <button type="reset" class="botao-secundario" onclick="reiniciarAvaliacao()">
+        Refazer avaliação
+    </button>
+</div>
+
+</form>
+
+<section class="resultado" id="resultado">
+
+    <h2>Resultado da avaliação</h2>
+
+    <div class="nota" id="nota"></div>
+
+    <p id="acertos"></p>
+
+    <p class="status" id="status"></p>
+
+    <div id="areaCertificado" style="display:none;">
+
+        <div class="nome-area">
+            <label for="nomeParticipante">Nome completo do participante:</label>
+
+            <input
+                type="text"
+                id="nomeParticipante"
+                maxlength="100"
+                placeholder="Digite seu nome completo"
+                autocomplete="name"
+            >
+        </div>
+
+        <div class="botoes">
+            <button type="button" class="botao-principal" onclick="emitirCertificado()">
+                Gerar certificado
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="certificado" id="certificado">
+
+    <div class="certificado-moldura">
+
+        <div class="certificado-topo">
+            MINISTÉRIO ATALAIA
+        </div>
+
+        <h1>CERTIFICADO</h1>
+
+        <div style="
+            font-family:Georgia,serif;
+            font-size:17px;
+            letter-spacing:3px;
+            color:#9b793d;
+        ">
+            DE CONCLUSÃO E APROVEITAMENTO
+        </div>
+
+        <div class="linha-dourada"></div>
+
+        <p class="certificado-intro">
+            O MINISTÉRIO ATALAIA certifica, para os devidos fins, que
+        </p>
+
+        <div class="nome-certificado" id="nomeNoCertificado">
+            NOME DO PARTICIPANTE
+        </div>
+
+        <div class="texto-certificado">
+
+            concluiu satisfatoriamente a avaliação bíblica referente ao estudo
+            <strong>“Sujeitar-se a Deus — A submissão de Jesus no Getsêmani”</strong>,
+            demonstrando aproveitamento no conhecimento das Escrituras Sagradas
+            e compreensão dos princípios bíblicos relacionados à obediência,
+            à oração, à vigilância espiritual e à submissão à vontade de Deus.
+
+            <br><br>
+
+            Esta certificação representa a conclusão da atividade de avaliação
+            e o compromisso com o aprendizado e a prática dos ensinamentos
+            da Palavra de Deus.
+
+        </div>
+
+        <div class="resultado-certificado">
+            Aproveitamento: <span id="percentualCertificado"></span>
+            <br>
+            <span id="acertosCertificado"></span>
+        </div>
+
+        <div class="versiculo-certificado">
+            “Todavia, não se faça a minha vontade, mas a tua.”
+            <small>Lucas 22:42 — ARC</small>
+        </div>
+
+        <div class="assinatura">
+            <strong>MINISTÉRIO ATALAIA</strong>
+            Ensino e Formação Bíblica
+        </div>
+
+        <div class="rodape-certificado">
+            PROCLAMANDO A VERDADE. FORMANDO DISCÍPULOS.
+        </div>
+
+        <div style="font-size:12px; margin-top:12px;">
+            Emitido em <span id="dataCertificado"></span>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="botoes" id="botoesCertificado" style="display:none;">
+
+    <button class="botao-principal" onclick="imprimirCertificado()">
+        Imprimir / Salvar em PDF
+    </button>
+
+    <button class="botao-secundario" onclick="voltarAoResultado()">
+        Voltar ao resultado
+    </button>
+
+</div>
+
+</main>
+
+<footer>
+    <strong>MINISTÉRIO ATALAIA</strong>
+    <p>Proclamando a Verdade. Formando Discípulos.</p>
+    <p>Estudo bíblico: Sujeitar-se a Deus</p>
+</footer>
+
+<script>
+
+"use strict";
+
+/* ==========================================
+   BANCO DE QUESTÕES
+   40 QUESTÕES
+========================================== */
+
+const perguntas = [
+
+{
+    pergunta: "Onde Jesus estava quando orou ao Pai antes de sua prisão?",
+    opcoes: ["No monte Carmelo", "No jardim do Getsêmani", "No monte Sinai", "Em Cafarnaum"],
+    correta: 1
+},
+
+{
+    pergunta: "Qual passagem bíblica apresenta o relato principal da oração de Jesus no Getsêmani?",
+    opcoes: ["Lucas 22:39-46", "João 3:16-21", "Atos 2:1-4", "Romanos 8:28-39"],
+    correta: 0
+},
+
+{
+    pergunta: "Qual foi a atitude de Jesus diante do sofrimento que estava por vir?",
+    opcoes: ["Abandonou sua missão", "Recusou-se a orar", "Buscou o Pai em oração", "Fugiu dos discípulos"],
+    correta: 2
+},
+
+{
+    pergunta: "O que Jesus expressou ao dizer: 'não se faça a minha vontade, mas a tua'?",
+    opcoes: ["Indiferença", "Submissão à vontade do Pai", "Desobediência", "Desistência da fé"],
+    correta: 1
+},
+
+{
+    pergunta: "Segundo Lucas 22:40, o que Jesus orientou aos discípulos?",
+    opcoes: ["Que voltassem para casa", "Que discutissem entre si", "Que vendessem suas propriedades", "Que orassem para não entrarem em tentação"],
+    correta: 3
+},
+
+{
+    pergunta: "Qual discípulo é mencionado em Mateus 26 como alguém que acompanhou Jesus mais de perto?",
+    opcoes: ["Pedro", "Tomé", "Judas Iscariotes", "Matias"],
+    correta: 0
+},
+
+{
+    pergunta: "De acordo com Mateus 26:38, como Jesus descreveu sua alma?",
+    opcoes: ["Cheia de alegria", "Tranquila e despreocupada", "Profundamente triste até a morte", "Indiferente ao sofrimento"],
+    correta: 2
+},
+
+{
+    pergunta: "Quantas vezes Jesus se afastou para orar, conforme o relato de Mateus 26?",
+    opcoes: ["Uma vez", "Três vezes", "Cinco vezes", "Sete vezes"],
+    correta: 1
+},
+
+{
+    pergunta: "O que os discípulos fizeram enquanto Jesus orava?",
+    opcoes: ["Foram pregar em Jerusalém", "Prepararam uma refeição", "Vigiaram durante toda a noite", "Dormiram"],
+    correta: 3
+},
+
+{
+    pergunta: "Segundo Mateus 26:41, qual orientação Jesus deu aos discípulos?",
+    opcoes: ["Vigiai e orai", "Não temais os homens", "Ide por todo o mundo", "Guardai silêncio"],
+    correta: 0
+},
+
+{
+    pergunta: "Qual é a principal lição da oração de Jesus no Getsêmani?",
+    opcoes: ["Evitar qualquer dificuldade", "Buscar reconhecimento humano", "Submeter-se à vontade de Deus", "Confiar apenas nas próprias forças"],
+    correta: 2
+},
+
+{
+    pergunta: "Em Tiago 4:7, qual é a primeira orientação apresentada?",
+    opcoes: ["Fugir das responsabilidades", "Sujeitar-se a Deus", "Buscar riquezas", "Confiar na força humana"],
+    correta: 1
+},
+
+{
+    pergunta: "De acordo com Tiago 4:7, o que devemos fazer diante do diabo?",
+    opcoes: ["Resistir-lhe", "Negociar com ele", "Ignorá-lo completamente", "Seguir seus conselhos"],
+    correta: 0
+},
+
+{
+    pergunta: "Qual é a promessa apresentada em Tiago 4:7 após resistirmos ao diabo?",
+    opcoes: ["Receberemos riquezas", "Nunca enfrentaremos dificuldades", "Seremos reconhecidos por todos", "Ele fugirá de nós"],
+    correta: 3
+},
+
+{
+    pergunta: "Segundo Filipenses 2:5, qual deve ser o sentimento presente em nós?",
+    opcoes: ["O sentimento de superioridade", "O sentimento de vingança", "O mesmo sentimento que houve em Cristo Jesus", "O desejo de domínio"],
+    correta: 2
+},
+
+{
+    pergunta: "De acordo com Filipenses 2:8, como Jesus se tornou obediente?",
+    opcoes: ["Até à morte, e morte de cruz", "Somente durante seu ministério público", "Apenas diante dos discípulos", "Até conquistar reconhecimento político"],
+    correta: 0
+},
+
+{
+    pergunta: "Segundo Hebreus 5:7, a quem Jesus dirigiu suas orações e súplicas?",
+    opcoes: ["Aos anjos", "À multidão", "Aos sacerdotes", "Àquele que o podia livrar da morte"],
+    correta: 3
+},
+
+{
+    pergunta: "Qual princípio Hebreus 5:8 destaca sobre Jesus?",
+    opcoes: ["Que evitou toda provação", "Que aprendeu a obediência pelas coisas que sofreu", "Que rejeitou a vontade do Pai", "Que não precisou enfrentar sofrimento"],
+    correta: 1
+},
+
+{
+    pergunta: "Segundo João 14:15, como demonstramos nosso amor por Jesus?",
+    opcoes: ["Pela aparência exterior", "Pela posição social", "Guardando os seus mandamentos", "Pela quantidade de bens"],
+    correta: 2
+},
+
+{
+    pergunta: "De acordo com 1 Pedro 2:21, que exemplo Cristo deixou para nós?",
+    opcoes: ["Um exemplo para seguirmos suas pisadas", "Um caminho de fama", "Uma vida sem sofrimento", "Um modelo de riqueza material"],
+    correta: 0
+},
+
+{
+    pergunta: "Segundo Romanos 12:1, como devemos apresentar nosso corpo a Deus?",
+    opcoes: ["Como instrumento de vaidade", "Como sacrifício vivo, santo e agradável a Deus", "Como objeto de orgulho", "Como algo sem importância"],
+    correta: 1
+},
+
+{
+    pergunta: "Em Romanos 12:2, o que Paulo ensina sobre a transformação da vida cristã?",
+    opcoes: ["Que devemos imitar o mundo", "Que devemos buscar somente conforto", "Que a transformação acontece pela renovação da mente", "Que não precisamos mudar"],
+    correta: 2
+},
+
+{
+    pergunta: "Segundo Provérbios 3:5, em quem devemos confiar de todo o coração?",
+    opcoes: ["No Senhor", "Nas riquezas", "Na opinião da multidão", "Na própria capacidade"],
+    correta: 0
+},
+
+{
+    pergunta: "O que Provérbios 3:5 ensina sobre nosso próprio entendimento?",
+    opcoes: ["Que ele é sempre suficiente", "Que deve substituir a Palavra", "Que nunca falha", "Que não devemos nos estribar nele"],
+    correta: 3
+},
+
+{
+    pergunta: "Segundo Mateus 26:41, qual é a relação entre o espírito e a carne?",
+    opcoes: ["Ambos são sempre fortes", "O espírito está pronto, mas a carne é fraca", "A carne é sempre superior", "O espírito não precisa de vigilância"],
+    correta: 1
+},
+
+{
+    pergunta: "Qual atitude deve acompanhar a submissão a Deus?",
+    opcoes: ["Orgulho", "Autossuficiência", "Oração e vigilância", "Indiferença espiritual"],
+    correta: 2
+},
+
+{
+    pergunta: "Em Efésios 6:11, o que devemos vestir?",
+    opcoes: ["Toda a armadura de Deus", "A armadura dos homens", "As riquezas deste mundo", "A força da própria vontade"],
+    correta: 0
+},
+
+{
+    pergunta: "Qual é o propósito da armadura de Deus em Efésios 6:11?",
+    opcoes: ["Conquistar poder político", "Ser admirado pelas pessoas", "Evitar qualquer responsabilidade", "Estar firmes contra as astutas ciladas do diabo"],
+    correta: 3
+},
+
+{
+    pergunta: "Segundo Efésios 6:12, contra quem é a nossa luta?",
+    opcoes: ["Contra pessoas de outras opiniões", "Contra principados, potestades e forças espirituais da maldade", "Contra nossos familiares", "Contra todos os seres humanos"],
+    correta: 1
+},
+
+{
+    pergunta: "Qual passagem bíblica ensina que devemos nos revestir de toda a armadura de Deus?",
+    opcoes: ["Salmo 23", "Gênesis 1", "Efésios 6:10-18", "João 1:1-5"],
+    correta: 2
+},
+
+{
+    pergunta: "Qual foi a atitude de Jesus diante da vontade do Pai?",
+    opcoes: ["Obediência e submissão", "Rebeldia", "Indiferença", "Orgulho"],
+    correta: 0
+},
+
+{
+    pergunta: "O que significa submeter-se a Deus na vida cristã?",
+    opcoes: ["Fazer apenas o que desejamos", "Obedecer somente quando é conveniente", "Abandonar toda responsabilidade", "Reconhecer a autoridade de Deus e obedecer à sua Palavra"],
+    correta: 3
+},
+
+{
+    pergunta: "Qual é o papel da oração diante das dificuldades?",
+    opcoes: ["Substituir a obediência", "Fortalecer nossa comunhão com Deus e nossa dependência dele", "Garantir que nunca sofreremos", "Impedir todas as provações"],
+    correta: 1
+},
+
+{
+    pergunta: "Segundo Lucas 22:43, quem apareceu para fortalecer Jesus?",
+    opcoes: ["Moisés", "Elias", "Um anjo do céu", "João Batista"],
+    correta: 2
+},
+
+{
+    pergunta: "Em Lucas 22:44, como é descrita a agonia de Jesus?",
+    opcoes: ["Orava mais intensamente, e seu suor tornou-se como grandes gotas de sangue", "Adormeceu profundamente", "Abandonou o jardim", "Recusou-se a continuar orando"],
+    correta: 0
+},
+
+{
+    pergunta: "Qual é o significado da expressão 'seja feita a tua vontade'?",
+    opcoes: ["Deus deve fazer tudo conforme nossos desejos", "A vontade humana é sempre superior", "Não precisamos tomar decisões", "Reconhecemos a soberania de Deus e confiamos nele"],
+    correta: 3
+},
+
+{
+    pergunta: "Segundo Filipenses 2:9, o que Deus fez com Jesus por causa de sua humilhação e obediência?",
+    opcoes: ["O abandonou", "O exaltou soberanamente", "O retirou de sua missão", "O afastou dos discípulos"],
+    correta: 1
+},
+
+{
+    pergunta: "Qual deve ser nossa atitude quando a vontade de Deus é diferente da nossa?",
+    opcoes: ["Rejeitar a Palavra", "Abandonar a oração", "Confiar em Deus e buscar obedecer à sua vontade", "Agir sem considerar as Escrituras"],
+    correta: 2
+},
+
+{
+    pergunta: "O que aprendemos com Jesus ao enfrentar o Getsêmani?",
+    opcoes: ["Que devemos buscar a vontade do Pai mesmo em momentos difíceis", "Que devemos fugir de toda responsabilidade", "Que a oração é desnecessária", "Que a obediência depende das circunstâncias"],
+    correta: 0
+},
+
+{
+    pergunta: "Qual é a mensagem central do estudo 'Sujeitar-se a Deus'?",
+    opcoes: ["A busca por reconhecimento", "A conquista de bens materiais", "A superioridade humana", "A submissão a Deus, seguindo o exemplo de Jesus Cristo"],
+    correta: 3
+}
+
+];
+
+/* ==========================================
+   EXIBIÇÃO DAS QUESTÕES
+========================================== */
+
+const areaQuestoes = document.getElementById("questoes");
+
+perguntas.forEach((questao, indice) => {
+
+    const artigo = document.createElement("section");
+    artigo.className = "questao";
+    artigo.id = "questao-" + indice;
+
+    const titulo = document.createElement("h3");
+    titulo.textContent = (indice + 1) + ". " + questao.pergunta;
+
+    artigo.appendChild(titulo);
+
+    questao.opcoes.forEach((opcao, opcaoIndice) => {
+
+        const label = document.createElement("label");
+        label.className = "alternativa";
+
+        const input = document.createElement("input");
+        input.type = "radio";
+        input.name = "questao" + indice;
+        input.value = opcaoIndice;
+
+        input.addEventListener("change", atualizarProgresso);
+
+        const texto = document.createElement("span");
+        texto.textContent = opcao;
+
+        label.appendChild(input);
+        label.appendChild(texto);
+
+        artigo.appendChild(label);
+
+    });
+
+    areaQuestoes.appendChild(artigo);
+
+});
+
+/* ==========================================
+   PROGRESSO
+========================================== */
+
+function atualizarProgresso() {
+
+    let respondidas = 0;
+
+    perguntas.forEach((_, indice) => {
+
+        const selecionada = document.querySelector(
+            'input[name="questao' + indice + '"]:checked'
+        );
+
+        if (selecionada) {
+            respondidas++;
+        }
+
+    });
+
+    document.getElementById("progressoTexto").textContent =
+        respondidas + " de 40 respondidas";
+
+    document.getElementById("progressoBarra").style.width =
+        (respondidas / perguntas.length * 100) + "%";
+
+}
+
+/* ==========================================
+   CORREÇÃO
+========================================== */
+
+let avaliacaoCorrigida = false;
+let percentualFinal = 0;
+let totalAcertos = 0;
+
+function corrigirAvaliacao() {
+
+    if (avaliacaoCorrigida) {
+        return;
+    }
+
+    let respondidas = 0;
+    totalAcertos = 0;
+
+    perguntas.forEach((questao, indice) => {
+
+        const selecionada = document.querySelector(
+            'input[name="questao' + indice + '"]:checked'
+        );
+
+        if (selecionada) {
+            respondidas++;
+        }
+
+    });
+
+    if (respondidas < perguntas.length) {
+
+        alert(
+            "Você respondeu " + respondidas + " de 40 questões.\n\n" +
+            "Responda todas as questões antes de finalizar a avaliação."
+        );
+
+        return;
+    }
+
+    perguntas.forEach((questao, indice) => {
+
+        const alternativas = document.querySelectorAll(
+            '#questao-' + indice + ' .alternativa'
+        );
+
+        const selecionada = document.querySelector(
+            'input[name="questao' + indice + '"]:checked'
+        );
+
+        const resposta = Number(selecionada.value);
+
+        if (resposta === questao.correta) {
+            totalAcertos++;
+        }
+
+        alternativas.forEach((alternativa, opcaoIndice) => {
+
+            const radio = alternativa.querySelector("input");
+
+            radio.disabled = true;
+
+            if (opcaoIndice === questao.correta) {
+                alternativa.classList.add("correta");
+            }
+
+            if (
+                opcaoIndice === resposta &&
+                resposta !== questao.correta
+            ) {
+                alternativa.classList.add("incorreta");
+            }
+
+        });
+
+    });
+
+    percentualFinal = (totalAcertos / perguntas.length) * 100;
+
+    const aprovado = percentualFinal > 70;
+
+    document.getElementById("nota").textContent =
+        percentualFinal.toFixed(0) + "%";
+
+    document.getElementById("acertos").textContent =
+        totalAcertos + " acertos de 40 questões.";
+
+    const status = document.getElementById("status");
+
+    if (aprovado) {
+
+        status.textContent = "APROVADO — Parabéns pelo aproveitamento!";
+        status.className = "status aprovado";
+
+        document.getElementById("areaCertificado").style.display = "block";
+
+    } else {
+
+        status.textContent =
+            "NÃO APROVADO — É necessário alcançar mais de 70%.";
+
+        status.className = "status reprovado";
+
+        document.getElementById("areaCertificado").style.display = "none";
+
+    }
+
+    document.getElementById("resultado").style.display = "block";
+
+    avaliacaoCorrigida = true;
+
+    document.getElementById("resultado").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+
+}
+
+/* ==========================================
+   EMISSÃO DO CERTIFICADO
+========================================== */
+
+function emitirCertificado() {
+
+    if (!avaliacaoCorrigida || percentualFinal <= 70) {
+        alert("A aprovação na avaliação é necessária para emitir o certificado.");
+        return;
+    }
+
+    const campoNome = document.getElementById("nomeParticipante");
+
+    const nome = campoNome.value.trim();
+
+    if (nome.length < 3) {
+
+        alert("Digite o nome completo do participante.");
+
+        campoNome.focus();
+
+        return;
+    }
+
+    document.getElementById("nomeNoCertificado").textContent = nome;
+
+    document.getElementById("percentualCertificado").textContent =
+        percentualFinal.toFixed(0) + "%";
+
+    document.getElementById("acertosCertificado").textContent =
+        totalAcertos + " questões corretas de 40";
+
+    const data = new Date();
+
+    document.getElementById("dataCertificado").textContent =
+        data.toLocaleDateString("pt-BR", {
+            day: "2-digit",
+            month: "long",
+            year: "numeric"
+        });
+
+    document.getElementById("certificado").style.display = "block";
+
+    document.getElementById("botoesCertificado").style.display = "flex";
+
+    document.getElementById("certificado").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+
+}
+
+/* ==========================================
+   IMPRESSÃO / PDF
+========================================== */
+
+function imprimirCertificado() {
+
+    const certificado = document.getElementById("certificado");
+
+    if (certificado.style.display === "none") {
+        alert("Gere o certificado antes de imprimir.");
+        return;
+    }
+
+    window.print();
+
+}
+
+function voltarAoResultado() {
+
+    document.getElementById("resultado").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+
+}
+
+/* ==========================================
+   REINICIAR A AVALIAÇÃO
+========================================== */
+
+function reiniciarAvaliacao() {
+
+    setTimeout(() => {
+
+        avaliacaoCorrigida = false;
+        percentualFinal = 0;
+        totalAcertos = 0;
+
+        document.getElementById("resultado").style.display = "none";
+
+        document.getElementById("certificado").style.display = "none";
+
+        document.getElementById("botoesCertificado").style.display = "none";
+
+        document.getElementById("areaCertificado").style.display = "none";
+
+        document.getElementById("progressoTexto").textContent =
+            "0 de 40 respondidas";
+
+        document.getElementById("progressoBarra").style.width = "0%";
+
+        document.querySelectorAll(".alternativa").forEach(alternativa => {
+
+            alternativa.classList.remove("correta", "incorreta");
+
+            const radio = alternativa.querySelector("input");
+
+            radio.disabled = false;
+
+        });
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    }, 0);
+
+}
+
+</script>
+
+</body>
+</html>

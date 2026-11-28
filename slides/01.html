@@ -1,0 +1,1619 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sujeitar-se a Deus — Ministério Atalaia</title>
+
+<meta name="description" content="Apresentação bíblica: A submissão de Jesus no Getsêmani. Ministério Atalaia.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #061f39;
+    --navy2: #0b2d4e;
+    --gold: #c5a15b;
+    --gold-light: #e4cc98;
+    --cream: #f5f0e5;
+    --white: #fffdf7;
+    --muted: #aab8c5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background: #020e1a;
+    color: var(--cream);
+    font-family: "Inter", sans-serif;
+}
+
+/* APRESENTAÇÃO */
+
+.apresentacao {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(197,161,91,.12), transparent 30%),
+        radial-gradient(circle at 15% 85%, rgba(22,75,112,.25), transparent 35%),
+        linear-gradient(135deg, #061f39, #031323 75%);
+}
+
+.apresentacao::before {
+    content: "";
+    position: absolute;
+    inset: 22px;
+    border: 1px solid rgba(197,161,91,.22);
+    pointer-events: none;
+}
+
+.apresentacao::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(135deg, transparent, rgba(197,161,91,.035));
+    pointer-events: none;
+}
+
+/* SLIDES */
+
+.slide {
+    position: absolute;
+    inset: 0;
+    padding: 8vh 10vw 12vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(35px);
+    transition: opacity .45s ease, transform .45s ease, visibility .45s;
+    z-index: 1;
+}
+
+.slide.ativo {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+    z-index: 2;
+}
+
+.conteudo {
+    max-width: 1100px;
+    width: 100%;
+    margin: auto;
+    position: relative;
+    z-index: 3;
+}
+
+.marca {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.titulo-principal {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(58px, 9vw, 115px);
+    line-height: .88;
+    font-weight: 600;
+    letter-spacing: -2px;
+    color: var(--cream);
+    max-width: 900px;
+}
+
+.subtitulo-principal {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.1;
+    color: var(--gold-light);
+    margin-top: 25px;
+    max-width: 800px;
+}
+
+.linha {
+    width: 90px;
+    height: 2px;
+    background: var(--gold);
+    margin: 28px 0;
+}
+
+.referencia-principal {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--gold-light);
+    letter-spacing: 2px;
+}
+
+.assinatura {
+    margin-top: 65px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--muted);
+    text-transform: uppercase;
+}
+
+/* TEXTOS */
+
+.etiqueta {
+    display: inline-block;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.slide h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1;
+    font-weight: 600;
+    color: var(--cream);
+    margin-bottom: 25px;
+    max-width: 1000px;
+}
+
+.slide h3 {
+    font-family: "Cormorant Garamond", serif;
+    color: var(--gold-light);
+    font-size: clamp(24px, 3vw, 34px);
+    margin-bottom: 12px;
+}
+
+.slide p {
+    color: #d3dce3;
+    font-size: clamp(15px, 1.6vw, 20px);
+    line-height: 1.7;
+    max-width: 950px;
+    margin-bottom: 16px;
+}
+
+.destaque {
+    color: var(--gold-light);
+    font-weight: 700;
+}
+
+.texto-versiculo {
+    max-width: 900px;
+    border-left: 3px solid var(--gold);
+    padding: 20px 30px;
+    margin: 25px 0;
+    background: rgba(255,255,255,.045);
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(23px, 3vw, 35px);
+    line-height: 1.4;
+    color: var(--cream);
+}
+
+.texto-versiculo small {
+    display: block;
+    margin-top: 15px;
+    font-family: "Inter", sans-serif;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+/* LISTAS */
+
+.lista {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px 35px;
+    margin-top: 20px;
+    max-width: 1000px;
+}
+
+.lista-item {
+    border-left: 2px solid var(--gold);
+    padding: 10px 16px;
+    background: rgba(255,255,255,.035);
+    color: #dce3e9;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.lista-item strong {
+    color: var(--gold-light);
+    display: block;
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+/* REFERÊNCIAS CLICÁVEIS */
+
+.ref {
+    border: 0;
+    background: transparent;
+    color: var(--gold-light);
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 4px;
+}
+
+.ref:hover {
+    color: #fff;
+}
+
+/* PAINEL DE DUAS COLUNAS */
+
+.duas-colunas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: start;
+    max-width: 1100px;
+}
+
+.coluna {
+    border-top: 1px solid rgba(197,161,91,.5);
+    padding-top: 20px;
+}
+
+.coluna p {
+    font-size: 15px;
+}
+
+/* FRASE FINAL */
+
+.frase-impacto {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(30px, 4.5vw, 54px);
+    line-height: 1.25;
+    color: var(--cream);
+    max-width: 1000px;
+}
+
+.frase-impacto span {
+    color: var(--gold-light);
+}
+
+/* CONTROLES */
+
+.controles {
+    position: absolute;
+    bottom: 35px;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.controles button {
+    background: transparent;
+    border: 1px solid rgba(197,161,91,.65);
+    color: var(--gold-light);
+    padding: 11px 18px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .2s;
+}
+
+.controles button:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.controles button:disabled {
+    opacity: .25;
+    cursor: not-allowed;
+}
+
+.contador {
+    color: var(--muted);
+    font-size: 11px;
+    min-width: 75px;
+    text-align: center;
+}
+
+.progresso {
+    position: absolute;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255,255,255,.08);
+    z-index: 25;
+}
+
+.progresso-barra {
+    height: 100%;
+    width: 0;
+    background: var(--gold);
+    transition: width .3s ease;
+}
+
+/* IDENTIFICAÇÃO DO SLIDE */
+
+.numero-slide {
+    position: absolute;
+    right: 7vw;
+    top: 7vh;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    color: rgba(197,161,91,.6);
+    letter-spacing: 2px;
+}
+
+/* POPUP BÍBLICO */
+
+.modal-biblia {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background: rgba(0,0,0,.88);
+    backdrop-filter: blur(5px);
+}
+
+.modal-biblia.aberto {
+    display: flex;
+}
+
+.modal-conteudo {
+    width: 100%;
+    max-width: 650px;
+    max-height: 85vh;
+    overflow-y: auto;
+    background: var(--cream);
+    color: #292820;
+    border: 1px solid var(--gold);
+    padding: 30px;
+    position: relative;
+    border-radius: 4px;
+}
+
+.modal-conteudo h2 {
+    font-family: "Cormorant Garamond", serif;
+    color: var(--navy);
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.modal-conteudo p {
+    color: #49463e;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 14px 0;
+}
+
+.modal-texto {
+    background: #eee5d3;
+    border-left: 3px solid var(--gold);
+    padding: 18px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 21px;
+    line-height: 1.6;
+    margin: 18px 0;
+}
+
+.modal-fechar {
+    position: absolute;
+    right: 14px;
+    top: 10px;
+    border: 0;
+    background: transparent;
+    color: var(--navy);
+    font-size: 27px;
+    cursor: pointer;
+}
+
+.modal-link {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--cream);
+    text-decoration: none;
+    padding: 12px 18px;
+    margin-top: 15px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* RESPONSIVIDADE */
+
+@media(max-width: 700px) {
+    .slide {
+        padding: 8vh 9vw 15vh;
+    }
+
+    .lista,
+    .duas-colunas {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .lista-item {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+    .slide p {
+        font-size: 14px;
+    }
+
+    .numero-slide {
+        top: 5vh;
+        right: 9vw;
+        font-size: 13px;
+    }
+
+    .controles {
+        bottom: 20px;
+        gap: 9px;
+    }
+
+    .controles button {
+        padding: 10px 12px;
+        font-size: 9px;
+    }
+
+    .contador {
+        font-size: 10px;
+        min-width: 60px;
+    }
+
+    .texto-versiculo {
+        padding: 15px;
+    }
+
+    .assinatura {
+        margin-top: 35px;
+    }
+}
+
+@media(max-height: 650px) {
+    .slide {
+        padding-top: 5vh;
+        padding-bottom: 13vh;
+    }
+
+    .slide h2 {
+        margin-bottom: 14px;
+    }
+
+    .slide p {
+        line-height: 1.5;
+        margin-bottom: 9px;
+    }
+
+    .lista {
+        gap: 8px;
+    }
+
+    .lista-item {
+        padding: 7px 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="apresentacao" id="apresentacao">
+
+<!-- SLIDE 1 -->
+<section class="slide ativo">
+    <div class="conteudo">
+        <div class="marca">Ministério Atalaia</div>
+
+        <h1 class="titulo-principal">
+            SUJEITAR-SE<br>A DEUS
+        </h1>
+
+        <h2 class="subtitulo-principal">
+            A submissão de Jesus no Getsêmani
+        </h2>
+
+        <div class="linha"></div>
+
+        <div class="referencia-principal">
+            LUCAS 22:39-46
+        </div>
+
+        <p class="assinatura">
+            Série: Sujeitai-vos a Deus
+        </p>
+    </div>
+    <span class="numero-slide">01</span>
+</section>
+
+<!-- SLIDE 2 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Texto principal</div>
+
+        <h2>O ensino central</h2>
+
+        <div class="texto-versiculo">
+            “Todavia, não se faça a minha vontade, mas a tua.”
+            <small>Lucas 22:42 • ARC</small>
+        </div>
+
+        <p>
+            No Getsêmani, Jesus nos apresenta uma das mais
+            profundas demonstrações de confiança e submissão
+            à vontade do Pai.
+        </p>
+
+        <p class="destaque">
+            A submissão verdadeira é demonstrada pela obediência.
+        </p>
+    </div>
+    <span class="numero-slide">02</span>
+</section>
+
+<!-- SLIDE 3 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Objetivo do estudo</div>
+
+        <h2>O que vamos aprender?</h2>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>01 • Oração</strong>
+                Buscar a presença de Deus nas horas difíceis.
+            </div>
+
+            <div class="lista-item">
+                <strong>02 • Confiança</strong>
+                Permanecer confiantes mesmo diante da angústia.
+            </div>
+
+            <div class="lista-item">
+                <strong>03 • Obediência</strong>
+                Colocar a vontade de Deus acima da nossa.
+            </div>
+
+            <div class="lista-item">
+                <strong>04 • Submissão</strong>
+                Viver debaixo da autoridade do Senhor.
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">03</span>
+</section>
+
+<!-- SLIDE 4 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Introdução</div>
+
+        <h2>O que significa sujeitar-se a Deus?</h2>
+
+        <p>
+            Sujeitar-se a Deus é reconhecer sua autoridade,
+            confiar em sua sabedoria e colocar sua vontade
+            acima dos nossos desejos.
+        </p>
+
+        <div class="texto-versiculo">
+            “Sujeitai-vos, pois, a Deus; resisti ao diabo,
+            e ele fugirá de vós.”
+            <small>Tiago 4:7 • ARC</small>
+        </div>
+
+        <p>
+            A submissão não é apenas uma declaração verbal.
+            Ela precisa aparecer em nossas atitudes.
+        </p>
+
+        <p>
+            <button class="ref" data-ref="Tiago 4:7">Consultar Tiago 4:7</button>
+        </p>
+    </div>
+    <span class="numero-slide">04</span>
+</section>
+
+<!-- SLIDE 5 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Contexto bíblico</div>
+
+        <h2>Jesus no Getsêmani</h2>
+
+        <p>
+            Na noite em que seria traído, Jesus foi com seus
+            discípulos ao monte das Oliveiras e retirou-se
+            para orar.
+        </p>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>Mateus 26:36-46</strong>
+                Jesus ora e se submete ao Pai.
+            </div>
+
+            <div class="lista-item">
+                <strong>Marcos 14:32-42</strong>
+                A angústia de Jesus e a vigilância.
+            </div>
+
+            <div class="lista-item">
+                <strong>Lucas 22:39-46</strong>
+                A oração e o fortalecimento.
+            </div>
+
+            <div class="lista-item">
+                <strong>João 18:1-11</strong>
+                A prisão de Jesus no jardim.
+            </div>
+        </div>
+
+        <p>
+            O Getsêmani antecedeu a prisão, o julgamento
+            e a crucificação de Cristo.
+        </p>
+    </div>
+    <span class="numero-slide">05</span>
+</section>
+
+<!-- SLIDE 6 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Primeiro ensinamento</div>
+
+        <h2>O Getsêmani: lugar de oração</h2>
+
+        <p>
+            Jesus buscou o Pai antes de enfrentar a cruz.
+            Sua vida demonstra a importância da comunhão
+            constante com Deus.
+        </p>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>Marcos 1:35</strong>
+                Jesus orava de madrugada.
+            </div>
+
+            <div class="lista-item">
+                <strong>Lucas 5:16</strong>
+                Jesus retirava-se para orar.
+            </div>
+
+            <div class="lista-item">
+                <strong>Lucas 6:12</strong>
+                Jesus passou a noite em oração.
+            </div>
+
+            <div class="lista-item">
+                <strong>João 17</strong>
+                A oração sacerdotal de Jesus.
+            </div>
+        </div>
+
+        <p>
+            A oração deve fazer parte da vida do discípulo,
+            não somente dos momentos de emergência.
+        </p>
+    </div>
+    <span class="numero-slide">06</span>
+</section>
+
+<!-- SLIDE 7 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Vigilância espiritual</div>
+
+        <h2>Vigiai e orai</h2>
+
+        <div class="texto-versiculo">
+            “Vigiai e orai, para que não entreis em tentação.”
+            <small>Mateus 26:41 • ARC</small>
+        </div>
+
+        <p>
+            Enquanto Jesus orava, os discípulos dormiam.
+            O Senhor os advertiu sobre a necessidade
+            de vigilância.
+        </p>
+
+        <p>
+            A vida espiritual exige atenção, oração e
+            dependência de Deus.
+        </p>
+
+        <p>
+            <button class="ref" data-ref="Efésios 6:18">Efésios 6:18</button>
+            &nbsp;•&nbsp;
+            <button class="ref" data-ref="Colossenses 4:2">Colossenses 4:2</button>
+            &nbsp;•&nbsp;
+            <button class="ref" data-ref="1 Tessalonicenses 5:17">1 Tessalonicenses 5:17</button>
+        </p>
+    </div>
+    <span class="numero-slide">07</span>
+</section>
+
+<!-- SLIDE 8 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Segundo ensinamento</div>
+
+        <h2>A vontade humana diante da vontade divina</h2>
+
+        <p>
+            Jesus conhecia o sofrimento que estava prestes
+            a enfrentar. Sua oração revela a profundidade
+            de sua angústia.
+        </p>
+
+        <div class="texto-versiculo">
+            “Meu Pai, se é possível, passa de mim este cálice;
+            todavia, não seja como eu quero, mas como tu queres.”
+            <small>Mateus 26:39 • ARC</small>
+        </div>
+
+        <p>
+            A angústia de Jesus não foi desobediência.
+            Ele enfrentou o sofrimento sem abandonar
+            sua missão.
+        </p>
+    </div>
+    <span class="numero-slide">08</span>
+</section>
+
+<!-- SLIDE 9 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Terceiro ensinamento</div>
+
+        <h2>Não se faça a minha vontade</h2>
+
+        <p>
+            A declaração de Jesus revela o centro da
+            submissão: colocar a vontade do Pai acima
+            da própria vontade.
+        </p>
+
+        <div class="duas-colunas">
+            <div class="coluna">
+                <h3>Jesus ensinou</h3>
+                <p>
+                    <button class="ref" data-ref="João 4:34">João 4:34</button>
+                </p>
+                <p>
+                    <button class="ref" data-ref="João 5:30">João 5:30</button>
+                </p>
+                <p>
+                    <button class="ref" data-ref="João 6:38">João 6:38</button>
+                </p>
+            </div>
+
+            <div class="coluna">
+                <h3>Jesus demonstrou</h3>
+                <p>
+                    <button class="ref" data-ref="João 8:29">João 8:29</button>
+                </p>
+                <p>
+                    <button class="ref" data-ref="João 14:31">João 14:31</button>
+                </p>
+                <p>
+                    <button class="ref" data-ref="Filipenses 2:8">Filipenses 2:8</button>
+                </p>
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">09</span>
+</section>
+
+<!-- SLIDE 10 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Quarto ensinamento</div>
+
+        <h2>A submissão como marca do discípulo</h2>
+
+        <p>
+            O discípulo de Cristo não deve apenas ouvir
+            seus ensinamentos, mas praticá-los.
+        </p>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>Submissão à Palavra</strong>
+                <button class="ref" data-ref="Tiago 1:22">Tiago 1:22</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Amor e obediência</strong>
+                <button class="ref" data-ref="João 14:15">João 14:15</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Humildade</strong>
+                <button class="ref" data-ref="1 Pedro 5:6">1 Pedro 5:6</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Confiança</strong>
+                <button class="ref" data-ref="Provérbios 3:5-6">Provérbios 3:5-6</button>
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">10</span>
+</section>
+
+<!-- SLIDE 11 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Quinto ensinamento</div>
+
+        <h2>Do Getsêmani à cruz</h2>
+
+        <p>
+            Jesus não desistiu de sua missão.
+            Ele entregou sua vida voluntariamente
+            e cumpriu o propósito do Pai.
+        </p>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>Isaías 53:4-7</strong>
+                O Servo sofredor.
+            </div>
+
+            <div class="lista-item">
+                <strong>João 10:17-18</strong>
+                Jesus entrega sua vida.
+            </div>
+
+            <div class="lista-item">
+                <strong>Filipenses 2:8</strong>
+                Obediência até a morte.
+            </div>
+
+            <div class="lista-item">
+                <strong>1 Pedro 3:18</strong>
+                Cristo padeceu pelos pecados.
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">11</span>
+</section>
+
+<!-- SLIDE 12 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">A vitória de Cristo</div>
+
+        <h2>A ressurreição</h2>
+
+        <p>
+            A morte não teve a palavra final.
+            Deus ressuscitou Jesus, e a ressurreição
+            confirma a vitória de Cristo.
+        </p>
+
+        <div class="texto-versiculo">
+            “Ele não está aqui, porque já ressuscitou,
+            como tinha dito.”
+            <small>Mateus 28:6 • ARC</small>
+        </div>
+
+        <p>
+            <button class="ref" data-ref="Lucas 24:5-7">Lucas 24:5-7</button>
+            &nbsp;•&nbsp;
+            <button class="ref" data-ref="Atos 2:23-24">Atos 2:23-24</button>
+            &nbsp;•&nbsp;
+            <button class="ref" data-ref="1 Coríntios 15:3-8">1 Coríntios 15:3-8</button>
+        </p>
+    </div>
+    <span class="numero-slide">12</span>
+</section>
+
+<!-- SLIDE 13 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Aplicação prática</div>
+
+        <h2>Como praticar a submissão a Deus?</h2>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>01</strong>
+                Buscar a Deus em oração.
+            </div>
+
+            <div class="lista-item">
+                <strong>02</strong>
+                Conhecer e obedecer à Palavra.
+            </div>
+
+            <div class="lista-item">
+                <strong>03</strong>
+                Reconhecer a autoridade divina.
+            </div>
+
+            <div class="lista-item">
+                <strong>04</strong>
+                Renunciar ao pecado.
+            </div>
+
+            <div class="lista-item">
+                <strong>05</strong>
+                Confiar durante as dificuldades.
+            </div>
+
+            <div class="lista-item">
+                <strong>06</strong>
+                Cultivar humildade.
+            </div>
+
+            <div class="lista-item">
+                <strong>07</strong>
+                Permanecer fiel.
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">13</span>
+</section>
+
+<!-- SLIDE 14 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Relação com Tiago 4:7</div>
+
+        <h2>Primeiro, sujeitar-se a Deus</h2>
+
+        <div class="texto-versiculo">
+            “Sujeitai-vos, pois, a Deus; resisti ao diabo,
+            e ele fugirá de vós.”
+            <small>Tiago 4:7 • ARC</small>
+        </div>
+
+        <p>
+            A resistência espiritual não deve ser separada
+            de uma vida de submissão ao Senhor.
+        </p>
+
+        <p>
+            O contexto de <button class="ref" data-ref="Tiago 4:6-10">Tiago 4:6-10</button>
+            apresenta humildade, arrependimento e aproximação de Deus.
+        </p>
+
+        <p>
+            <button class="ref" data-ref="Efésios 6:10-18">Efésios 6:10-18</button>
+            &nbsp;•&nbsp;
+            <button class="ref" data-ref="1 Pedro 5:8-9">1 Pedro 5:8-9</button>
+        </p>
+    </div>
+    <span class="numero-slide">14</span>
+</section>
+
+<!-- SLIDE 15 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Reflexão</div>
+
+        <h2>Examinando o coração</h2>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>01</strong>
+                Tenho buscado a Deus em oração?
+            </div>
+
+            <div class="lista-item">
+                <strong>02</strong>
+                Tenho obedecido à Palavra?
+            </div>
+
+            <div class="lista-item">
+                <strong>03</strong>
+                Minha vontade está acima da vontade de Deus?
+            </div>
+
+            <div class="lista-item">
+                <strong>04</strong>
+                Tenho confiado no Senhor nas dificuldades?
+            </div>
+
+            <div class="lista-item">
+                <strong>05</strong>
+                Minha vida demonstra humildade?
+            </div>
+
+            <div class="lista-item">
+                <strong>06</strong>
+                Tenho permanecido fiel?
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">15</span>
+</section>
+
+<!-- SLIDE 16 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Conclusão</div>
+
+        <h2>Três verdades do Getsêmani</h2>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>ORAÇÃO</strong>
+                A submissão começa na presença de Deus.
+            </div>
+
+            <div class="lista-item">
+                <strong>CONFIANÇA</strong>
+                A confiança permanece mesmo em meio à angústia.
+            </div>
+
+            <div class="lista-item">
+                <strong>OBEDIÊNCIA</strong>
+                A verdadeira submissão se manifesta em atitudes.
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">16</span>
+</section>
+
+<!-- SLIDE 17 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="marca">Ministério Atalaia</div>
+
+        <p class="frase-impacto">
+            No Getsêmani, Jesus nos ensinou que a maior
+            demonstração de força espiritual não é fazer
+            prevalecer a nossa vontade, mas
+            <span>ter coragem de submetê-la à vontade de Deus.</span>
+        </p>
+
+        <div class="linha"></div>
+
+        <p class="referencia-principal">
+            LUCAS 22:42
+        </p>
+
+        <p class="assinatura">
+            Proclamando a Verdade. Formando Discípulos.
+        </p>
+    </div>
+    <span class="numero-slide">17</span>
+</section>
+
+<!-- SLIDE 18 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="marca">Próximo estudo</div>
+
+        <h1 class="titulo-principal" style="font-size:clamp(45px,7vw,85px)">
+            A OBEDIÊNCIA
+        </h1>
+
+        <h2 class="subtitulo-principal">
+            Que nos leva à vontade de Deus
+        </h2>
+
+        <div class="linha"></div>
+
+        <p>
+            <button class="ref" data-ref="Filipenses 2:5-8">Filipenses 2:5-8</button>
+            &nbsp;•&nbsp;
+            <button class="ref" data-ref="Hebreus 5:8-9">Hebreus 5:8-9</button>
+            &nbsp;•&nbsp;
+            <button class="ref" data-ref="João 14:15">João 14:15</button>
+        </p>
+
+        <p class="assinatura">
+            Ministério Atalaia
+        </p>
+    </div>
+    <span class="numero-slide">18</span>
+</section>
+
+<!-- CONTROLES -->
+<div class="controles">
+
+    <button id="anterior" type="button">
+        ← ANTERIOR
+    </button>
+
+    <span class="contador" id="contador">
+        01 / 18
+    </span>
+
+    <button id="proximo" type="button">
+        PRÓXIMO →
+    </button>
+
+    <button id="telaCheia" type="button">
+        ⛶ TELA CHEIA
+    </button>
+
+</div>
+
+<div class="progresso">
+    <div class="progresso-barra" id="barraProgresso"></div>
+</div>
+
+</main>
+
+<!-- POPUP BÍBLICO -->
+
+<div class="modal-biblia" id="modalBiblia" aria-hidden="true">
+
+    <div class="modal-conteudo"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="tituloModal">
+
+        <button class="modal-fechar"
+                id="fecharModal"
+                type="button"
+                aria-label="Fechar">
+            ×
+        </button>
+
+        <div class="marca" style="margin-bottom:12px">
+            Ministério Atalaia
+        </div>
+
+        <h2 id="tituloModal">Referência bíblica</h2>
+
+        <p id="versaoModal">
+            Consulta bíblica
+        </p>
+
+        <div class="modal-texto" id="textoModal">
+            Carregando passagem...
+        </div>
+
+        <h3 style="font-family:'Cormorant Garamond';color:#061f39;font-size:25px">
+            Explicação bíblica
+        </h3>
+
+        <div id="explicacaoModal"></div>
+
+        <a id="linkOnline"
+           class="modal-link"
+           href="https://www.bibliaonline.com.br/arc"
+           target="_blank"
+           rel="noopener noreferrer">
+            CONSULTAR ARC ONLINE ↗
+        </a>
+
+    </div>
+
+</div>
+
+<script>
+"use strict";
+
+/* =========================================
+   NAVEGAÇÃO DOS SLIDES
+========================================= */
+
+const slides = Array.from(document.querySelectorAll(".slide"));
+
+const anterior = document.getElementById("anterior");
+const proximo = document.getElementById("proximo");
+const contador = document.getElementById("contador");
+const barraProgresso = document.getElementById("barraProgresso");
+const telaCheia = document.getElementById("telaCheia");
+
+let slideAtual = 0;
+
+function mostrarSlide(indice) {
+
+    if (indice < 0 || indice >= slides.length) return;
+
+    slides.forEach((slide, i) => {
+        slide.classList.toggle("ativo", i === indice);
+    });
+
+    slideAtual = indice;
+
+    contador.textContent =
+        String(indice + 1).padStart(2, "0") +
+        " / " +
+        String(slides.length).padStart(2, "0");
+
+    barraProgresso.style.width =
+        ((indice + 1) / slides.length * 100) + "%";
+
+    anterior.disabled = indice === 0;
+    proximo.disabled = indice === slides.length - 1;
+}
+
+function irProximo() {
+    mostrarSlide(slideAtual + 1);
+}
+
+function irAnterior() {
+    mostrarSlide(slideAtual - 1);
+}
+
+anterior.addEventListener("click", irAnterior);
+proximo.addEventListener("click", irProximo);
+
+document.addEventListener("keydown", function(evento) {
+
+    if (
+        document.getElementById("modalBiblia").classList.contains("aberto")
+    ) {
+        if (evento.key === "Escape") fecharModalBiblia();
+        return;
+    }
+
+    if (
+        evento.key === "ArrowRight" ||
+        evento.key === " " ||
+        evento.key === "PageDown"
+    ) {
+        evento.preventDefault();
+        irProximo();
+    }
+
+    if (
+        evento.key === "ArrowLeft" ||
+        evento.key === "PageUp"
+    ) {
+        evento.preventDefault();
+        irAnterior();
+    }
+
+    if (evento.key === "Home") mostrarSlide(0);
+
+    if (evento.key === "End") mostrarSlide(slides.length - 1);
+
+});
+
+/* TELA CHEIA */
+
+telaCheia.addEventListener("click", async function() {
+
+    try {
+
+        if (!document.fullscreenElement) {
+            await document.documentElement.requestFullscreen();
+        } else {
+            await document.exitFullscreen();
+        }
+
+    } catch (erro) {
+        alert("Não foi possível ativar a tela cheia neste navegador.");
+    }
+
+});
+
+mostrarSlide(0);
+
+/* =========================================
+   CONSULTA BÍBLICA
+========================================= */
+
+const modal = document.getElementById("modalBiblia");
+const fecharModal = document.getElementById("fecharModal");
+
+const tituloModal = document.getElementById("tituloModal");
+const versaoModal = document.getElementById("versaoModal");
+const textoModal = document.getElementById("textoModal");
+const explicacaoModal = document.getElementById("explicacaoModal");
+const linkOnline = document.getElementById("linkOnline");
+
+const livros = {
+    "Gênesis":"genesis",
+    "Êxodo":"exodus",
+    "Levítico":"leviticus",
+    "Números":"numbers",
+    "Deuteronômio":"deuteronomy",
+    "Josué":"joshua",
+    "Juízes":"judges",
+    "Rute":"ruth",
+    "1 Samuel":"1-samuel",
+    "2 Samuel":"2-samuel",
+    "1 Reis":"1-kings",
+    "2 Reis":"2-kings",
+    "1 Crônicas":"1-chronicles",
+    "2 Crônicas":"2-chronicles",
+    "Esdras":"ezra",
+    "Neemias":"nehemiah",
+    "Ester":"esther",
+    "Jó":"job",
+    "Salmos":"psalms",
+    "Provérbios":"proverbs",
+    "Eclesiastes":"ecclesiastes",
+    "Cantares":"song-of-solomon",
+    "Isaías":"isaiah",
+    "Jeremias":"jeremiah",
+    "Lamentações":"lamentations",
+    "Ezequiel":"ezekiel",
+    "Daniel":"daniel",
+    "Oséias":"hosea",
+    "Joel":"joel",
+    "Amós":"amos",
+    "Obadias":"obadiah",
+    "Jonas":"jonah",
+    "Miqueias":"micah",
+    "Naum":"nahum",
+    "Habacuque":"habakkuk",
+    "Sofonias":"zephaniah",
+    "Ageu":"haggai",
+    "Zacarias":"zechariah",
+    "Malaquias":"malachi",
+    "Mateus":"matthew",
+    "Marcos":"mark",
+    "Lucas":"luke",
+    "João":"john",
+    "Atos":"acts",
+    "Romanos":"romans",
+    "1 Coríntios":"1-corinthians",
+    "2 Coríntios":"2-corinthians",
+    "Gálatas":"galatians",
+    "Efésios":"ephesians",
+    "Filipenses":"philippians",
+    "Colossenses":"colossians",
+    "1 Tessalonicenses":"1-thessalonians",
+    "2 Tessalonicenses":"2-thessalonians",
+    "1 Timóteo":"1-timothy",
+    "2 Timóteo":"2-timothy",
+    "Tito":"titus",
+    "Filemom":"philemon",
+    "Hebreus":"hebrews",
+    "Tiago":"james",
+    "1 Pedro":"1-peter",
+    "2 Pedro":"2-peter",
+    "1 João":"1-john",
+    "2 João":"2-john",
+    "3 João":"3-john",
+    "Judas":"jude",
+    "Apocalipse":"revelation"
+};
+
+/* EXPLICAÇÕES DAS PASSAGENS */
+
+const explicacoes = {
+
+    "Lucas 22:42": `
+        <p>Jesus apresenta ao Pai sua angústia diante do sofrimento que enfrentaria. Sua oração termina com uma declaração de submissão à vontade divina.</p>
+        <p><strong>Aplicação:</strong> podemos apresentar nossas aflições a Deus e continuar confiando nele.</p>
+    `,
+
+    "Tiago 4:7": `
+        <p>Tiago ensina que a resistência ao diabo está ligada à submissão a Deus. O contexto trata da humildade, do arrependimento e da aproximação do Senhor.</p>
+        <p><strong>Aplicação:</strong> a batalha espiritual começa com uma vida rendida a Deus.</p>
+    `,
+
+    "Mateus 26:39": `
+        <p>Jesus ora ao Pai e manifesta sua angústia diante do cálice que estava prestes a beber. Ele demonstra confiança e submissão.</p>
+        <p><strong>Aplicação:</strong> podemos ser sinceros diante de Deus sem abandonar a obediência.</p>
+    `,
+
+    "Mateus 26:41": `
+        <p>Jesus orienta os discípulos a vigiarem e orarem para não entrarem em tentação.</p>
+        <p><strong>Aplicação:</strong> a vigilância espiritual precisa ser acompanhada de oração.</p>
+    `,
+
+    "Filipenses 2:8": `
+        <p>Paulo apresenta a humildade de Cristo, que foi obediente até a morte de cruz.</p>
+        <p><strong>Aplicação:</strong> o discípulo deve desenvolver humildade e disposição para servir.</p>
+    `,
+
+    "João 14:15": `
+        <p>Jesus relaciona o amor a ele à guarda de seus mandamentos.</p>
+        <p><strong>Aplicação:</strong> o amor a Cristo se manifesta em uma vida de obediência.</p>
+    `,
+
+    "Provérbios 3:5-6": `
+        <p>O texto ensina a confiar no Senhor de todo o coração e reconhecê-lo em todos os caminhos.</p>
+        <p><strong>Aplicação:</strong> devemos buscar a direção de Deus em nossas decisões.</p>
+    `,
+
+    "Hebreus 5:8-9": `
+        <p>A passagem apresenta a obediência de Cristo em meio ao sofrimento e sua obra como Salvador.</p>
+        <p><strong>Aplicação:</strong> a fidelidade a Deus deve permanecer mesmo diante das dificuldades.</p>
+    `,
+
+    "Efésios 6:10-18": `
+        <p>Paulo ensina os cristãos a fortalecerem-se no Senhor e a revestirem-se da armadura de Deus.</p>
+        <p><strong>Aplicação:</strong> a resistência espiritual depende dos recursos que Deus concede.</p>
+    `,
+
+    "1 Pedro 5:8-9": `
+        <p>Pedro orienta os cristãos a serem sóbrios, vigilantes e firmes na fé.</p>
+        <p><strong>Aplicação:</strong> precisamos permanecer atentos e firmes em Cristo.</p>
+    `,
+
+    "João 6:38": `
+        <p>Jesus declara que veio para fazer a vontade daquele que o enviou.</p>
+        <p><strong>Aplicação:</strong> o propósito de Deus deve orientar nossa vida.</p>
+    `,
+
+    "1 Coríntios 15:3-8": `
+        <p>Paulo apresenta o testemunho da morte, sepultamento e ressurreição de Cristo.</p>
+        <p><strong>Aplicação:</strong> nossa esperança está fundamentada na ressurreição de Jesus.</p>
+    `
+};
+
+function interpretar(ref) {
+
+    const texto = ref.trim();
+
+    const resultado = texto.match(
+        /^(.+?)\s+(\d+)(?::(\d+)(?:-(\d+))?)?$/
+    );
+
+    if (!resultado) return null;
+
+    const nomeLivro = resultado[1].trim();
+
+    if (!livros[nomeLivro]) return null;
+
+    return {
+        livro: nomeLivro,
+        slug: livros[nomeLivro],
+        capitulo: resultado[2],
+        versiculo: resultado[3] || "",
+        final: resultado[4] || "",
+        referencia: texto
+    };
+}
+
+function abrirModalBiblia() {
+    modal.classList.add("aberto");
+    modal.setAttribute("aria-hidden", "false");
+}
+
+function fecharModalBiblia() {
+    modal.classList.remove("aberto");
+    modal.setAttribute("aria-hidden", "true");
+}
+
+async function consultarBiblia(referencia) {
+
+    const dados = interpretar(referencia);
+
+    if (!dados) {
+        alert("Referência bíblica inválida: " + referencia);
+        return;
+    }
+
+    abrirModalBiblia();
+
+    tituloModal.textContent = dados.referencia;
+    versaoModal.textContent = "Carregando texto bíblico...";
+    textoModal.textContent = "Consultando passagem...";
+    explicacaoModal.innerHTML = "";
+
+    linkOnline.href = "https://www.bibliaonline.com.br/arc";
+
+    const chave = dados.referencia;
+
+    explicacaoModal.innerHTML = explicacoes[chave] || `
+        <p>Leia a passagem em seu contexto, observando os versículos anteriores e posteriores.</p>
+        <p><strong>Orientação:</strong> considere o propósito do autor, os destinatários e a relação do texto com o tema da submissão a Deus.</p>
+    `;
+
+    try {
+
+        let endpoint =
+            "https://api.midvash.com/v1/alm1911/" +
+            dados.slug + "/" +
+            dados.capitulo;
+
+        if (dados.versiculo) {
+
+            endpoint += "/" + dados.versiculo;
+
+            if (dados.final) {
+                endpoint += "-" + dados.final;
+            }
+        }
+
+        const resposta = await fetch(endpoint);
+
+        if (!resposta.ok) {
+            throw new Error("Consulta indisponível.");
+        }
+
+        const resultado = await resposta.json();
+
+        if (!resultado.data || !resultado.data.text) {
+            throw new Error("Texto não encontrado.");
+        }
+
+        textoModal.textContent = resultado.data.text;
+
+        versaoModal.textContent =
+            "Almeida 1911 • Texto histórico de consulta";
+
+    } catch (erro) {
+
+        textoModal.textContent =
+            "Não foi possível carregar o texto automaticamente. " +
+            "Consulte a passagem pelo botão abaixo.";
+
+        versaoModal.textContent =
+            "Consulta bíblica online";
+
+    }
+}
+
+/* LINKS DOS SLIDES */
+
+document.querySelectorAll(".ref").forEach(function(botao) {
+
+    botao.addEventListener("click", function() {
+
+        consultarBiblia(botao.dataset.ref);
+
+    });
+
+});
+
+/* FECHAMENTO DO POPUP */
+
+fecharModal.addEventListener("click", fecharModalBiblia);
+
+modal.addEventListener("click", function(evento) {
+
+    if (evento.target === modal) {
+        fecharModalBiblia();
+    }
+
+});
+
+</script>
+
+<a href="./01roteiro.html" target="_blank" rel="noopener noreferrer"
+   style="
+   position:fixed !important;
+   right:15px !important;
+   bottom:15px !important;
+   z-index:999999 !important;
+   display:flex !important;
+   align-items:center;
+   justify-content:center;
+   width:32px;
+   height:32px;
+   border-radius:50%;
+   background:#061f39;
+   border:1px solid #c9a45c;
+   color:#c9a45c;
+   text-decoration:none;
+   font:12px Arial;
+   opacity:.65;
+   ">
+   R
+</a>
+
+</body>
+</html>

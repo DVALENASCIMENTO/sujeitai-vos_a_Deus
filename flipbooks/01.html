@@ -1,0 +1,1969 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sujeitar-se a Deus — A Submissão de Jesus no Getsêmani | Ministério Atalaia</title>
+
+<meta name="description" content="Estudo bíblico: Sujeitar-se a Deus — A submissão de Jesus no Getsêmani. Ministério Atalaia.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #061f39;
+    --navy-light: #0b2d4e;
+    --gold: #c5a15b;
+    --gold-light: #e0c78e;
+    --cream: #f5f0e5;
+    --paper: #fffdf7;
+    --ink: #292820;
+    --muted: #777367;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #153b5b 0%, #06182b 55%, #030d18 100%);
+    color: var(--cream);
+    font-family: "Inter", sans-serif;
+    padding: 35px 18px 45px;
+}
+
+/* CABEÇALHO */
+
+.topo {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 28px;
+}
+
+.marca {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.topo h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(34px, 5vw, 55px);
+    line-height: 1;
+    color: var(--cream);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.topo h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(21px, 3vw, 29px);
+    font-weight: 500;
+    color: var(--gold-light);
+    margin-top: 10px;
+}
+
+.linha-dourada {
+    width: 90px;
+    height: 2px;
+    background: var(--gold);
+    margin: 20px auto;
+}
+
+.topo p {
+    font-size: 13px;
+    color: #c8d0d8;
+    letter-spacing: 1px;
+}
+
+/* ÁREA DO LIVRO */
+
+.livro-container {
+    max-width: 1180px;
+    margin: auto;
+}
+
+.livro {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    perspective: 1800px;
+    min-height: 650px;
+    filter: drop-shadow(0 25px 35px rgba(0,0,0,.45));
+}
+
+.pagina {
+    width: 50%;
+    min-height: 650px;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,.035), transparent 8%),
+        var(--paper);
+    color: var(--ink);
+    padding: 52px 55px 55px;
+    position: relative;
+    overflow: hidden;
+    display: none;
+    animation: aparecer .35s ease;
+}
+
+.pagina.visivel {
+    display: block;
+}
+
+.pagina.esquerda {
+    border-right: 1px solid #d9d1bf;
+    border-radius: 5px 0 0 5px;
+    box-shadow: inset -12px 0 18px rgba(0,0,0,.035);
+}
+
+.pagina.direita {
+    border-radius: 0 5px 5px 0;
+    box-shadow: inset 12px 0 18px rgba(0,0,0,.035);
+    background:
+        linear-gradient(270deg, rgba(0,0,0,.035), transparent 8%),
+        var(--paper);
+}
+
+@keyframes aparecer {
+    from { opacity: .65; transform: rotateY(-2deg); }
+    to { opacity: 1; transform: rotateY(0); }
+}
+
+/* CABEÇALHO E RODAPÉ DAS PÁGINAS */
+
+.pagina-cabecalho {
+    font-size: 9px;
+    color: #8b7955;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #d8c9a8;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.pagina-rodape {
+    position: absolute;
+    bottom: 22px;
+    left: 55px;
+    right: 55px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ded7c8;
+    padding-top: 10px;
+    color: #928b7b;
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.pagina-conteudo {
+    padding-bottom: 45px;
+}
+
+.pagina h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 32px;
+    line-height: 1.08;
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.pagina h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    color: #8a682e;
+    margin: 22px 0 9px;
+    font-weight: 700;
+}
+
+.pagina h4 {
+    color: var(--navy);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 17px 0 7px;
+}
+
+.pagina p {
+    font-size: 11.5px;
+    line-height: 1.85;
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+.pagina ul,
+.pagina ol {
+    padding-left: 19px;
+    margin: 8px 0 14px;
+}
+
+.pagina li {
+    font-size: 11px;
+    line-height: 1.75;
+    margin-bottom: 5px;
+}
+
+.referencia {
+    color: #87652e;
+    font-weight: 700;
+}
+
+.texto-chave {
+    background: #f2ead8;
+    border-left: 3px solid var(--gold);
+    padding: 15px 17px;
+    margin: 17px 0;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    line-height: 1.4;
+    color: #4b402d;
+}
+
+.texto-chave small {
+    display: block;
+    font-family: "Inter", sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    color: #8a682e;
+    margin-top: 8px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.destaque {
+    color: var(--navy);
+    font-weight: 700;
+}
+
+.capa-conteudo {
+    text-align: center;
+    padding-top: 75px;
+}
+
+.capa-conteudo .ministerio {
+    color: #98753a;
+    font-size: 10px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.capa-conteudo h2 {
+    font-size: 43px;
+    margin-bottom: 8px;
+}
+
+.capa-conteudo h3 {
+    font-size: 28px;
+    color: #98753a;
+    line-height: 1.1;
+    margin: 0 auto 25px;
+    max-width: 350px;
+}
+
+.capa-conteudo .versiculo {
+    max-width: 350px;
+    margin: 35px auto;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 19px;
+    line-height: 1.5;
+    font-style: italic;
+}
+
+.capa-conteudo .autor {
+    margin-top: 65px;
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* CONTROLES */
+
+.controles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin: 25px auto 15px;
+}
+
+.controles button {
+    border: 1px solid var(--gold);
+    background: transparent;
+    color: var(--gold-light);
+    padding: 12px 22px;
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .25s;
+    border-radius: 3px;
+}
+
+.controles button:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.controles button:disabled {
+    opacity: .35;
+    cursor: not-allowed;
+}
+
+.paginacao {
+    color: #d7c49b;
+    font-size: 12px;
+    min-width: 95px;
+    text-align: center;
+}
+
+.instrucao {
+    text-align: center;
+    color: #9eacb8;
+    font-size: 10px;
+    letter-spacing: .5px;
+    margin-top: 12px;
+}
+
+.assinatura {
+    text-align: center;
+    color: #9eacb8;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 35px;
+    text-transform: uppercase;
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+    body {
+        padding: 25px 10px 35px;
+    }
+
+    .topo {
+        margin-bottom: 22px;
+    }
+
+    .livro {
+        min-height: 650px;
+    }
+
+    .pagina {
+        width: 100%;
+        min-height: 650px;
+        padding: 38px 27px 55px;
+        border-radius: 5px !important;
+        border: none !important;
+        box-shadow: 0 10px 30px rgba(0,0,0,.3) !important;
+    }
+
+    .pagina.esquerda {
+        display: none;
+    }
+
+    .pagina.direita {
+        display: none;
+    }
+
+    .pagina.mobile-visivel {
+        display: block;
+    }
+
+    .pagina h2 {
+        font-size: 29px;
+    }
+
+    .pagina h3 {
+        font-size: 21px;
+    }
+
+    .pagina p {
+        font-size: 11.5px;
+    }
+
+    .pagina li {
+        font-size: 11px;
+    }
+
+    .pagina-rodape {
+        left: 27px;
+        right: 27px;
+    }
+
+    .capa-conteudo {
+        padding-top: 65px;
+    }
+
+    .capa-conteudo h2 {
+        font-size: 37px;
+    }
+
+    .controles {
+        gap: 8px;
+    }
+
+    .controles button {
+        padding: 11px 14px;
+        font-size: 11px;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .topo,
+    .controles,
+    .instrucao,
+    .assinatura {
+        display: none;
+    }
+
+    .livro {
+        display: block;
+        filter: none;
+    }
+
+    .pagina {
+        display: block !important;
+        width: 100%;
+        min-height: auto;
+        page-break-after: always;
+        box-shadow: none;
+    }
+}
+
+
+/* =========================================
+   REFERÊNCIAS BÍBLICAS CLICÁVEIS
+========================================= */
+
+.referencia-link {
+    display: inline;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: #98702f;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.referencia-link:hover {
+    color: #c0923e;
+    text-decoration-style: solid;
+}
+
+/* =========================================
+   POPUP BÍBLICO
+========================================= */
+
+.modal-biblia {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background: rgba(1, 12, 23, .88);
+    backdrop-filter: blur(5px);
+}
+
+.modal-biblia.aberto {
+    display: flex;
+}
+
+.modal-biblia-conteudo {
+    width: 100%;
+    max-width: 680px;
+    max-height: 88vh;
+    overflow-y: auto;
+    position: relative;
+    background: #fffdf7;
+    color: #292820;
+    border: 1px solid #c5a15b;
+    border-radius: 5px;
+    padding: 30px;
+    box-shadow: 0 25px 70px rgba(0,0,0,.5);
+    animation: modalEntrada .25s ease;
+}
+
+@keyframes modalEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-fechar {
+    position: absolute;
+    top: 13px;
+    right: 16px;
+    width: 35px;
+    height: 35px;
+    border: 1px solid #d8c9a8;
+    border-radius: 50%;
+    background: transparent;
+    color: #061f39;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.modal-identidade {
+    color: #98753a;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.modal-biblia-conteudo h2 {
+    color: #061f39;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 34px;
+    line-height: 1.1;
+    margin: 0 40px 8px 0;
+}
+
+.modal-versao {
+    color: #8b7955;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+    text-transform: uppercase;
+}
+
+.modal-texto-biblico {
+    background: #f3eddf;
+    border-left: 3px solid #c5a15b;
+    padding: 20px;
+    margin: 18px 0;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 19px;
+    line-height: 1.65;
+}
+
+.modal-explicacao {
+    margin-top: 22px;
+}
+
+.modal-explicacao h3 {
+    color: #061f39;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 24px;
+    margin-bottom: 9px;
+}
+
+.modal-explicacao p {
+    color: #49463e;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+.modal-fonte {
+    color: #777367;
+    font-size: 10px;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+.modal-link-online {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 18px;
+    background: #061f39;
+    border: 1px solid #c5a15b;
+    border-radius: 3px;
+    color: #f5f0e5;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    transition: .2s;
+}
+
+.modal-link-online:hover {
+    background: #c5a15b;
+    color: #061f39;
+}
+
+.modal-carregando {
+    color: #777367;
+    font-size: 13px;
+    padding: 20px 0;
+}
+
+@media(max-width: 600px) {
+    .modal-biblia-conteudo {
+        padding: 23px 19px;
+        max-height: 90vh;
+    }
+
+    .modal-biblia-conteudo h2 {
+        font-size: 29px;
+    }
+
+    .modal-texto-biblico {
+        font-size: 17px;
+        padding: 15px;
+    }
+}
+
+
+</style>
+</head>
+
+<body>
+
+<header class="topo">
+    <div class="marca">Ministério Atalaia</div>
+
+    <h1>Sujeitai-vos a Deus</h1>
+
+    <h2>Resisti ao Diabo e Ele Fugirá de Vós</h2>
+
+    <div class="linha-dourada"></div>
+
+    <p>ESTUDO BÍBLICO • SÉRIE: SUJEITAI-VOS A DEUS</p>
+</header>
+
+<main class="livro-container">
+
+<div class="livro" id="livro">
+
+    <!-- PÁGINA 1 -->
+    <section class="pagina direita mobile-visivel">
+        <div class="pagina-cabecalho">Ministério Atalaia • Estudo Bíblico</div>
+
+        <div class="pagina-conteudo capa-conteudo">
+            <div class="ministerio">MINISTÉRIO ATALAIA</div>
+
+            <h2>SUJEITAR-SE<br>A DEUS</h2>
+
+            <h3>A submissão de Jesus no Getsêmani</h3>
+
+            <div class="linha-dourada"></div>
+
+            <p class="versiculo">
+                “Todavia, não se faça a minha vontade, mas a tua.”
+            </p>
+
+            <p class="referencia">LUCAS 22:42 • ARC</p>
+
+            <p class="autor">Estudo bíblico</p>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>01</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 2 -->
+    <section class="pagina esquerda">
+        <div class="pagina-cabecalho">Sujeitai-vos a Deus • Lucas 22:39-46</div>
+
+        <div class="pagina-conteudo">
+            <h2>Apresentação do estudo</h2>
+
+            <h3>Objetivo</h3>
+
+            <p>Compreender, por meio da experiência de Jesus no Getsêmani, que sujeitar-se a Deus significa confiar no Pai, submeter a própria vontade à vontade divina e permanecer obediente mesmo diante do sofrimento.</p>
+
+            <h3>Texto bíblico principal</h3>
+
+            <p class="referencia">Lucas 22:39-46 (ARC)</p>
+
+            <h3>Texto-chave</h3>
+
+            <div class="texto-chave">
+                “Todavia, não se faça a minha vontade, mas a tua.”
+                <small>Lucas 22:42</small>
+            </div>
+
+            <h3>Referências centrais</h3>
+
+            <ul>
+                <li>Mateus 26:36-46</li>
+                <li>Marcos 14:32-42</li>
+                <li>Filipenses 2:5-8</li>
+                <li>Hebreus 5:7-9</li>
+                <li>Tiago 4:7</li>
+            </ul>
+
+            <p>Este estudo apresenta o Getsêmani como uma das mais profundas demonstrações de submissão, confiança e obediência ao Pai encontradas nas Escrituras.</p>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>02</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 3 -->
+    <section class="pagina direita">
+        <div class="pagina-cabecalho">Sujeitar-se a Deus • Introdução</div>
+
+        <div class="pagina-conteudo">
+            <h2>1. O que significa sujeitar-se a Deus?</h2>
+
+            <p>Sujeitar-se a Deus é reconhecer sua autoridade, confiar em sua sabedoria e colocar sua vontade acima dos nossos desejos. Não significa apenas declarar que Deus é Senhor, mas demonstrar essa verdade por meio de atitudes de obediência.</p>
+
+            <div class="texto-chave">
+                “Sujeitai-vos, pois, a Deus; resisti ao diabo, e ele fugirá de vós.”
+                <small>Tiago 4:7</small>
+            </div>
+
+            <p>A submissão bíblica nasce de um coração humilde diante do Senhor. Deus resiste aos soberbos, mas concede graça aos humildes.</p>
+
+            <h3>Referências para estudo</h3>
+
+            <ul>
+                <li><span class="referencia">Provérbios 3:5-6</span> — confiar no Senhor de todo o coração.</li>
+                <li><span class="referencia">Provérbios 16:3</span> — entregar ao Senhor as nossas obras.</li>
+                <li><span class="referencia">Romanos 12:1-2</span> — apresentar o corpo e renovar a mente.</li>
+                <li><span class="referencia">1 Pedro 5:5-6</span> — revestir-se de humildade.</li>
+                <li><span class="referencia">Salmos 37:5</span> — entregar o caminho ao Senhor.</li>
+                <li><span class="referencia">Salmos 40:8</span> — deleitar-se em fazer a vontade de Deus.</li>
+            </ul>
+
+            <h3>Uma verdade fundamental</h3>
+
+            <p>A submissão não é uma atitude limitada às palavras. Ela se manifesta quando obedecemos à Palavra, mesmo quando a obediência exige renúncia.</p>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>03</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 4 -->
+    <section class="pagina esquerda">
+        <div class="pagina-cabecalho">Sujeitar-se a Deus • O Getsêmani</div>
+
+        <div class="pagina-conteudo">
+            <h2>2. Jesus no Getsêmani</h2>
+
+            <p>Na noite em que seria traído, Jesus foi com seus discípulos ao monte das Oliveiras. Ali, afastou-se para orar. O momento antecedia sua prisão, julgamento e crucificação.</p>
+
+            <p>Os Evangelhos apresentam esse acontecimento com detalhes complementares:</p>
+
+            <ul>
+                <li><span class="referencia">Mateus 26:36-46</span> — Jesus ora e se submete à vontade do Pai.</li>
+                <li><span class="referencia">Marcos 14:32-42</span> — a angústia de Jesus e a necessidade de vigilância.</li>
+                <li><span class="referencia">Lucas 22:39-46</span> — a oração, a agonia e o fortalecimento de Jesus.</li>
+                <li><span class="referencia">João 18:1-11</span> — a prisão de Jesus no jardim.</li>
+            </ul>
+
+            <h3>O contexto espiritual</h3>
+
+            <p>Jesus sabia o que estava diante dele. Conhecia a missão que havia recebido do Pai e não foi surpreendido pelos acontecimentos.</p>
+
+            <p>Ele havia anunciado aos discípulos que seria entregue, sofreria, morreria e ressuscitaria.</p>
+
+            <ul>
+                <li><span class="referencia">Mateus 16:21</span> — Jesus anuncia sua morte e ressurreição.</li>
+                <li><span class="referencia">Marcos 10:32-34</span> — anúncio de sua entrega e crucificação.</li>
+                <li><span class="referencia">Lucas 18:31-33</span> — Jesus anuncia o cumprimento das profecias.</li>
+            </ul>
+
+            <div class="texto-chave">
+                Jesus não enfrentou o Getsêmani sem conhecer o propósito do Pai. Ele entrou naquele momento em oração e permaneceu obediente.
+            </div>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>04</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 5 -->
+    <section class="pagina direita">
+        <div class="pagina-cabecalho">Sujeitar-se a Deus • A vida de oração</div>
+
+        <div class="pagina-conteudo">
+            <h2>3. O Getsêmani: lugar de oração e entrega</h2>
+
+            <p>Antes de enfrentar a cruz, Jesus buscou o Pai em oração. Sua atitude demonstra que a oração não deve ser lembrada somente nos momentos tranquilos, mas especialmente nas horas de angústia e decisão.</p>
+
+            <h3>Jesus cultivava uma vida de oração</h3>
+
+            <ul>
+                <li><span class="referencia">Marcos 1:35</span> — Jesus se levantava de madrugada para orar.</li>
+                <li><span class="referencia">Lucas 5:16</span> — Jesus retirava-se para lugares desertos e orava.</li>
+                <li><span class="referencia">Lucas 6:12</span> — Jesus passou a noite em oração.</li>
+                <li><span class="referencia">Mateus 14:23</span> — Jesus subiu ao monte para orar a sós.</li>
+                <li><span class="referencia">João 17</span> — a oração sacerdotal de Jesus.</li>
+            </ul>
+
+            <h3>A oração fortalece a vigilância</h3>
+
+            <div class="texto-chave">
+                “Vigiai e orai, para que não entreis em tentação.”
+                <small>Mateus 26:41</small>
+            </div>
+
+            <p>Jesus ensinou que a vigilância espiritual precisa estar acompanhada da oração. Os discípulos foram advertidos porque estavam dormindo enquanto deveriam permanecer atentos.</p>
+
+            <h3>Outras referências</h3>
+
+            <ul>
+                <li><span class="referencia">Efésios 6:18</span> — orar em todo tempo.</li>
+                <li><span class="referencia">Filipenses 4:6-7</span> — apresentar a Deus as petições.</li>
+                <li><span class="referencia">Colossenses 4:2</span> — perseverar em oração.</li>
+                <li><span class="referencia">1 Tessalonicenses 5:17</span> — orar sem cessar.</li>
+                <li><span class="referencia">1 Pedro 4:7</span> — ser sóbrio e vigiar em oração.</li>
+            </ul>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>05</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 6 -->
+    <section class="pagina esquerda">
+        <div class="pagina-cabecalho">Sujeitar-se a Deus • A vontade do Pai</div>
+
+        <div class="pagina-conteudo">
+            <h2>4. A vontade humana diante da vontade divina</h2>
+
+            <p>Nos relatos do Getsêmani, Jesus expressa a profundidade de sua angústia diante do sofrimento que estava prestes a enfrentar. Ele pede que, se possível, aquele cálice passe dele. Entretanto, sua oração termina com uma declaração de submissão ao Pai.</p>
+
+            <div class="texto-chave">
+                “Meu Pai, se é possível, passa de mim este cálice; todavia, não seja como eu quero, mas como tu queres.”
+                <small>Mateus 26:39</small>
+            </div>
+
+            <h3>O cálice do sofrimento</h3>
+
+            <p>Na linguagem bíblica, o cálice pode representar uma porção ou experiência determinada por Deus. Em diferentes textos, aparece associado ao juízo e ao sofrimento.</p>
+
+            <ul>
+                <li><span class="referencia">Salmos 75:8</span> — o cálice da indignação.</li>
+                <li><span class="referencia">Isaías 51:17</span> — o cálice da ira.</li>
+                <li><span class="referencia">Jeremias 25:15</span> — o cálice do vinho do furor.</li>
+                <li><span class="referencia">João 18:11</span> — Jesus declara que deve beber o cálice dado pelo Pai.</li>
+            </ul>
+
+            <h3>A angústia não significou desobediência</h3>
+
+            <p>Jesus experimentou sofrimento real. Sua angústia não foi sinal de rebeldia, mas demonstra a realidade de sua humanidade. Ele enfrentou a dor sem abandonar sua missão.</p>
+
+            <ul>
+                <li><span class="referencia">Isaías 53:3-5</span> — o Servo sofredor.</li>
+                <li><span class="referencia">Hebreus 4:15</span> — Jesus foi tentado, mas sem pecado.</li>
+                <li><span class="referencia">Hebreus 5:7</span> — orações e súplicas com grande clamor e lágrimas.</li>
+                <li><span class="referencia">Salmos 22:1-2</span> — o clamor em meio à aflição.</li>
+            </ul>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>06</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 7 -->
+    <section class="pagina direita">
+        <div class="pagina-cabecalho">Sujeitar-se a Deus • Obediência</div>
+
+        <div class="pagina-conteudo">
+            <h2>5. “Não se faça a minha vontade, mas a tua”</h2>
+
+            <p>Essa declaração é o centro da lição do Getsêmani. Jesus não colocou sua vontade acima da missão recebida do Pai. Mesmo diante do sofrimento, permaneceu decidido a cumprir o propósito divino.</p>
+
+            <div class="texto-chave">
+                “Todavia, não se faça a minha vontade, mas a tua.”
+                <small>Lucas 22:42</small>
+            </div>
+
+            <h3>A obediência de Jesus</h3>
+
+            <ul>
+                <li><span class="referencia">João 4:34</span> — fazer a vontade daquele que enviou Jesus.</li>
+                <li><span class="referencia">João 5:19</span> — o Filho age em perfeita unidade com o Pai.</li>
+                <li><span class="referencia">João 5:30</span> — Jesus não busca sua própria vontade.</li>
+                <li><span class="referencia">João 6:38</span> — Jesus veio fazer a vontade do Pai.</li>
+                <li><span class="referencia">João 8:29</span> — Jesus faz sempre o que agrada ao Pai.</li>
+                <li><span class="referencia">João 14:31</span> — Jesus demonstra seu amor ao Pai por sua obediência.</li>
+            </ul>
+
+            <h3>Obediência até a morte</h3>
+
+            <div class="texto-chave">
+                “E, achado na forma de homem, humilhou-se a si mesmo, sendo obediente até à morte e morte de cruz.”
+                <small>Filipenses 2:8</small>
+            </div>
+
+            <p>O apóstolo Paulo apresenta a humildade e a obediência de Cristo como modelo para a vida dos discípulos.</p>
+
+            <ul>
+                <li><span class="referencia">Romanos 5:19</span> — pela obediência de um muitos serão feitos justos.</li>
+                <li><span class="referencia">Hebreus 5:8-9</span> — Cristo aprendeu a obediência pelas coisas que sofreu.</li>
+                <li><span class="referencia">1 Pedro 2:21-23</span> — Cristo deixou exemplo para seguirmos seus passos.</li>
+            </ul>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>07</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 8 -->
+    <section class="pagina esquerda">
+        <div class="pagina-cabecalho">Sujeitar-se a Deus • Vida do discípulo</div>
+
+        <div class="pagina-conteudo">
+            <h2>6. A submissão como marca do discípulo</h2>
+
+            <p>O discípulo de Cristo é chamado a viver em obediência. Não basta conhecer os ensinamentos de Jesus; é necessário praticá-los.</p>
+
+            <h3>Submissão à Palavra</h3>
+
+            <ul>
+                <li><span class="referencia">João 14:15</span> — o amor a Cristo se manifesta na obediência.</li>
+                <li><span class="referencia">João 14:21</span> — aquele que guarda os mandamentos demonstra amor.</li>
+                <li><span class="referencia">Tiago 1:22</span> — praticar a Palavra e não apenas ouvi-la.</li>
+                <li><span class="referencia">1 João 2:3-6</span> — guardar os mandamentos e andar como Cristo andou.</li>
+            </ul>
+
+            <h3>Submissão com humildade</h3>
+
+            <ul>
+                <li><span class="referencia">Tiago 4:6-10</span> — Deus concede graça aos humildes.</li>
+                <li><span class="referencia">1 Pedro 5:6</span> — humilhar-se debaixo da potente mão de Deus.</li>
+                <li><span class="referencia">Filipenses 2:3-5</span> — considerar os outros e ter o mesmo sentimento de Cristo.</li>
+                <li><span class="referencia">Miqueias 6:8</span> — andar humildemente com Deus.</li>
+            </ul>
+
+            <h3>Submissão e confiança</h3>
+
+            <ul>
+                <li><span class="referencia">Salmos 37:5</span> — entregar o caminho ao Senhor.</li>
+                <li><span class="referencia">Provérbios 3:5-6</span> — confiar no Senhor de todo o coração.</li>
+                <li><span class="referencia">Isaías 26:3-4</span> — confiar continuamente no Senhor.</li>
+                <li><span class="referencia">Romanos 8:28</span> — Deus opera em favor daqueles que o amam.</li>
+            </ul>
+
+            <p>Submeter-se a Deus não significa compreender antecipadamente todos os seus caminhos. Significa confiar naquele que conhece todas as coisas.</p>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>08</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 9 -->
+    <section class="pagina direita">
+        <div class="pagina-cabecalho">Sujeitar-se a Deus • Cruz e ressurreição</div>
+
+        <div class="pagina-conteudo">
+            <h2>7. Do Getsêmani à cruz e à ressurreição</h2>
+
+            <p>A oração de Jesus no Getsêmani não terminou em desistência. Ele se levantou, encontrou os discípulos e enfrentou os acontecimentos que culminariam na crucificação.</p>
+
+            <h3>Jesus entregou sua vida</h3>
+
+            <ul>
+                <li><span class="referencia">João 10:17-18</span> — Jesus declara que entrega sua vida voluntariamente.</li>
+                <li><span class="referencia">Isaías 53:4-7</span> — o Servo leva sobre si as nossas dores.</li>
+                <li><span class="referencia">1 Pedro 3:18</span> — Cristo padeceu uma vez pelos pecados.</li>
+                <li><span class="referencia">Efésios 5:2</span> — Cristo se entregou por nós.</li>
+                <li><span class="referencia">Gálatas 2:20</span> — o Filho de Deus amou e se entregou.</li>
+            </ul>
+
+            <h3>A ressurreição confirma a vitória</h3>
+
+            <ul>
+                <li><span class="referencia">Mateus 28:5-6</span> — Jesus ressuscitou.</li>
+                <li><span class="referencia">Lucas 24:5-7</span> — o anúncio da ressurreição.</li>
+                <li><span class="referencia">Atos 2:23-24</span> — Deus ressuscitou Jesus.</li>
+                <li><span class="referencia">1 Coríntios 15:3-8</span> — testemunho da morte e ressurreição.</li>
+                <li><span class="referencia">Apocalipse 1:17-18</span> — Cristo vive pelos séculos dos séculos.</li>
+            </ul>
+
+            <div class="texto-chave">
+                O Getsêmani revela a submissão de Jesus; a cruz revela seu sacrifício; a ressurreição proclama sua vitória.
+            </div>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>09</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 10 -->
+    <section class="pagina esquerda">
+        <div class="pagina-cabecalho">Sujeitar-se a Deus • Aplicação</div>
+
+        <div class="pagina-conteudo">
+            <h2>8. Como praticar a submissão a Deus?</h2>
+
+            <p>A experiência de Jesus no Getsêmani nos ensina princípios que devem ser aplicados diariamente.</p>
+
+            <h3>1. Buscar a Deus em oração</h3>
+            <p>Não enfrentar as lutas espirituais confiando apenas na própria força. <span class="referencia">Filipenses 4:6-7; Efésios 6:18.</span></p>
+
+            <h3>2. Conhecer e obedecer à Palavra</h3>
+            <p>A submissão precisa estar fundamentada na vontade revelada de Deus. <span class="referencia">Salmos 119:105; Tiago 1:22.</span></p>
+
+            <h3>3. Reconhecer a autoridade de Deus</h3>
+            <p>Deus é soberano e seus caminhos são superiores aos nossos. <span class="referencia">Isaías 55:8-9; Romanos 11:33-36.</span></p>
+
+            <h3>4. Renunciar ao pecado</h3>
+            <p>Não podemos declarar submissão a Deus enquanto escolhemos permanecer deliberadamente na desobediência. <span class="referencia">Romanos 6:12-14; 1 João 1:9.</span></p>
+
+            <h3>5. Confiar durante as dificuldades</h3>
+            <p>A confiança em Deus não depende da ausência de sofrimento. <span class="referencia">Salmos 46:1; Romanos 8:35-39.</span></p>
+
+            <h3>6. Cultivar humildade</h3>
+            <p>O discípulo precisa abandonar a soberba e reconhecer sua dependência do Senhor. <span class="referencia">1 Pedro 5:5-7; Provérbios 11:2.</span></p>
+
+            <h3>7. Permanecer fiel</h3>
+            <p>Continuar obedecendo mesmo quando o caminho exige perseverança. <span class="referencia">Hebreus 10:35-36; Apocalipse 2:10.</span></p>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>10</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 11 -->
+    <section class="pagina direita">
+        <div class="pagina-cabecalho">Sujeitar-se a Deus • Relação com Tiago 4:7</div>
+
+        <div class="pagina-conteudo">
+            <h2>9. A relação entre Lucas 22:42 e Tiago 4:7</h2>
+
+            <p>Lucas 22:42 apresenta Jesus submetendo sua vontade à vontade do Pai. Tiago 4:7 ensina os cristãos a se sujeitarem a Deus e resistirem ao diabo.</p>
+
+            <p>Esses textos se relacionam por apresentarem a submissão a Deus como fundamento de uma vida de fidelidade.</p>
+
+            <h3>O contexto de Tiago 4:6-10</h3>
+
+            <ul>
+                <li><span class="referencia">Tiago 4:6</span> — Deus resiste aos soberbos e dá graça aos humildes.</li>
+                <li><span class="referencia">Tiago 4:7</span> — sujeitar-se a Deus e resistir ao diabo.</li>
+                <li><span class="referencia">Tiago 4:8</span> — chegar-se a Deus e purificar o coração.</li>
+                <li><span class="referencia">Tiago 4:9</span> — reconhecer com sinceridade a condição espiritual.</li>
+                <li><span class="referencia">Tiago 4:10</span> — humilhar-se diante do Senhor.</li>
+            </ul>
+
+            <h3>A ordem espiritual do texto</h3>
+
+            <p>O ensino de Tiago não começa com a exaltação da força humana, mas com a submissão ao Senhor. A resistência ao diabo deve acontecer dentro de uma vida rendida a Deus.</p>
+
+            <div class="texto-chave">
+                A resistência espiritual não substitui a submissão. É a submissão a Deus que estabelece a posição correta do discípulo diante das tentações.
+            </div>
+
+            <h3>Referências complementares</h3>
+
+            <ul>
+                <li><span class="referencia">Efésios 6:10-18</span> — a armadura de Deus.</li>
+                <li><span class="referencia">1 Pedro 5:8-9</span> — vigilância e resistência firme na fé.</li>
+                <li><span class="referencia">2 Coríntios 10:4-5</span> — armas espirituais e pensamentos submetidos a Cristo.</li>
+                <li><span class="referencia">1 Coríntios 10:13</span> — Deus é fiel diante da tentação.</li>
+            </ul>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>11</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 12 -->
+    <section class="pagina esquerda">
+        <div class="pagina-cabecalho">Sujeitar-se a Deus • Reflexão</div>
+
+        <div class="pagina-conteudo">
+            <h2>10. Perguntas para reflexão e estudo</h2>
+
+            <ol>
+                <li>O que significa sujeitar-se a Deus segundo Tiago 4:7?</li>
+                <li>Por que Jesus foi ao Getsêmani antes de sua prisão?</li>
+                <li>O que os relatos de Mateus 26, Marcos 14 e Lucas 22 revelam sobre a oração de Jesus?</li>
+                <li>Por que a oração foi tão importante naquele momento?</li>
+                <li>O que significa a expressão “este cálice” na oração de Jesus?</li>
+                <li>A angústia de Jesus significava falta de fé ou desobediência? Explique com Hebreus 4:15.</li>
+                <li>O que aprendemos com a declaração “não seja como eu quero, mas como tu queres”?</li>
+                <li>Como Filipenses 2:5-8 apresenta a humildade e a obediência de Cristo?</li>
+                <li>Qual é a relação entre amar a Cristo e guardar seus mandamentos, segundo João 14:15?</li>
+                <li>Como podemos praticar a submissão a Deus nas decisões diárias?</li>
+                <li>Por que a submissão a Deus deve preceder a resistência ao diabo?</li>
+                <li>O que a ressurreição de Jesus nos ensina sobre a vitória de Deus?</li>
+            </ol>
+
+            <h3>Aplicação pessoal</h3>
+
+            <p>Em quais áreas da minha vida tenho dificuldade de submeter minha vontade à vontade de Deus?</p>
+
+            <p>Existe alguma orientação bíblica que conheço, mas ainda não tenho colocado em prática?</p>
+
+            <p>Tenho buscado a Deus em oração antes de tomar decisões importantes?</p>
+
+            <p>Minha vida demonstra confiança e obediência ao Senhor mesmo nos momentos difíceis?</p>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>12</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 13 -->
+    <section class="pagina direita">
+        <div class="pagina-cabecalho">Sujeitar-se a Deus • Conclusão</div>
+
+        <div class="pagina-conteudo">
+            <h2>11. Conclusão</h2>
+
+            <p>O Getsêmani nos apresenta Jesus em profunda oração, diante do sofrimento que estava por vir. Ele não escondeu sua angústia, mas também não abandonou sua missão. Sua oração revelou confiança, humildade e submissão ao Pai.</p>
+
+            <p>Por meio dessa passagem, aprendemos três verdades fundamentais:</p>
+
+            <h3>1. A submissão começa na presença de Deus</h3>
+            <p>Jesus buscou o Pai em oração. O discípulo precisa desenvolver uma vida de comunhão e dependência do Senhor.</p>
+
+            <h3>2. A confiança permanece mesmo em meio à angústia</h3>
+            <p>O sofrimento não precisa nos conduzir à rebeldia. Podemos apresentar nossas aflições a Deus e continuar confiando nele.</p>
+
+            <h3>3. A verdadeira submissão se manifesta na obediência</h3>
+            <p>Jesus não apenas declarou sua disposição de fazer a vontade do Pai. Ele seguiu obedientemente até a cruz.</p>
+
+            <div class="texto-chave">
+                No Getsêmani, Jesus nos ensinou que a maior demonstração de força espiritual não é fazer prevalecer a nossa vontade, mas ter coragem de submetê-la à vontade de Deus.
+            </div>
+
+            <h3>Para guardar no coração</h3>
+
+            <p class="destaque">Aquele que se sujeita a Deus aprende a confiar em sua vontade, obedecer à sua Palavra e permanecer firme mesmo quando o caminho é difícil.</p>
+
+            <p class="referencia">Tiago 4:7 • Filipenses 2:5-8 • Lucas 22:42</p>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>13</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 14 -->
+    <section class="pagina esquerda">
+        <div class="pagina-cabecalho">Sujeitar-se a Deus • Oração final</div>
+
+        <div class="pagina-conteudo">
+            <h2>12. Oração final</h2>
+
+            <p>Senhor nosso Deus e nosso Pai, nós te agradecemos pela tua Palavra e pelo exemplo de Jesus Cristo no Getsêmani.</p>
+
+            <p>Ensina-nos a confiar em ti em todos os momentos. Ajuda-nos a buscar tua presença em oração, a reconhecer tua autoridade e a obedecer à tua Palavra.</p>
+
+            <p>Perdoa-nos quando colocamos nossa própria vontade acima da tua. Dá-nos um coração humilde, disposto a renunciar ao pecado e a permanecer fiel ao teu chamado.</p>
+
+            <p>Assim como Jesus demonstrou obediência e confiança no Pai, ajuda-nos a seguir seus passos. Fortalece-nos nas provações, guarda-nos das tentações e ensina-nos a viver em submissão ao teu senhorio.</p>
+
+            <p>Que a nossa vida manifeste não apenas palavras, mas atitudes de amor, fé e obediência.</p>
+
+            <p>Em nome de Jesus Cristo. Amém.</p>
+
+            <div class="linha-dourada"></div>
+
+            <h3>Próximo estudo</h3>
+
+            <p class="destaque">A OBEDIÊNCIA QUE NOS LEVA À VONTADE DE DEUS</p>
+
+            <p>Textos para o próximo estudo:</p>
+
+            <ul>
+                <li><span class="referencia">Filipenses 2:5-8</span></li>
+                <li><span class="referencia">Hebreus 5:8-9</span></li>
+                <li><span class="referencia">João 14:15</span></li>
+            </ul>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>14</span>
+        </div>
+    </section>
+
+    <!-- PÁGINA 15 -->
+    <section class="pagina direita">
+        <div class="pagina-cabecalho">Ministério Atalaia • Encerramento</div>
+
+        <div class="pagina-conteudo capa-conteudo">
+            <div class="ministerio">MINISTÉRIO ATALAIA</div>
+
+            <h2>SUJEITAI-VOS<br>A DEUS</h2>
+
+            <h3>Resisti ao Diabo e Ele Fugirá de Vós</h3>
+
+            <div class="linha-dourada"></div>
+
+            <p class="versiculo">
+                “Sujeitai-vos, pois, a Deus; resisti ao diabo, e ele fugirá de vós.”
+            </p>
+
+            <p class="referencia">TIAGO 4:7 • ARC</p>
+
+            <p class="autor">Proclamando a Verdade.<br>Formando Discípulos.</p>
+        </div>
+
+        <div class="pagina-rodape">
+            <span>Ministério Atalaia</span>
+            <span>15</span>
+        </div>
+    </section>
+
+</div>
+
+<!-- NAVEGAÇÃO -->
+
+<div class="controles">
+    <button id="anterior" type="button">← Anterior</button>
+
+    <span class="paginacao" id="paginacao">Página 1 de 15</span>
+
+    <button id="proximo" type="button">Próxima →</button>
+</div>
+
+<p class="instrucao">
+    Utilize os botões ou as setas do teclado para navegar pelo estudo.
+</p>
+
+<p class="assinatura">
+    Ministério Atalaia • Proclamando a Verdade. Formando Discípulos.
+</p>
+
+</main>
+
+
+<!-- =========================================
+     POPUP DE CONSULTA BÍBLICA
+========================================= -->
+
+<div class="modal-biblia" id="modalBiblia" aria-hidden="true">
+
+    <div class="modal-biblia-conteudo"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="modalTitulo">
+
+        <button
+            class="modal-fechar"
+            id="fecharBiblia"
+            type="button"
+            aria-label="Fechar consulta bíblica">
+            ×
+        </button>
+
+        <div class="modal-identidade">
+            Ministério Atalaia • Biblioteca Bíblica
+        </div>
+
+        <h2 id="modalTitulo">Referência bíblica</h2>
+
+        <div class="modal-versao" id="modalVersao">
+            Consulta bíblica online
+        </div>
+
+        <div id="textoBiblico" class="modal-texto-biblico">
+            Selecione uma referência bíblica para consultar o texto.
+        </div>
+
+        <div class="modal-explicacao">
+            <h3>Explicação bíblica</h3>
+
+            <div id="explicacaoBiblica">
+                <p>
+                    A explicação desta passagem será apresentada aqui.
+                </p>
+            </div>
+        </div>
+
+        <div class="modal-fonte" id="fonteBiblica"></div>
+
+        <a
+            href="https://www.bibliaonline.com.br/arc"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="modal-link-online"
+            id="linkBibliaOnline">
+            CONSULTAR ARC ONLINE ↗
+        </a>
+
+    </div>
+</div>
+
+
+<script>
+"use strict";
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const paginas = Array.from(document.querySelectorAll(".pagina"));
+    const botaoAnterior = document.getElementById("anterior");
+    const botaoProximo = document.getElementById("proximo");
+    const indicador = document.getElementById("paginacao");
+
+    let paginaAtual = 0;
+
+    function ehMobile() {
+        return window.matchMedia("(max-width: 760px)").matches;
+    }
+
+    function atualizarLivro() {
+
+        paginas.forEach(function (pagina) {
+            pagina.classList.remove("visivel", "mobile-visivel");
+        });
+
+        if (ehMobile()) {
+
+            paginas[paginaAtual].classList.add("mobile-visivel");
+
+            indicador.textContent =
+                "Página " + (paginaAtual + 1) + " de " + paginas.length;
+
+        } else {
+
+            const inicio = paginaAtual - (paginaAtual % 2);
+
+            if (paginas[inicio]) {
+                paginas[inicio].classList.add("visivel");
+            }
+
+            if (paginas[inicio + 1]) {
+                paginas[inicio + 1].classList.add("visivel");
+            }
+
+            const primeira = inicio + 1;
+            const ultima = Math.min(inicio + 2, paginas.length);
+
+            indicador.textContent =
+                "Páginas " + primeira + "–" + ultima +
+                " de " + paginas.length;
+        }
+
+        botaoAnterior.disabled = paginaAtual === 0;
+        botaoProximo.disabled = paginaAtual >= paginas.length - 1;
+    }
+
+    function proximaPagina() {
+
+        if (paginaAtual < paginas.length - 1) {
+
+            if (!ehMobile() && paginaAtual % 2 === 0) {
+                paginaAtual = Math.min(paginaAtual + 2, paginas.length - 1);
+            } else {
+                paginaAtual++;
+            }
+
+            atualizarLivro();
+        }
+    }
+
+    function paginaAnterior() {
+
+        if (paginaAtual > 0) {
+
+            if (!ehMobile() && paginaAtual % 2 === 0) {
+                paginaAtual = Math.max(paginaAtual - 2, 0);
+            } else {
+                paginaAtual--;
+            }
+
+            atualizarLivro();
+        }
+    }
+
+    botaoProximo.addEventListener("click", proximaPagina);
+    botaoAnterior.addEventListener("click", paginaAnterior);
+
+    document.addEventListener("keydown", function (evento) {
+
+        if (evento.key === "ArrowRight") {
+            proximaPagina();
+        }
+
+        if (evento.key === "ArrowLeft") {
+            paginaAnterior();
+        }
+    });
+
+    window.addEventListener("resize", atualizarLivro);
+
+    atualizarLivro();
+
+
+/* =========================================
+   CONSULTA BÍBLICA INTERATIVA
+========================================= */
+
+const modalBiblia = document.getElementById("modalBiblia");
+const fecharBiblia = document.getElementById("fecharBiblia");
+
+const modalTitulo = document.getElementById("modalTitulo");
+const modalVersao = document.getElementById("modalVersao");
+const textoBiblico = document.getElementById("textoBiblico");
+const explicacaoBiblica = document.getElementById("explicacaoBiblica");
+const fonteBiblica = document.getElementById("fonteBiblica");
+const linkBibliaOnline = document.getElementById("linkBibliaOnline");
+
+const livrosBiblicos = {
+    "Gênesis": "genesis",
+    "Êxodo": "exodus",
+    "Levítico": "leviticus",
+    "Números": "numbers",
+    "Deuteronômio": "deuteronomy",
+    "Josué": "joshua",
+    "Juízes": "judges",
+    "Rute": "ruth",
+    "1 Samuel": "1-samuel",
+    "2 Samuel": "2-samuel",
+    "1 Reis": "1-kings",
+    "2 Reis": "2-kings",
+    "1 Crônicas": "1-chronicles",
+    "2 Crônicas": "2-chronicles",
+    "Esdras": "ezra",
+    "Neemias": "nehemiah",
+    "Ester": "esther",
+    "Jó": "job",
+    "Salmos": "psalms",
+    "Provérbios": "proverbs",
+    "Eclesiastes": "ecclesiastes",
+    "Cantares": "song-of-solomon",
+    "Isaías": "isaiah",
+    "Jeremias": "jeremiah",
+    "Lamentações": "lamentations",
+    "Ezequiel": "ezekiel",
+    "Daniel": "daniel",
+    "Oséias": "hosea",
+    "Joel": "joel",
+    "Amós": "amos",
+    "Obadias": "obadiah",
+    "Jonas": "jonah",
+    "Miqueias": "micah",
+    "Naum": "nahum",
+    "Habacuque": "habakkuk",
+    "Sofonias": "zephaniah",
+    "Ageu": "haggai",
+    "Zacarias": "zechariah",
+    "Malaquias": "malachi",
+
+    "Mateus": "matthew",
+    "Marcos": "mark",
+    "Lucas": "luke",
+    "João": "john",
+    "Atos": "acts",
+    "Romanos": "romans",
+    "1 Coríntios": "1-corinthians",
+    "2 Coríntios": "2-corinthians",
+    "Gálatas": "galatians",
+    "Efésios": "ephesians",
+    "Filipenses": "philippians",
+    "Colossenses": "colossians",
+    "1 Tessalonicenses": "1-thessalonians",
+    "2 Tessalonicenses": "2-thessalonians",
+    "1 Timóteo": "1-timothy",
+    "2 Timóteo": "2-timothy",
+    "Tito": "titus",
+    "Filemom": "philemon",
+    "Hebreus": "hebrews",
+    "Tiago": "james",
+    "1 Pedro": "1-peter",
+    "2 Pedro": "2-peter",
+    "1 João": "1-john",
+    "2 João": "2-john",
+    "3 João": "3-john",
+    "Judas": "jude",
+    "Apocalipse": "revelation"
+};
+
+/*
+ * Notas explicativas de passagens centrais.
+ * As demais referências recebem uma orientação
+ * de leitura contextual, sem atribuir ao texto
+ * uma interpretação que não esteja fundamentada.
+ */
+
+const explicacoesBiblicas = {
+
+    "Lucas 22:42": `
+        <p>
+            Jesus expressa ao Pai a profundidade de sua angústia
+            diante do sofrimento que enfrentaria. Entretanto,
+            sua oração termina com uma declaração de submissão:
+            a vontade do Pai está acima de sua própria vontade.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> podemos apresentar nossas
+            aflições a Deus com sinceridade e, ao mesmo tempo,
+            confiar em sua vontade e permanecer obedientes.
+        </p>
+    `,
+
+    "Mateus 26:39": `
+        <p>
+            Jesus ora ao Pai e manifesta sua angústia diante do
+            cálice que estava prestes a beber. Sua oração demonstra
+            a realidade de seu sofrimento e sua decisão de cumprir
+            a missão recebida.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> submissão não significa
+            esconder a dor, mas confiar em Deus mesmo quando
+            enfrentamos situações difíceis.
+        </p>
+    `,
+
+    "Mateus 26:41": `
+        <p>
+            Jesus adverte os discípulos a vigiarem e orarem para
+            não entrarem em tentação. O texto apresenta a
+            necessidade de vigilância espiritual e dependência
+            de Deus.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> a vida cristã exige atenção,
+            oração e reconhecimento da nossa dependência do Senhor.
+        </p>
+    `,
+
+    "Tiago 4:7": `
+        <p>
+            Tiago ensina que a resistência ao diabo está ligada
+            à submissão a Deus. O contexto dos versículos 6 a 10
+            trata da humildade, do arrependimento e da aproximação
+            do Senhor.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> não devemos tratar a batalha
+            espiritual como uma demonstração de força pessoal.
+            Nossa posição começa com uma vida rendida a Deus.
+        </p>
+    `,
+
+    "Filipenses 2:8": `
+        <p>
+            Paulo apresenta a humilhação voluntária de Cristo,
+            que assumiu a condição humana e foi obediente até
+            a morte de cruz. O versículo faz parte de uma passagem
+            que apresenta Jesus como modelo de humildade.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> o discípulo é chamado a
+            abandonar a soberba e desenvolver uma atitude de
+            humildade e serviço.
+        </p>
+    `,
+
+    "Hebreus 5:8-9": `
+        <p>
+            O texto afirma que Cristo, embora sendo Filho,
+            experimentou o sofrimento no caminho de sua missão.
+            Sua obediência está relacionada à obra de salvação
+            que realizou.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> a fidelidade a Deus deve
+            permanecer mesmo quando a caminhada envolve sofrimento.
+        </p>
+    `,
+
+    "João 14:15": `
+        <p>
+            Jesus relaciona o amor a ele à guarda de seus
+            mandamentos. O amor cristão não é apresentado apenas
+            como sentimento, mas também como compromisso de
+            obediência.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> demonstramos nosso amor
+            a Cristo quando levamos seus ensinamentos a sério
+            e os praticamos.
+        </p>
+    `,
+
+    "Romanos 12:1-2": `
+        <p>
+            Paulo ensina que a vida cristã envolve entregar a
+            própria vida a Deus e permitir que a mente seja
+            transformada. Essa renovação ajuda o cristão a
+            discernir a vontade divina.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> a submissão a Deus envolve
+            nossas escolhas, pensamentos e atitudes diárias.
+        </p>
+    `,
+
+    "Hebreus 4:15": `
+        <p>
+            O texto apresenta Jesus como sumo sacerdote que
+            conhece nossas fraquezas e foi tentado, mas sem pecado.
+            Ele é capaz de compreender nossa condição humana.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> podemos nos aproximar de
+            Cristo com confiança, sabendo que ele conhece nossas
+            lutas e permanece sem pecado.
+        </p>
+    `,
+
+    "João 10:17-18": `
+        <p>
+            Jesus declara que entrega sua vida voluntariamente.
+            Sua morte não foi um acidente fora do propósito
+            divino, mas parte de sua missão.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> a entrega de Cristo revela
+            seu amor e sua disposição de cumprir a missão recebida
+            do Pai.
+        </p>
+    `,
+
+    "1 Pedro 5:8-9": `
+        <p>
+            Pedro chama os cristãos à sobriedade e à vigilância,
+            alertando sobre o adversário e orientando-os a
+            permanecer firmes na fé.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> a vigilância espiritual
+            exige firmeza na fé e dependência contínua de Deus.
+        </p>
+    `,
+
+    "Efésios 6:10-18": `
+        <p>
+            Paulo ensina que o cristão deve fortalecer-se no
+            Senhor e revestir-se da armadura de Deus. A passagem
+            apresenta a verdade, a justiça, o evangelho da paz,
+            a fé, a salvação, a Palavra e a oração.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> a resistência espiritual
+            depende dos recursos que Deus concede, não da
+            autossuficiência humana.
+        </p>
+    `,
+
+    "João 6:38": `
+        <p>
+            Jesus declara que veio do céu para fazer a vontade
+            daquele que o enviou. O versículo destaca sua missão
+            e sua unidade de propósito com o Pai.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> a vida de Jesus nos ensina
+            a colocar o propósito de Deus acima dos interesses
+            egoístas.
+        </p>
+    `,
+
+    "Salmos 37:5": `
+        <p>
+            O salmista convida o leitor a entregar seu caminho
+            ao Senhor, confiar nele e descansar em sua ação.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> confiar em Deus significa
+            colocar diante dele nossos planos e permanecer
+            fiéis enquanto esperamos sua direção.
+        </p>
+    `,
+
+    "Provérbios 3:5-6": `
+        <p>
+            O texto orienta o povo de Deus a confiar no Senhor
+            de todo o coração, sem depender exclusivamente
+            do próprio entendimento.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> devemos buscar a direção
+            de Deus em nossas decisões e reconhecer sua autoridade
+            sobre nossos caminhos.
+        </p>
+    `,
+
+    "1 Tessalonicenses 5:17": `
+        <p>
+            Paulo orienta a igreja a orar sem cessar. A expressão
+            aponta para uma vida marcada pela comunhão constante
+            com Deus, e não apenas por momentos isolados de oração.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> cultivar uma atitude
+            permanente de dependência e comunhão com o Senhor.
+        </p>
+    `,
+
+    "1 Coríntios 15:3-8": `
+        <p>
+            Paulo apresenta o testemunho central da fé cristã:
+            Cristo morreu pelos nossos pecados, foi sepultado
+            e ressuscitou, sendo visto por testemunhas.
+        </p>
+        <p>
+            <strong>Aplicação:</strong> a esperança cristã está
+            fundamentada na morte e na ressurreição de Jesus.
+        </p>
+    `
+};
+
+/* Normaliza o nome da referência */
+
+function normalizarReferencia(texto) {
+    return texto
+        .replace(/\s*\(ARC\)/gi, "")
+        .replace(/\s+/g, " ")
+        .trim();
+}
+
+/* Converte a referência em dados para a API */
+
+function interpretarReferencia(referencia) {
+
+    const texto = normalizarReferencia(referencia);
+
+    const padrao = texto.match(
+        /^(.+?)\s+(\d+)(?::(\d+)(?:-(\d+))?)?$/
+    );
+
+    if (!padrao) {
+        return null;
+    }
+
+    const nomeLivro = padrao[1].trim();
+    const capitulo = padrao[2];
+    const versiculoInicial = padrao[3] || null;
+    const versiculoFinal = padrao[4] || null;
+
+    const slugLivro = livrosBiblicos[nomeLivro];
+
+    if (!slugLivro) {
+        return null;
+    }
+
+    return {
+        livro: nomeLivro,
+        slug: slugLivro,
+        capitulo: capitulo,
+        versiculo: versiculoInicial,
+        final: versiculoFinal,
+        referencia: texto
+    };
+}
+
+/* Explicação contextual */
+
+function obterExplicacao(referencia) {
+
+    const chave = normalizarReferencia(referencia);
+
+    if (explicacoesBiblicas[chave]) {
+        return explicacoesBiblicas[chave];
+    }
+
+    return `
+        <p>
+            Esta passagem deve ser compreendida considerando
+            seu contexto imediato, o propósito do autor e a
+            relação com o restante das Escrituras.
+        </p>
+
+        <p>
+            <strong>Orientação de estudo:</strong> leia os
+            versículos anteriores e posteriores, observe quem
+            está falando, a quem a mensagem foi dirigida e qual
+            verdade o texto apresenta sobre Deus e a vida de fé.
+        </p>
+
+        <p>
+            Relacione esta passagem ao tema do estudo:
+            submissão, confiança, oração e obediência a Deus.
+            Evite interpretar o versículo isoladamente.
+        </p>
+    `;
+}
+
+/* Abre o popup */
+
+async function abrirConsultaBiblica(referencia) {
+
+    const dados = interpretarReferencia(referencia);
+
+    if (!dados) {
+        alert("Não foi possível interpretar esta referência: " + referencia);
+        return;
+    }
+
+    modalBiblia.classList.add("aberto");
+    modalBiblia.setAttribute("aria-hidden", "false");
+
+    modalTitulo.textContent = dados.referencia;
+    modalVersao.textContent = "Carregando texto bíblico...";
+
+    textoBiblico.textContent = "Buscando o texto bíblico online...";
+    explicacaoBiblica.innerHTML = "";
+    fonteBiblica.textContent = "";
+
+    const urlARC = "https://www.bibliaonline.com.br/arc";
+
+    linkBibliaOnline.href = urlARC;
+
+    try {
+
+        let endpoint =
+            "https://api.midvash.com/v1/alm1911/" +
+            dados.slug + "/" +
+            dados.capitulo;
+
+        if (dados.versiculo) {
+
+            const intervalo = dados.versiculo +
+                (dados.final ? "-" + dados.final : "");
+
+            endpoint += "/" + intervalo;
+        }
+
+        const resposta = await fetch(endpoint);
+
+        if (!resposta.ok) {
+            throw new Error("Não foi possível consultar a passagem.");
+        }
+
+        const resultado = await resposta.json();
+
+        if (!resultado.data || !resultado.data.text) {
+            throw new Error("Texto bíblico indisponível.");
+        }
+
+        textoBiblico.textContent = resultado.data.text;
+
+        modalVersao.textContent =
+            "Almeida 1911 • Texto histórico de consulta";
+
+        fonteBiblica.textContent =
+            "Fonte: API Midvash. A edição Almeida 1911 é histórica e não deve ser confundida com revisões modernas da ARC. " +
+            (resultado.meta && resultado.meta.copyright
+                ? resultado.meta.copyright
+                : "");
+
+    } catch (erro) {
+
+        textoBiblico.textContent =
+            "Não foi possível carregar o texto automaticamente. " +
+            "Utilize o botão abaixo para consultar a passagem online.";
+
+        modalVersao.textContent = "Consulta online";
+
+        fonteBiblica.textContent =
+            "Verifique sua conexão com a internet e tente novamente.";
+
+    }
+
+    explicacaoBiblica.innerHTML =
+        obterExplicacao(dados.referencia);
+}
+
+/* Transforma as referências existentes em links */
+
+document.querySelectorAll(".referencia").forEach(function (elemento) {
+
+    const referencia = elemento.textContent.trim();
+
+    if (!interpretarReferencia(referencia)) {
+        return;
+    }
+
+    const botao = document.createElement("button");
+
+    botao.type = "button";
+    botao.className = "referencia-link";
+    botao.textContent = referencia;
+
+    botao.addEventListener("click", function () {
+        abrirConsultaBiblica(referencia);
+    });
+
+    elemento.replaceWith(botao);
+});
+
+/* Fechar popup */
+
+function fecharConsultaBiblica() {
+    modalBiblia.classList.remove("aberto");
+    modalBiblia.setAttribute("aria-hidden", "true");
+}
+
+fecharBiblia.addEventListener("click", fecharConsultaBiblica);
+
+modalBiblia.addEventListener("click", function (evento) {
+
+    if (evento.target === modalBiblia) {
+        fecharConsultaBiblica();
+    }
+
+});
+
+document.addEventListener("keydown", function (evento) {
+
+    if (
+        evento.key === "Escape" &&
+        modalBiblia.classList.contains("aberto")
+    ) {
+        fecharConsultaBiblica();
+    }
+
+});
+
+
+});
+</script>
+
+</body>
+</html>

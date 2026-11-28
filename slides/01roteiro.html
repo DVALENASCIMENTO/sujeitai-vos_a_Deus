@@ -1,0 +1,878 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Roteiro 01 — Sujeitar-se a Deus | Ministério Atalaia</title>
+
+<style>
+:root {
+    --azul: #061f39;
+    --azul-claro: #102f4d;
+    --dourado: #c9a45c;
+    --creme: #f4efe3;
+    --texto: #e9e5dc;
+    --suave: #b8c2cc;
+    --linha: rgba(201,164,92,.28);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #071522;
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+}
+
+.container {
+    width: min(900px, 94%);
+    margin: 35px auto;
+    background: var(--azul);
+    border: 1px solid var(--linha);
+    box-shadow: 0 15px 60px rgba(0,0,0,.35);
+}
+
+header {
+    padding: 42px 35px;
+    text-align: center;
+    border-bottom: 1px solid var(--linha);
+    background: linear-gradient(145deg, #061f39, #102f4d);
+}
+
+.logo-texto {
+    color: var(--dourado);
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+header h1 {
+    color: var(--creme);
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 5vw, 43px);
+    line-height: 1.2;
+    margin: 20px 0 8px;
+}
+
+header h2 {
+    color: var(--dourado);
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 22px;
+    margin: 0;
+}
+
+header p {
+    color: var(--suave);
+    font-size: 13px;
+    margin-top: 22px;
+}
+
+main {
+    padding: 35px clamp(20px, 5vw, 55px);
+}
+
+.info {
+    background: rgba(255,255,255,.045);
+    border-left: 3px solid var(--dourado);
+    padding: 18px 22px;
+    margin-bottom: 35px;
+}
+
+.info strong {
+    color: var(--dourado);
+}
+
+h3 {
+    color: var(--dourado);
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-top: 35px;
+    margin-bottom: 12px;
+}
+
+p {
+    margin: 13px 0;
+    text-align: justify;
+}
+
+.referencia {
+    color: var(--dourado);
+    font-weight: bold;
+}
+
+.slide-marker {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 42px 0 22px;
+    padding: 12px 16px;
+    border: 1px solid var(--linha);
+    background: rgba(201,164,92,.08);
+    color: var(--dourado);
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+.slide-marker span {
+    color: var(--creme);
+    font-size: 12px;
+    font-weight: normal;
+    letter-spacing: 0;
+}
+
+.slide-marker::before {
+    content: "▶";
+    font-size: 12px;
+}
+
+.direcao {
+    color: #a9b8c7;
+    font-size: 12px;
+    font-style: italic;
+    border-left: 2px solid #66809a;
+    padding-left: 12px;
+    margin: 12px 0;
+}
+
+.destaque {
+    margin: 22px 0;
+    padding: 20px 24px;
+    background: rgba(201,164,92,.08);
+    border-left: 3px solid var(--dourado);
+    font-family: Georgia, serif;
+    font-size: 19px;
+    color: var(--creme);
+}
+
+.oracao {
+    background: rgba(255,255,255,.045);
+    padding: 25px;
+    border: 1px solid var(--linha);
+    margin-top: 25px;
+}
+
+.oracao h3 {
+    margin-top: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid var(--linha);
+    color: var(--suave);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.controles {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+}
+
+.controles button {
+    border: 1px solid var(--dourado);
+    background: var(--azul);
+    color: var(--dourado);
+    padding: 11px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.controles button:hover {
+    background: var(--dourado);
+    color: var(--azul);
+}
+
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    .container {
+        width: 100%;
+        margin: 0;
+        box-shadow: none;
+        border: none;
+        background: white;
+    }
+
+    header {
+        background: white;
+        border-bottom: 2px solid #999;
+    }
+
+    header h1, header h2, .logo-texto,
+    h3, .referencia, .destaque {
+        color: black;
+    }
+
+    header p, p, .info, .slide-marker,
+    .slide-marker span, footer {
+        color: black;
+    }
+
+    .controles {
+        display: none;
+    }
+
+    .slide-marker {
+        border: 1px solid #999;
+        background: #eee;
+        break-after: avoid;
+    }
+
+    .oracao, .destaque {
+        break-inside: avoid;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <div class="logo-texto">MINISTÉRIO ATALAIA</div>
+
+    <h1>SUJEITAR-SE A DEUS</h1>
+
+    <h2>A submissão de Jesus no Getsêmani</h2>
+
+    <p>ROTEIRO DE PREGAÇÃO • APROXIMADAMENTE 10 MINUTOS</p>
+</header>
+
+<main>
+
+<div class="info">
+    <p><strong>Tema:</strong> Sujeitar-se a Deus — a submissão de Jesus no Getsêmani.</p>
+    <p><strong>Texto principal:</strong> Lucas 22:39-46 (ARC).</p>
+    <p><strong>Versículo-chave:</strong> Lucas 22:42.</p>
+    <p><strong>Verdade central:</strong> Submeter-se a Deus é confiar na vontade do Pai e obedecer-lhe, mesmo quando o caminho envolve sofrimento, renúncia e lágrimas.</p>
+    <p><strong>Tempo estimado:</strong> 10 minutos, em ritmo moderado.</p>
+</div>
+
+<!-- SLIDE 1 -->
+
+<div class="slide-marker">
+    SLIDE 1 — TÍTULO
+    <span>Apresente o tema da mensagem.</span>
+</div>
+
+<p>
+Graça e paz da parte de Deus, nosso Pai, e do Senhor Jesus Cristo!
+</p>
+
+<p>
+Amados irmãos, nesta mensagem, vamos refletir sobre uma das mais profundas demonstrações de submissão encontradas nas Escrituras: a submissão de Jesus Cristo à vontade do Pai, no jardim do Getsêmani.
+</p>
+
+<p>
+O tema é: <strong>Sujeitar-se a Deus — A submissão de Jesus no Getsêmani.</strong>
+</p>
+
+<p>
+Existe uma pergunta que precisa acompanhar nossa reflexão: quando a vontade de Deus entra em conflito com aquilo que desejamos, a quem entregamos a decisão final?
+</p>
+
+<p>
+É fácil declarar que estamos sujeitos a Deus quando tudo acontece conforme nossos planos. Mas a verdadeira submissão é provada quando obedecer exige renúncia.
+</p>
+
+<!-- SLIDE 2 -->
+
+<div class="slide-marker">
+    SLIDE 2 — A SUBMISSÃO A DEUS
+    <span>Estabeleça o fundamento bíblico.</span>
+</div>
+
+<p>
+A Palavra de Deus apresenta a submissão como uma atitude essencial da vida cristã.
+</p>
+
+<p>
+Em <span class="referencia">Tiago 4:7</span>, encontramos uma orientação direta: devemos sujeitar-nos a Deus e resistir ao diabo.
+</p>
+
+<p>
+Observe a ordem do texto: primeiro, sujeição a Deus; depois, resistência ao diabo.
+</p>
+
+<p>
+Isso nos ensina que a resistência espiritual não começa com a confiança na nossa própria força, mas com o reconhecimento da autoridade de Deus sobre nossa vida.
+</p>
+
+<p>
+Submeter-se não significa apenas aceitar que Deus existe. Significa reconhecer que Ele tem autoridade para dirigir nossos pensamentos, corrigir nossas atitudes, transformar nossos desejos e orientar nossas decisões.
+</p>
+
+<p>
+Em <span class="referencia">Provérbios 3:5-6</span>, somos ensinados a confiar no Senhor de todo o coração e a não nos apoiarmos exclusivamente no nosso próprio entendimento.
+</p>
+
+<p>
+Portanto, submissão é confiar em Deus mesmo quando ainda não compreendemos completamente o caminho.
+</p>
+
+<!-- SLIDE 3 -->
+
+<div class="slide-marker">
+    SLIDE 3 — O GETSÊMANI
+    <span>Apresente o cenário bíblico.</span>
+</div>
+
+<p>
+Para compreender essa verdade, precisamos olhar para o Getsêmani.
+</p>
+
+<p>
+Os relatos de <span class="referencia">Mateus 26:36-46</span>, <span class="referencia">Marcos 14:32-42</span> e <span class="referencia">Lucas 22:39-46</span> apresentam Jesus em oração, pouco antes de ser preso e conduzido à crucificação.
+</p>
+
+<p>
+Jesus sabia o que estava diante dele. Sabia que seria traído, abandonado, humilhado, açoitado e crucificado.
+</p>
+
+<p>
+O Getsêmani não foi um momento de desconhecimento do sofrimento. Jesus conhecia a missão que havia recebido do Pai.
+</p>
+
+<p>
+Ele se retirou para orar. E, naquele jardim, contemplamos algo extraordinário: o Filho de Deus, diante da angústia, busca o Pai em oração.
+</p>
+
+<!-- SLIDE 4 -->
+
+<div class="slide-marker">
+    SLIDE 4 — JESUS SE RETIRA PARA ORAR
+    <span>Mostre a importância da comunhão com o Pai.</span>
+</div>
+
+<p>
+Lucas 22:39-40 registra que Jesus foi ao monte das Oliveiras, conforme seu costume, e orientou os discípulos a orarem para que não entrassem em tentação.
+</p>
+
+<p>
+Perceba que a oração não aparece apenas como uma reação de emergência. Jesus tinha o costume de buscar o Pai.
+</p>
+
+<p>
+A comunhão com Deus não deve ser lembrada somente quando a crise chega. Ela precisa fazer parte da nossa caminhada diária.
+</p>
+
+<p>
+Em <span class="referencia">Marcos 1:35</span>, vemos Jesus levantando-se de madrugada, retirando-se para um lugar deserto e orando.
+</p>
+
+<p>
+Se o próprio Jesus valorizava a oração, quanto mais nós precisamos cultivar essa comunhão!
+</p>
+
+<p>
+Uma vida sem oração torna-se vulnerável porque tenta enfrentar batalhas espirituais apenas com recursos humanos.
+</p>
+
+<!-- SLIDE 5 -->
+
+<div class="slide-marker">
+    SLIDE 5 — A ANGÚSTIA DE JESUS
+    <span>Explique a profundidade do sofrimento.</span>
+</div>
+
+<p>
+Os Evangelhos revelam a intensidade daquele momento.
+</p>
+
+<p>
+Em <span class="referencia">Mateus 26:37-38</span>, Jesus manifesta profunda tristeza e angústia. Em <span class="referencia">Lucas 22:44</span>, encontramos a descrição de sua agonia enquanto orava intensamente.
+</p>
+
+<p>
+Isso nos ensina que sentir angústia não significa necessariamente falta de fé.
+</p>
+
+<p>
+Jesus não estava demonstrando rebeldia contra o Pai. Ele estava enfrentando, em sua humanidade, a realidade terrível do sofrimento que estava diante dele.
+</p>
+
+<p>
+A submissão bíblica não exige que a pessoa finja não sentir dor. Não exige que esconda suas lágrimas ou negue suas dificuldades.
+</p>
+
+<p>
+Podemos apresentar nossas aflições diante de Deus. Podemos abrir o coração em oração. Podemos confessar nossas limitações.
+</p>
+
+<p>
+A questão é não permitir que a angústia nos conduza à desobediência.
+</p>
+
+<!-- SLIDE 6 -->
+
+<div class="slide-marker">
+    SLIDE 6 — A ORAÇÃO DE JESUS
+    <span>Leia e explique Lucas 22:42.</span>
+</div>
+
+<div class="destaque">
+    “Todavia, não se faça a minha vontade, mas a tua.”
+    <br>
+    <span class="referencia">Lucas 22:42 — ARC</span>
+</div>
+
+<p>
+Aqui chegamos ao centro da mensagem.
+</p>
+
+<p>
+Jesus expressa diante do Pai aquilo que está enfrentando, mas termina sua oração submetendo sua vontade à vontade divina.
+</p>
+
+<p>
+Ele não está ensinando que a vontade humana deve ocupar o lugar da vontade de Deus. Pelo contrário, demonstra que a vontade do Pai deve prevalecer.
+</p>
+
+<p>
+Observe a profundidade dessa oração: Jesus não escolheu o caminho mais confortável; escolheu permanecer obediente à missão recebida.
+</p>
+
+<p>
+Em <span class="referencia">João 6:38</span>, Jesus declara que desceu do céu não para fazer a sua própria vontade, mas a vontade daquele que o enviou.
+</p>
+
+<p>
+Essa disposição estava presente em toda a sua missão. O Getsêmani revela essa obediência de maneira especialmente intensa.
+</p>
+
+<!-- SLIDE 7 -->
+
+<div class="slide-marker">
+    SLIDE 7 — NÃO A MINHA VONTADE
+    <span>Aprofunde o significado da renúncia.</span>
+</div>
+
+<p>
+A oração de Jesus nos confronta porque nossa natureza frequentemente deseja controlar os acontecimentos.
+</p>
+
+<p>
+Queremos que Deus abençoe nossos planos, confirme nossas escolhas e abra as portas que desejamos atravessar.
+</p>
+
+<p>
+Mas será que estamos dispostos a permitir que Deus também feche uma porta? Estamos dispostos a abandonar um caminho quando sua Palavra nos mostra que estamos errados?
+</p>
+
+<p>
+Em <span class="referencia">Romanos 12:1-2</span>, Paulo ensina que devemos apresentar nosso corpo como sacrifício vivo, santo e agradável a Deus, e não nos conformarmos com este mundo, mas sermos transformados pela renovação da mente.
+</p>
+
+<p>
+A submissão envolve a transformação dos nossos pensamentos.
+</p>
+
+<p>
+Não é Deus quem deve se ajustar aos nossos desejos. Somos nós que precisamos ter nossa mente e nossa conduta transformadas pela verdade de sua Palavra.
+</p>
+
+<!-- SLIDE 8 -->
+
+<div class="slide-marker">
+    SLIDE 8 — A OBEDIÊNCIA DE CRISTO
+    <span>Relacione o Getsêmani com Filipenses 2.</span>
+</div>
+
+<p>
+Em <span class="referencia">Filipenses 2:5-8</span>, Paulo apresenta Cristo como nosso exemplo de humildade e obediência.
+</p>
+
+<p>
+O texto ensina que Jesus, sendo em forma de Deus, humilhou-se, assumindo a forma de servo, e foi obediente até a morte, e morte de cruz.
+</p>
+
+<p>
+Isso significa que a submissão de Jesus não foi apenas uma frase pronunciada no jardim. Foi uma obediência que percorreu todo o caminho até a cruz.
+</p>
+
+<p>
+O Getsêmani nos mostra a oração; o Calvário nos mostra a consumação dessa obediência.
+</p>
+
+<p>
+Jesus não apenas ensinou sobre submissão. Ele viveu aquilo que ensinou.
+</p>
+
+<p>
+Em <span class="referencia">1 Pedro 2:21</span>, somos lembrados de que Cristo sofreu por nós, deixando-nos exemplo para seguirmos suas pisadas.
+</p>
+
+<!-- SLIDE 9 -->
+
+<div class="slide-marker">
+    SLIDE 9 — A VIGILÂNCIA ESPIRITUAL
+    <span>Explique a orientação aos discípulos.</span>
+</div>
+
+<p>
+Enquanto Jesus orava, os discípulos enfrentavam sua própria dificuldade: permanecer vigilantes.
+</p>
+
+<p>
+Em <span class="referencia">Mateus 26:40-41</span>, Jesus encontra os discípulos dormindo e lhes diz para vigiarem e orarem, a fim de não entrarem em tentação.
+</p>
+
+<p>
+Ele acrescenta uma verdade muito importante: o espírito está pronto, mas a carne é fraca.
+</p>
+
+<p>
+Essa declaração revela a necessidade de dependermos de Deus.
+</p>
+
+<p>
+Muitas vezes, temos boas intenções. Desejamos permanecer firmes, obedecer e fazer a vontade do Senhor. Entretanto, nossas limitações humanas podem nos tornar vulneráveis.
+</p>
+
+<p>
+Por isso, Jesus não orienta apenas a desejar o que é certo. Ele orienta a vigiar e orar.
+</p>
+
+<p>
+A vigilância reconhece o perigo. A oração expressa nossa dependência de Deus.
+</p>
+
+<!-- SLIDE 10 -->
+
+<div class="slide-marker">
+    SLIDE 10 — O PERIGO DE DORMIR ESPIRITUALMENTE
+    <span>Aplique a advertência aos dias atuais.</span>
+</div>
+
+<p>
+A experiência dos discípulos nos ensina que não podemos tratar a vida espiritual com descuido.
+</p>
+
+<p>
+Uma pessoa pode conhecer as Escrituras e, ainda assim, negligenciar a oração. Pode frequentar os cultos e não vigiar suas atitudes. Pode declarar que ama a Deus, mas permitir que o pecado encontre espaço em sua vida.
+</p>
+
+<p>
+Em <span class="referencia">1 Pedro 5:8</span>, somos orientados a ser sóbrios e vigilantes, porque o adversário procura a quem possa tragar.
+</p>
+
+<p>
+Isso não deve produzir medo, mas responsabilidade espiritual.
+</p>
+
+<p>
+Precisamos vigiar nossas palavras, nossos pensamentos, nossas escolhas, nossas companhias e tudo aquilo que enfraquece nossa comunhão com Deus.
+</p>
+
+<!-- SLIDE 11 -->
+
+<div class="slide-marker">
+    SLIDE 11 — A SUBMISSÃO NÃO É FRAQUEZA
+    <span>Mostre a força espiritual da obediência.</span>
+</div>
+
+<p>
+Existe uma ideia equivocada de que submeter-se é sinal de fraqueza.
+</p>
+
+<p>
+Entretanto, nas Escrituras, a submissão a Deus revela confiança, humildade e fé.
+</p>
+
+<p>
+Jesus poderia ter evitado a humilhação aos olhos humanos, mas permaneceu fiel à missão do Pai.
+</p>
+
+<p>
+Em <span class="referencia">Hebreus 5:7-9</span>, encontramos uma referência aos clamores e às lágrimas de Jesus, e sua obediência através do sofrimento.
+</p>
+
+<p>
+O texto não apresenta Jesus como alguém que deixou de sentir sofrimento. Apresenta aquele que, em sua missão, permaneceu obediente ao Pai.
+</p>
+
+<p>
+Portanto, ser submisso a Deus não significa ausência de luta. Significa permanecer fiel a Deus durante a luta.
+</p>
+
+<!-- SLIDE 12 -->
+
+<div class="slide-marker">
+    SLIDE 12 — A VITÓRIA DA OBEDIÊNCIA
+    <span>Mostre o resultado da humilhação de Cristo.</span>
+</div>
+
+<p>
+A história de Jesus não termina no jardim, nem na cruz.
+</p>
+
+<p>
+Em <span class="referencia">Filipenses 2:9-11</span>, Paulo ensina que Deus o exaltou soberanamente e lhe deu um nome que é sobre todo nome.
+</p>
+
+<p>
+Aquele que se humilhou foi exaltado pelo Pai.
+</p>
+
+<p>
+É importante compreender que esse texto não é uma promessa de que toda obediência resultará em reconhecimento imediato nesta vida.
+</p>
+
+<p>
+A verdade é que Deus permanece soberano, e sua vontade não é frustrada. A exaltação de Cristo revela sua vitória e autoridade.
+</p>
+
+<p>
+A cruz, que parecia derrota aos olhos humanos, tornou-se parte central da obra redentora de Deus.
+</p>
+
+<!-- SLIDE 13 -->
+
+<div class="slide-marker">
+    SLIDE 13 — SUBMISSÃO E RESISTÊNCIA ESPIRITUAL
+    <span>Retome Tiago 4:7.</span>
+</div>
+
+<p>
+Agora podemos compreender melhor a orientação de <span class="referencia">Tiago 4:7</span>: sujeitai-vos a Deus e resisti ao diabo.
+</p>
+
+<p>
+O contexto de Tiago trata de conflitos, desejos desordenados, orgulho e necessidade de aproximação de Deus.
+</p>
+
+<p>
+A resistência espiritual não deve ser separada da obediência.
+</p>
+
+<p>
+Não podemos alimentar o pecado e, ao mesmo tempo, esperar viver em plena resistência espiritual.
+</p>
+
+<p>
+Submeter-se a Deus significa abandonar aquilo que contraria sua Palavra e permanecer debaixo de sua autoridade.
+</p>
+
+<p>
+A resistência ao mal começa quando deixamos de negociar com aquilo que Deus já nos ensinou a rejeitar.
+</p>
+
+<!-- SLIDE 14 -->
+
+<div class="slide-marker">
+    SLIDE 14 — COMO VIVER EM SUBMISSÃO?
+    <span>Apresente aplicações práticas.</span>
+</div>
+
+<p>
+Mas como podemos praticar essa submissão no cotidiano?
+</p>
+
+<p>
+Primeiro: submetendo nossos pensamentos à Palavra de Deus. Nem tudo o que pensamos ou sentimos corresponde à verdade.
+</p>
+
+<p>
+Segundo: submetendo nossas decisões à direção do Senhor. Em vez de decidir e depois pedir que Deus aprove, devemos buscar sua orientação antes de agir.
+</p>
+
+<p>
+Terceiro: submetendo nossos relacionamentos aos princípios bíblicos. Isso envolve perdão, humildade, verdade e amor.
+</p>
+
+<p>
+Quarto: submetendo nossos desejos à santidade. Não podemos colocar nossa vontade acima daquilo que Deus considera correto.
+</p>
+
+<p>
+Em <span class="referencia">João 14:15</span>, Jesus ensina que o amor por Ele está relacionado à obediência aos seus mandamentos.
+</p>
+
+<p>
+A submissão verdadeira não é apenas discurso. Ela aparece nas escolhas que fazemos.
+</p>
+
+<!-- SLIDE 15 -->
+
+<div class="slide-marker">
+    SLIDE 15 — O QUE PRECISAMOS ENTREGAR?
+    <span>Conduza a congregação à reflexão pessoal.</span>
+</div>
+
+<p>
+Neste momento, precisamos fazer uma pergunta pessoal: o que ainda estamos tentando controlar sem entregar a Deus?
+</p>
+
+<p>
+Talvez seja uma decisão. Talvez seja um ressentimento. Talvez seja um hábito que precisa ser abandonado, uma atitude de orgulho ou um desejo que está ocupando o lugar que pertence ao Senhor.
+</p>
+
+<p>
+Não estamos falando de abandonar nossas responsabilidades ou deixar de agir com sabedoria. Estamos falando de reconhecer que Deus tem autoridade sobre toda a nossa vida.
+</p>
+
+<p>
+Em <span class="referencia">Provérbios 16:3</span>, somos ensinados a confiar ao Senhor nossas obras.
+</p>
+
+<p>
+A submissão começa quando paramos de tratar Deus como alguém que apenas deve confirmar nossos planos e passamos a reconhecê-lo como Senhor de nossas decisões.
+</p>
+
+<!-- SLIDE 16 -->
+
+<div class="slide-marker">
+    SLIDE 16 — O EXEMPLO DE JESUS
+    <span>Retome o centro da mensagem.</span>
+</div>
+
+<p>
+Voltemos ao Getsêmani.
+</p>
+
+<p>
+Jesus entrou naquele jardim em profunda angústia, mas não abandonou sua missão.
+</p>
+
+<p>
+Sua oração nos ensina que podemos apresentar nossa dor ao Pai, mas precisamos permanecer dispostos a obedecer.
+</p>
+
+<p>
+Sua atitude nos ensina que a vontade de Deus deve estar acima da nossa vontade.
+</p>
+
+<p>
+E sua obediência nos aponta para a cruz, onde Cristo entregou sua vida por nós.
+</p>
+
+<p>
+A submissão de Jesus não foi uma demonstração de incapacidade. Foi expressão de sua fidelidade à missão recebida do Pai.
+</p>
+
+<p>
+Por isso, quando pensamos em submissão, não devemos olhar apenas para uma regra religiosa. Devemos olhar para Cristo.
+</p>
+
+<!-- SLIDE 17 -->
+
+<div class="slide-marker">
+    SLIDE 17 — APLICAÇÃO E CHAMADO
+    <span>Convide a igreja à prática da Palavra.</span>
+</div>
+
+<p>
+Igreja, a mensagem do Getsêmani continua falando conosco.
+</p>
+
+<p>
+Não basta dizer que queremos a vontade de Deus. Precisamos estar dispostos a obedecer quando ela confronta nossa própria vontade.
+</p>
+
+<p>
+Não basta desejar vitória espiritual. Precisamos vigiar e orar.
+</p>
+
+<p>
+Não basta conhecer a Palavra. Precisamos permitir que ela transforme nossa maneira de viver.
+</p>
+
+<p>
+A pergunta não é somente se conhecemos a história de Jesus no Getsêmani. A pergunta é: estamos aprendendo com sua obediência?
+</p>
+
+<p>
+Que nossa oração não seja apenas: Senhor, faz o que eu quero. Que também tenhamos a disposição de dizer: Pai, ensina-me a querer aquilo que está de acordo com a tua vontade.
+</p>
+
+<!-- SLIDE 18 -->
+
+<div class="slide-marker">
+    SLIDE 18 — CONCLUSÃO
+    <span>Encerre com a verdade central e oração.</span>
+</div>
+
+<p>
+Amados irmãos, o Getsêmani nos ensina que a verdadeira submissão é demonstrada quando a vontade de Deus permanece acima da nossa.
+</p>
+
+<p>
+Jesus nos mostrou que podemos enfrentar angústias sem abandonar a confiança no Pai; que podemos orar em meio à dor; e que a obediência deve permanecer mesmo quando o caminho é difícil.
+</p>
+
+<p>
+Que o Senhor nos ajude a viver uma fé que não seja apenas de palavras, mas de entrega, confiança e obediência.
+</p>
+
+<p>
+Que em nossas casas, em nossos relacionamentos, em nosso trabalho, em nossas decisões e em nosso serviço cristão, a vontade de Deus tenha o primeiro lugar.
+</p>
+
+<div class="destaque">
+    A oração do Getsêmani precisa ser também a expressão da nossa vida:
+    <br><br>
+    “Não se faça a minha vontade, mas a tua.”
+    <br>
+    <span class="referencia">Lucas 22:42</span>
+</div>
+
+<div class="oracao">
+    <h3>Oração final</h3>
+
+    <p>
+    Senhor nosso Deus e nosso Pai, nós te agradecemos pela tua Palavra e pelo exemplo de obediência de Jesus Cristo.
+    </p>
+
+    <p>
+    Ensina-nos a confiar em ti mesmo nos momentos difíceis. Ajuda-nos a vencer o orgulho, a abandonar aquilo que não te agrada e a colocar nossa vontade debaixo da tua direção.
+    </p>
+
+    <p>
+    Dá-nos uma vida de oração, vigilância e fidelidade. Que não sejamos apenas ouvintes da tua Palavra, mas praticantes dela.
+    </p>
+
+    <p>
+    Que a vontade do Senhor prevaleça em nossa vida, em nossa família e em nosso ministério.
+    </p>
+
+    <p>
+    Em nome de Jesus Cristo. Amém!
+    </p>
+</div>
+
+</main>
+
+<footer>
+    MINISTÉRIO ATALAIA
+    <br>
+    PROCLAMANDO A VERDADE • FORMANDO DISCÍPULOS
+</footer>
+
+</div>
+
+<div class="controles">
+    <button onclick="window.print()">Imprimir roteiro</button>
+    <button onclick="window.scrollTo({top:0, behavior:'smooth'})">Início ↑</button>
+</div>
+
+</body>
+</html>

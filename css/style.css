@@ -1,0 +1,932 @@
+
+/* =========================================
+   SUJEITAI-VOS A DEUS
+   MINISTÉRIO ATALAIA
+   CSS PRINCIPAL
+========================================= */
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #101827;
+    --navy-light: #172438;
+    --navy-card: #1b2a40;
+    --gold: #c6a45b;
+    --gold-light: #e2c783;
+    --cream: #f5f1e8;
+    --text: #e9edf3;
+    --muted: #aab5c4;
+    --dark-text: #263247;
+    --white: #ffffff;
+    --border: rgba(198, 164, 91, 0.25);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: var(--navy);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.topbar {
+    width: 100%;
+    min-height: 82px;
+    padding: 16px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0b1320;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    z-index: 10;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: var(--white);
+    text-decoration: none;
+}
+
+.brand-symbol {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    color: var(--gold-light);
+    font-size: 23px;
+}
+
+.brand strong {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.brand small {
+    display: block;
+    margin-top: 3px;
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 0.4px;
+}
+
+.top-link {
+    color: var(--gold-light);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.top-link:hover {
+    color: var(--white);
+}
+
+/* =========================================
+   CAPA / HERO
+========================================= */
+
+.hero {
+    min-height: 590px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 80% 45%,
+            rgba(198, 164, 91, 0.13),
+            transparent 32%
+        ),
+        linear-gradient(135deg, #101827 0%, #17263b 55%, #0b1422 100%);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    right: -150px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 1px solid rgba(198, 164, 91, 0.12);
+    border-radius: 50%;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    right: -80px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 1px solid rgba(198, 164, 91, 0.12);
+    border-radius: 50%;
+}
+
+.hero-content {
+    max-width: 720px;
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--gold-light);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: "Cormorant Garamond", serif;
+    color: var(--white);
+    font-size: clamp(58px, 8vw, 100px);
+    line-height: 0.9;
+    font-weight: 600;
+    letter-spacing: -2px;
+}
+
+.hero h1 em {
+    color: var(--gold-light);
+    font-weight: 500;
+}
+
+.hero-subtitle {
+    margin-top: 28px;
+    color: var(--white);
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.hero-reference {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.hero-text {
+    max-width: 590px;
+    margin-top: 24px;
+    color: #c4cedb;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 32px;
+    padding: 15px 25px;
+    background: var(--gold);
+    color: #111927;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    border: 1px solid var(--gold);
+    transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+    background: transparent;
+    color: var(--gold-light);
+}
+
+.hero-number {
+    position: relative;
+    z-index: 2;
+    min-width: 180px;
+    color: var(--gold-light);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 110px;
+    font-weight: 600;
+    line-height: 0.9;
+    text-align: center;
+}
+
+.hero-number span {
+    display: block;
+    margin-top: 12px;
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+/* =========================================
+   INTRODUÇÃO
+========================================= */
+
+.intro-section {
+    padding: 95px 20px 65px;
+    text-align: center;
+    background: var(--cream);
+    color: var(--dark-text);
+}
+
+.eyebrow.dark {
+    color: #947334;
+}
+
+.intro-section h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1;
+    font-weight: 600;
+    color: #172438;
+}
+
+.intro-section h2 em {
+    color: #a17d39;
+    font-weight: 500;
+}
+
+.intro-section > p {
+    max-width: 620px;
+    margin: 24px auto 0;
+    color: #647084;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   ÁREA DAS SÉRIES
+========================================= */
+
+.series-container {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 70px 25px 100px;
+}
+
+.series {
+    margin-bottom: 22px;
+    background: var(--navy-light);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    overflow: hidden;
+    transition: border-color 0.3s ease;
+}
+
+.series:hover {
+    border-color: rgba(198, 164, 91, 0.55);
+}
+
+/* CABEÇALHO DA SÉRIE */
+
+.series-header {
+    width: 100%;
+    min-height: 115px;
+    padding: 25px 30px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    text-align: left;
+    background: transparent;
+    border: none;
+    color: var(--text);
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.3s ease;
+}
+
+.series-header:hover {
+    background: rgba(255, 255, 255, 0.025);
+}
+
+.series-number {
+    min-width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.series-info {
+    flex: 1;
+}
+
+.series-info small {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--gold);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.series-info h3 {
+    color: var(--white);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 27px;
+    line-height: 1.15;
+    font-weight: 700;
+}
+
+.series-info p {
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.series-count {
+    color: var(--gold-light);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.chevron {
+    color: var(--gold-light);
+    font-size: 25px;
+    transition: transform 0.3s ease;
+}
+
+.series.open .chevron {
+    transform: rotate(180deg);
+}
+
+/* CONTEÚDO DA SÉRIE */
+
+.series-content {
+    display: none;
+    padding: 0 30px 30px;
+}
+
+.series.open .series-content {
+    display: block;
+    animation: aparecer 0.35s ease;
+}
+
+.series-description {
+    padding: 20px 22px;
+    margin-bottom: 25px;
+    border-left: 2px solid var(--gold);
+    background: rgba(255, 255, 255, 0.035);
+    color: #c0cad7;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   MENSAGENS
+========================================= */
+
+.message {
+    margin-top: 12px;
+    background: #111d2e;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.message-header {
+    width: 100%;
+    min-height: 78px;
+    padding: 17px 20px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    text-align: left;
+    background: transparent;
+    border: none;
+    color: var(--text);
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.3s ease;
+}
+
+.message-header:hover {
+    background: rgba(198, 164, 91, 0.06);
+}
+
+.message-number {
+    min-width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold-light);
+    border: 1px solid rgba(198, 164, 91, 0.5);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.message-heading {
+    flex: 1;
+}
+
+.message-heading strong {
+    display: block;
+    color: #f3f4f6;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.message-heading small {
+    display: block;
+    margin-top: 3px;
+    color: #94a2b5;
+    font-size: 11px;
+}
+
+.message-arrow {
+    color: var(--gold-light);
+    font-size: 22px;
+    transition: transform 0.3s ease;
+}
+
+.message.open .message-arrow {
+    transform: rotate(180deg);
+}
+
+/* CONTEÚDO DA MENSAGEM */
+
+.message-content {
+    display: none;
+    padding: 8px 25px 28px 75px;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.message.open .message-content {
+    display: block;
+    animation: aparecer 0.3s ease;
+}
+
+.bible-reference {
+    display: inline-block;
+    margin: 12px 0;
+    color: var(--gold-light);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.message-description {
+    margin-bottom: 22px;
+    color: #bdc8d6;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   ÁUDIO
+========================================= */
+
+.audio-area {
+    padding: 18px;
+    margin: 20px 0;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.audio-area label {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--gold-light);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.audio-area audio {
+    display: block;
+    width: 100%;
+    height: 38px;
+}
+
+/* =========================================
+   MATERIAIS DA MENSAGEM
+========================================= */
+
+.resources-title {
+    margin: 25px 0 13px;
+    color: var(--gold-light);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.resources {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.resource-link {
+    min-height: 68px;
+    padding: 13px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(198, 164, 91, 0.2);
+    color: var(--white);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.resource-link:hover {
+    background: rgba(198, 164, 91, 0.12);
+    border-color: var(--gold);
+    transform: translateY(-2px);
+}
+
+.resource-icon {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold-light);
+    border: 1px solid rgba(198, 164, 91, 0.45);
+    font-size: 17px;
+}
+
+.resource-link strong {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.resource-link small {
+    display: block;
+    margin-top: 3px;
+    color: #9eacbd;
+    font-size: 10px;
+}
+
+/* =========================================
+   ENCERRAMENTO
+========================================= */
+
+.closing {
+    padding: 85px 20px;
+    text-align: center;
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(198, 164, 91, 0.12),
+            transparent 55%
+        ),
+        #0b1320;
+    border-top: 1px solid var(--border);
+}
+
+.closing-symbol {
+    display: block;
+    margin-bottom: 20px;
+    color: var(--gold-light);
+    font-size: 35px;
+}
+
+.closing h2 {
+    color: var(--white);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.closing p {
+    max-width: 570px;
+    margin: 15px auto 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+footer {
+    padding: 30px 20px;
+    text-align: center;
+    background: #080e18;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.footer-brand {
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+footer p {
+    margin-top: 7px;
+    color: #8793a3;
+    font-size: 10px;
+}
+
+/* =========================================
+   ANIMAÇÕES
+========================================= */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   ACESSIBILIDADE
+========================================= */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--gold-light);
+    outline-offset: 4px;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 800px) {
+
+    .hero {
+        min-height: auto;
+        padding: 85px 7%;
+    }
+
+    .hero-number {
+        min-width: 120px;
+        font-size: 80px;
+    }
+
+    .series-container {
+        padding: 50px 18px 70px;
+    }
+
+    .series-header {
+        gap: 17px;
+        padding: 22px;
+    }
+
+    .series-count {
+        display: none;
+    }
+
+    .series-content {
+        padding: 0 20px 22px;
+    }
+
+    .message-content {
+        padding-left: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .topbar {
+        min-height: 72px;
+        padding: 13px 5%;
+    }
+
+    .brand-symbol {
+        width: 37px;
+        height: 37px;
+        font-size: 19px;
+    }
+
+    .brand strong {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .brand small {
+        max-width: 190px;
+        font-size: 9px;
+    }
+
+    .top-link {
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 75px 7% 65px;
+        display: block;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-subtitle {
+        font-size: 25px;
+    }
+
+    .hero-text {
+        font-size: 13px;
+    }
+
+    .hero-number {
+        margin-top: 55px;
+        text-align: left;
+        font-size: 70px;
+    }
+
+    .hero-number span {
+        font-size: 9px;
+    }
+
+    .intro-section {
+        padding: 70px 22px 55px;
+    }
+
+    .intro-section h2 {
+        font-size: 42px;
+    }
+
+    .intro-section > p {
+        font-size: 13px;
+    }
+
+    .series-container {
+        padding: 38px 12px 60px;
+    }
+
+    .series {
+        margin-bottom: 15px;
+    }
+
+    .series-header {
+        min-height: 95px;
+        padding: 17px 13px;
+        gap: 12px;
+    }
+
+    .series-number {
+        min-width: 43px;
+        height: 43px;
+        font-size: 21px;
+    }
+
+    .series-info h3 {
+        font-size: 21px;
+    }
+
+    .series-info small {
+        font-size: 8px;
+    }
+
+    .series-info p {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .chevron {
+        font-size: 20px;
+    }
+
+    .series-content {
+        padding: 0 12px 17px;
+    }
+
+    .series-description {
+        padding: 15px;
+        font-size: 12px;
+    }
+
+    .message-header {
+        min-height: 75px;
+        padding: 13px 10px;
+        gap: 10px;
+    }
+
+    .message-number {
+        min-width: 32px;
+        height: 32px;
+        font-size: 16px;
+    }
+
+    .message-heading strong {
+        font-size: 11px;
+    }
+
+    .message-heading small {
+        font-size: 9px;
+    }
+
+    .message-content {
+        padding: 8px 13px 20px;
+    }
+
+    .message-description {
+        font-size: 12px;
+    }
+
+    .resources {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .resource-link {
+        min-height: 58px;
+    }
+
+    .audio-area {
+        padding: 13px;
+    }
+
+    .closing {
+        padding: 65px 20px;
+    }
+
+    .closing h2 {
+        font-size: 31px;
+    }
+}
+
+/* =========================================
+   TELAS MUITO PEQUENAS
+========================================= */
+
+@media (max-width: 360px) {
+
+    .brand small {
+        max-width: 150px;
+    }
+
+    .top-link {
+        font-size: 9px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .series-info h3 {
+        font-size: 18px;
+    }
+
+    .message-heading strong {
+        font-size: 10px;
+    }
+}
+
+/* =========================================
+   MOVIMENTO REDUZIDO
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
