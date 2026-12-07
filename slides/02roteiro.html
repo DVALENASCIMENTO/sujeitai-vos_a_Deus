@@ -1,0 +1,1100 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Roteiro FP2 — A Obediência que nos Leva à Vontade de Deus | Ministério Atalaia</title>
+
+<style>
+:root {
+    --azul: #061f39;
+    --azul-claro: #102f4d;
+    --dourado: #c9a45c;
+    --creme: #f4efe3;
+    --texto: #e9e5dc;
+    --suave: #b8c2cc;
+    --linha: rgba(201,164,92,.28);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #071522;
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+}
+
+.container {
+    width: min(900px, 94%);
+    margin: 35px auto;
+    background: var(--azul);
+    border: 1px solid var(--linha);
+    box-shadow: 0 15px 60px rgba(0,0,0,.35);
+}
+
+header {
+    padding: 42px 35px;
+    text-align: center;
+    border-bottom: 1px solid var(--linha);
+    background: linear-gradient(145deg, #061f39, #102f4d);
+}
+
+.logo-texto {
+    color: var(--dourado);
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+header h1 {
+    color: var(--creme);
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 5vw, 43px);
+    line-height: 1.2;
+    margin: 20px 0 8px;
+}
+
+header h2 {
+    color: var(--dourado);
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 22px;
+    margin: 0;
+}
+
+header p {
+    color: var(--suave);
+    font-size: 13px;
+    margin-top: 22px;
+}
+
+main {
+    padding: 35px clamp(20px, 5vw, 55px);
+}
+
+.info {
+    background: rgba(255,255,255,.045);
+    border-left: 3px solid var(--dourado);
+    padding: 18px 22px;
+    margin-bottom: 35px;
+}
+
+.info strong {
+    color: var(--dourado);
+}
+
+h3 {
+    color: var(--dourado);
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-top: 35px;
+    margin-bottom: 12px;
+}
+
+p {
+    margin: 13px 0;
+    text-align: justify;
+}
+
+.referencia {
+    color: var(--dourado);
+    font-weight: bold;
+}
+
+.slide-marker {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 42px 0 22px;
+    padding: 12px 16px;
+    border: 1px solid var(--linha);
+    background: rgba(201,164,92,.08);
+    color: var(--dourado);
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+.slide-marker span {
+    color: var(--creme);
+    font-size: 12px;
+    font-weight: normal;
+    letter-spacing: 0;
+}
+
+.slide-marker::before {
+    content: "▶";
+    font-size: 12px;
+}
+
+.direcao {
+    color: #a9b8c7;
+    font-size: 12px;
+    font-style: italic;
+    border-left: 2px solid #66809a;
+    padding-left: 12px;
+    margin: 12px 0;
+}
+
+.destaque {
+    margin: 22px 0;
+    padding: 20px 24px;
+    background: rgba(201,164,92,.08);
+    border-left: 3px solid var(--dourado);
+    font-family: Georgia, serif;
+    font-size: 19px;
+    color: var(--creme);
+}
+
+.oracao {
+    background: rgba(255,255,255,.045);
+    padding: 25px;
+    border: 1px solid var(--linha);
+    margin-top: 25px;
+}
+
+.oracao h3 {
+    margin-top: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid var(--linha);
+    color: var(--suave);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.controles {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+}
+
+.controles button {
+    border: 1px solid var(--dourado);
+    background: var(--azul);
+    color: var(--dourado);
+    padding: 11px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.controles button:hover {
+    background: var(--dourado);
+    color: var(--azul);
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 100%;
+        margin: 0;
+        border-left: none;
+        border-right: none;
+    }
+
+    header {
+        padding: 32px 20px;
+    }
+
+    main {
+        padding: 25px 20px 90px;
+    }
+
+    .slide-marker {
+        flex-wrap: wrap;
+        margin-top: 32px;
+    }
+
+    .controles {
+        right: 10px;
+        bottom: 10px;
+    }
+
+    .controles button {
+        padding: 10px 12px;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    .container {
+        width: 100%;
+        margin: 0;
+        box-shadow: none;
+        border: none;
+        background: white;
+    }
+
+    header {
+        background: white;
+        border-bottom: 2px solid #999;
+    }
+
+    header h1, header h2, .logo-texto,
+    h3, .referencia, .destaque {
+        color: black;
+    }
+
+    header p, p, .info, .slide-marker,
+    .slide-marker span, footer, .direcao {
+        color: black;
+    }
+
+    .controles {
+        display: none;
+    }
+
+    .slide-marker {
+        border: 1px solid #999;
+        background: #eee;
+        break-after: avoid;
+    }
+
+    .oracao, .destaque {
+        break-inside: avoid;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <div class="logo-texto">MINISTÉRIO ATALAIA</div>
+
+    <h1>A OBEDIÊNCIA QUE NOS LEVA À VONTADE DE DEUS</h1>
+
+    <h2>FIRMES — Sujeitai-vos a Deus</h2>
+
+    <p>ROTEIRO DE APRESENTAÇÃO • FP2 • APROXIMADAMENTE 10 MINUTOS</p>
+</header>
+
+<main>
+
+<div class="info">
+    <p><strong>Tema:</strong> A obediência que nos leva à vontade de Deus.</p>
+    <p><strong>Série:</strong> FIRMES — Sujeitai-vos a Deus.</p>
+    <p><strong>Texto principal:</strong> Filipenses 2:5-8.</p>
+    <p><strong>Versículo-chave:</strong> Filipenses 2:8.</p>
+    <p><strong>Verdade central:</strong> A vontade de Deus deve estar acima dos nossos desejos, planos e interesses. A obediência a Cristo exige humildade, renúncia e fidelidade.</p>
+    <p><strong>Objetivo:</strong> Compreender que obedecer a Deus não é apenas concordar com sua Palavra, mas permitir que ela governe nossas atitudes e decisões.</p>
+    <p><strong>Tempo estimado:</strong> 10 minutos, em ritmo moderado.</p>
+</div>
+
+<!-- SLIDE 1 -->
+
+<div class="slide-marker">
+    SLIDE 1 — CAPA
+    <span>Apresente o tema da mensagem.</span>
+</div>
+
+<p>
+Graça e paz da parte de Deus, nosso Pai, e do Senhor Jesus Cristo!
+</p>
+
+<p>
+Amados irmãos, nesta apresentação vamos refletir sobre uma verdade fundamental para a vida cristã: a obediência a Deus precisa estar acima da nossa própria vontade.
+</p>
+
+<p>
+O tema da nossa lição é: <strong>A Obediência que nos Leva à Vontade de Deus.</strong>
+</p>
+
+<p>
+Vivemos em uma sociedade que valoriza a independência, a realização dos próprios desejos e a liberdade de fazer aquilo que cada pessoa considera melhor.
+</p>
+
+<p>
+Mas a caminhada cristã nos apresenta outro princípio: não somos chamados a viver segundo nossos próprios desejos, mas segundo a vontade daquele que nos chamou.
+</p>
+
+<p>
+A pergunta que acompanhará nosso estudo é: estamos dispostos a obedecer a Deus mesmo quando sua Palavra confronta aquilo que queremos?
+</p>
+
+<p>
+Essa é uma pergunta que não deve ser respondida apenas com palavras. A resposta aparece em nossas escolhas.
+</p>
+
+<!-- SLIDE 2 -->
+
+<div class="slide-marker">
+    SLIDE 2 — TEXTO PRINCIPAL
+    <span>Apresente a base bíblica.</span>
+</div>
+
+<p>
+Nossa reflexão está fundamentada em <span class="referencia">Filipenses 2:5-8</span>.
+</p>
+
+<p>
+Nesse trecho, o apóstolo Paulo apresenta Jesus Cristo como nosso exemplo de humildade e obediência.
+</p>
+
+<p>
+O texto nos ensina que Cristo se humilhou, assumiu a forma de servo e foi obediente até a morte, e morte de cruz.
+</p>
+
+<p>
+Observe que a obediência de Jesus não foi superficial. Ela envolveu entrega, humildade e fidelidade à missão que recebeu do Pai.
+</p>
+
+<p>
+Paulo não apresenta apenas uma doutrina para ser conhecida. Ele aponta para uma maneira de viver: devemos ter em nós o mesmo sentimento que houve também em Cristo Jesus.
+</p>
+
+<p>
+Portanto, o objetivo não é somente aprender sobre a obediência de Jesus, mas permitir que seu exemplo transforme nossa maneira de pensar e agir.
+</p>
+
+<!-- SLIDE 3 -->
+
+<div class="slide-marker">
+    SLIDE 3 — INTRODUÇÃO
+    <span>Mostre por que a obediência é necessária.</span>
+</div>
+
+<p>
+Muitas pessoas desejam conhecer a vontade de Deus, mas nem todas estão dispostas a obedecer quando essa vontade exige mudanças.
+</p>
+
+<p>
+Às vezes, queremos que Deus conduza nossos passos, mas não queremos abandonar nossos próprios caminhos.
+</p>
+
+<p>
+Queremos suas bênçãos, mas resistimos às suas correções. Pedimos direção, mas insistimos em decisões que contrariam os princípios da Palavra.
+</p>
+
+<p>
+Precisamos compreender que conhecer a vontade de Deus e obedecer à vontade de Deus são coisas que precisam caminhar juntas.
+</p>
+
+<p>
+Em <span class="referencia">João 14:15</span>, Jesus relaciona o amor por Ele à obediência aos seus mandamentos.
+</p>
+
+<p>
+A obediência, portanto, não deve ser tratada como um detalhe da vida cristã. Ela é uma expressão concreta do nosso relacionamento com Cristo.
+</p>
+
+<!-- SLIDE 4 -->
+
+<div class="slide-marker">
+    SLIDE 4 — A OBEDIÊNCIA COMEÇA NO CORAÇÃO
+    <span>Explique que a atitude exterior nasce no interior.</span>
+</div>
+
+<p>
+O primeiro ponto que precisamos compreender é que a obediência começa no coração.
+</p>
+
+<p>
+Antes de uma decisão aparecer em nossas atitudes, existe um processo interior: pensamentos, desejos, intenções e motivações.
+</p>
+
+<p>
+Uma pessoa pode aparentar obediência diante dos outros, mas conservar no coração uma disposição de resistência à Palavra de Deus.
+</p>
+
+<p>
+Por isso, não basta mudar a aparência. Precisamos permitir que Deus transforme nosso interior.
+</p>
+
+<p>
+Em <span class="referencia">Provérbios 4:23</span>, somos orientados a guardar o coração, porque dele procedem as saídas da vida.
+</p>
+
+<p>
+A obediência verdadeira não é uma representação para impressionar pessoas. É uma decisão de reconhecer a autoridade de Deus sobre toda a nossa existência.
+</p>
+
+<p>
+Pergunte a si mesmo: meu coração está disposto a obedecer, ou somente obedeço quando isso corresponde aos meus interesses?
+</p>
+
+<!-- SLIDE 5 -->
+
+<div class="slide-marker">
+    SLIDE 5 — SUBMETER NOSSOS PLANOS
+    <span>Aplique a obediência às decisões pessoais.</span>
+</div>
+
+<p>
+Se a obediência começa no coração, ela precisa alcançar também nossos planos.
+</p>
+
+<p>
+Todos nós fazemos projetos. Temos sonhos, objetivos e decisões que consideramos importantes.
+</p>
+
+<p>
+O problema não está em planejar. O problema começa quando colocamos nossos planos acima da direção de Deus.
+</p>
+
+<p>
+Em <span class="referencia">Provérbios 3:5-6</span>, somos ensinados a confiar no Senhor de todo o coração e a reconhecê-lo em todos os nossos caminhos.
+</p>
+
+<p>
+Isso significa que não devemos consultar a Deus apenas depois de tomar nossas decisões. Precisamos considerar sua Palavra antes de escolher o caminho.
+</p>
+
+<p>
+Uma decisão pode parecer vantajosa, mas, se exige desobediência, não deve ser tratada como uma oportunidade que precisamos aproveitar.
+</p>
+
+<p>
+O cristão precisa aprender a dizer: Senhor, meus planos estão diante de ti; dirige meus passos conforme tua Palavra.
+</p>
+
+<!-- SLIDE 6 -->
+
+<div class="slide-marker">
+    SLIDE 6 — A HUMILDADE
+    <span>Apresente a humildade de Cristo.</span>
+</div>
+
+<p>
+O segundo aspecto da obediência é a humildade.
+</p>
+
+<p>
+Em <span class="referencia">Filipenses 2:5-7</span>, Paulo apresenta a atitude de Cristo, que se humilhou e assumiu a forma de servo.
+</p>
+
+<p>
+Jesus não viveu buscando reconhecimento humano. Sua missão foi marcada pela disposição de servir e cumprir a vontade do Pai.
+</p>
+
+<p>
+A humildade nos ajuda a reconhecer que não somos a autoridade final sobre o que é certo ou errado.
+</p>
+
+<p>
+Quando somos humildes, aceitamos correção. Reconhecemos nossos erros. Pedimos perdão quando necessário e não tratamos nossa opinião como superior à Palavra de Deus.
+</p>
+
+<p>
+O orgulho, por outro lado, dificulta a obediência porque nos leva a defender nossas escolhas mesmo quando sabemos que precisamos mudar.
+</p>
+
+<p>
+A pergunta é: temos humildade para reconhecer quando estamos errados?
+</p>
+
+<!-- SLIDE 7 -->
+
+<div class="slide-marker">
+    SLIDE 7 — O PERIGO DO ORGULHO
+    <span>Mostre como o orgulho impede a obediência.</span>
+</div>
+
+<p>
+O orgulho é um dos grandes obstáculos à submissão a Deus.
+</p>
+
+<p>
+A pessoa orgulhosa deseja ter sempre a última palavra. Não aceita ser corrigida e encontra justificativas para continuar fazendo aquilo que a Palavra de Deus condena.
+</p>
+
+<p>
+Mas a Bíblia nos ensina outro caminho.
+</p>
+
+<p>
+Em <span class="referencia">Tiago 4:6</span>, encontramos o ensino de que Deus resiste aos soberbos, mas dá graça aos humildes.
+</p>
+
+<p>
+Isso deve nos levar a examinar nossas atitudes.
+</p>
+
+<p>
+Será que estamos resistindo a uma orientação bíblica porque não queremos admitir que erramos? Será que estamos deixando de pedir perdão porque nosso orgulho fala mais alto?
+</p>
+
+<p>
+A humildade não diminui o valor de uma pessoa. Ela demonstra que essa pessoa reconhece sua dependência de Deus.
+</p>
+
+<!-- SLIDE 8 -->
+
+<div class="slide-marker">
+    SLIDE 8 — AS DECISÕES DIFÍCEIS
+    <span>Explique que obedecer nem sempre é confortável.</span>
+</div>
+
+<p>
+O terceiro aspecto é a obediência nas decisões difíceis.
+</p>
+
+<p>
+É fácil obedecer quando a orientação bíblica corresponde ao que já desejamos fazer.
+</p>
+
+<p>
+Mas existem momentos em que a Palavra nos confronta. Precisamos abandonar uma prática, mudar uma atitude, corrigir uma escolha ou renunciar a algo que desejamos muito.
+</p>
+
+<p>
+Nessas situações, a obediência revela o que realmente ocupa o primeiro lugar em nossa vida.
+</p>
+
+<p>
+Em <span class="referencia">Lucas 9:23</span>, Jesus ensina que aquele que deseja segui-lo deve negar-se a si mesmo, tomar cada dia a sua cruz e segui-lo.
+</p>
+
+<p>
+Seguir a Cristo exige uma decisão diária. Não podemos escolher obedecer somente quando é conveniente.
+</p>
+
+<p>
+A fidelidade a Deus precisa permanecer também quando obedecer custa alguma coisa.
+</p>
+
+<!-- SLIDE 9 -->
+
+<div class="slide-marker">
+    SLIDE 9 — A RENÚNCIA
+    <span>Mostre o que significa negar a si mesmo.</span>
+</div>
+
+<p>
+Renunciar não significa abandonar todas as responsabilidades, deixar de planejar ou desprezar a própria vida.
+</p>
+
+<p>
+Significa não permitir que nossos desejos ocupem o lugar da vontade de Deus.
+</p>
+
+<p>
+Existem desejos que precisam ser corrigidos. Há atitudes que precisam ser abandonadas e caminhos que precisam ser deixados.
+</p>
+
+<p>
+Em <span class="referencia">Gálatas 5:16</span>, Paulo orienta os cristãos a andarem em Espírito, para que não cumpram os desejos da carne.
+</p>
+
+<p>
+A obediência exige que nossas vontades sejam examinadas à luz das Escrituras.
+</p>
+
+<p>
+Não devemos perguntar apenas: o que eu quero fazer? Precisamos perguntar também: o que a Palavra de Deus me ensina a fazer?
+</p>
+
+<p>
+A renúncia cristã é uma resposta de fidelidade ao Senhor.
+</p>
+
+<!-- SLIDE 10 -->
+
+<div class="slide-marker">
+    SLIDE 10 — O EXEMPLO DE CRISTO
+    <span>Retome Filipenses 2:5-8.</span>
+</div>
+
+<p>
+Chegamos ao centro da nossa lição: o exemplo de Jesus Cristo.
+</p>
+
+<p>
+Em <span class="referencia">Filipenses 2:8</span>, Paulo declara que Cristo se humilhou e foi obediente até a morte, e morte de cruz.
+</p>
+
+<p>
+Observe a profundidade dessa afirmação.
+</p>
+
+<p>
+Jesus não apenas falou sobre obediência. Ele viveu em obediência.
+</p>
+
+<p>
+Sua humildade não foi uma atitude isolada. Sua missão inteira revelou fidelidade ao Pai.
+</p>
+
+<p>
+Em <span class="referencia">João 6:38</span>, Jesus declara que desceu do céu não para fazer a sua própria vontade, mas a vontade daquele que o enviou.
+</p>
+
+<p>
+Cristo é o nosso exemplo. Por isso, a pergunta não é apenas o que Jesus ensinou, mas como podemos seguir o exemplo de sua humildade e obediência.
+</p>
+
+<!-- SLIDE 11 -->
+
+<div class="slide-marker">
+    SLIDE 11 — OBEDIÊNCIA NA FAMÍLIA E NO TRABALHO
+    <span>Traga o ensino para a vida cotidiana.</span>
+</div>
+
+<p>
+A obediência a Deus não deve ficar restrita ao momento do culto.
+</p>
+
+<p>
+Ela precisa aparecer em nossa casa, em nosso trabalho e em nossos relacionamentos.
+</p>
+
+<p>
+Na família, isso envolve tratar as pessoas com respeito, praticar o perdão e cumprir nossas responsabilidades.
+</p>
+
+<p>
+No trabalho, envolve honestidade, compromisso e uma conduta correta, mesmo quando ninguém está observando.
+</p>
+
+<p>
+Em <span class="referencia">Colossenses 3:23</span>, Paulo ensina que devemos fazer tudo de coração, como ao Senhor.
+</p>
+
+<p>
+Isso nos mostra que a vida cristã não está dividida entre momentos espirituais e momentos comuns. Nossa conduta diária também deve expressar nossa fé.
+</p>
+
+<p>
+Se dizemos que obedecemos a Deus, essa obediência precisa ser percebida na maneira como tratamos as pessoas.
+</p>
+
+<!-- SLIDE 12 -->
+
+<div class="slide-marker">
+    SLIDE 12 — OBEDIÊNCIA NA IGREJA E NO DIA A DIA
+    <span>Mostre que o serviço cristão exige fidelidade.</span>
+</div>
+
+<p>
+A obediência também precisa estar presente em nosso serviço cristão.
+</p>
+
+<p>
+Não devemos servir buscando apenas posição, reconhecimento ou elogios.
+</p>
+
+<p>
+O exemplo de Cristo nos ensina que servir exige humildade.
+</p>
+
+<p>
+Em <span class="referencia">Marcos 10:45</span>, Jesus declara que o Filho do Homem não veio para ser servido, mas para servir e dar a sua vida em resgate de muitos.
+</p>
+
+<p>
+Isso confronta a maneira como enxergamos o ministério.
+</p>
+
+<p>
+Servir a Deus não é uma oportunidade para alimentar o orgulho. É uma responsabilidade que deve ser exercida com fidelidade.
+</p>
+
+<p>
+A obediência aparece quando fazemos o que é correto, mesmo sem aplausos, e quando colocamos o serviço ao Senhor acima da busca por reconhecimento.
+</p>
+
+<!-- SLIDE 13 -->
+
+<div class="slide-marker">
+    SLIDE 13 — O COMPROMISSO COM CRISTO
+    <span>Explique que a obediência exige continuidade.</span>
+</div>
+
+<p>
+O quarto aspecto é o compromisso com Cristo.
+</p>
+
+<p>
+A obediência não deve ser uma atitude de um único momento. Ela precisa caracterizar nossa caminhada.
+</p>
+
+<p>
+Em <span class="referencia">João 15:10</span>, Jesus relaciona a permanência em seu amor à guarda dos seus mandamentos.
+</p>
+
+<p>
+Isso nos ensina que não podemos separar nosso relacionamento com Cristo da maneira como vivemos.
+</p>
+
+<p>
+Não basta começar bem. Precisamos permanecer firmes.
+</p>
+
+<p>
+O compromisso com Jesus envolve nossas escolhas, prioridades, palavras, atitudes e relacionamentos.
+</p>
+
+<p>
+Quando falhamos, precisamos reconhecer o erro, buscar o perdão de Deus e retornar ao caminho da obediência.
+</p>
+
+<p>
+A fidelidade cristã é demonstrada na continuidade de uma vida submetida ao Senhor.
+</p>
+
+<!-- SLIDE 14 -->
+
+<div class="slide-marker">
+    SLIDE 14 — PERSEVERANÇA NA OBEDIÊNCIA
+    <span>Encoraje a igreja a permanecer firme.</span>
+</div>
+
+<p>
+Existem momentos em que obedecer parece difícil porque não vemos resultados imediatos.
+</p>
+
+<p>
+Podemos enfrentar oposição, incompreensão e dificuldades. Mesmo assim, não devemos abandonar aquilo que sabemos ser correto diante de Deus.
+</p>
+
+<p>
+Em <span class="referencia">Gálatas 6:9</span>, somos encorajados a não nos cansarmos de fazer o bem, porque colheremos no tempo próprio, se não desfalecermos.
+</p>
+
+<p>
+A perseverança é necessária porque a obediência não deve depender das circunstâncias.
+</p>
+
+<p>
+Não devemos ser fiéis somente quando tudo está tranquilo. Precisamos permanecer firmes também nos dias difíceis.
+</p>
+
+<p>
+Aquele que começou a caminhar com Cristo precisa continuar buscando uma vida de fidelidade à Palavra.
+</p>
+
+<!-- SLIDE 15 -->
+
+<div class="slide-marker">
+    SLIDE 15 — A VONTADE DE DEUS ACIMA DA NOSSA
+    <span>Apresente o princípio central da lição.</span>
+</div>
+
+<p>
+Chegamos a uma das verdades mais importantes deste estudo: a vontade de Deus deve estar acima da nossa.
+</p>
+
+<p>
+Muitas vezes, queremos que Deus aprove nossas escolhas. Mas a Bíblia nos ensina que precisamos submeter nossas escolhas à vontade do Senhor.
+</p>
+
+<p>
+Em <span class="referencia">Romanos 12:2</span>, Paulo fala sobre a transformação pela renovação da mente, para que possamos experimentar a boa, agradável e perfeita vontade de Deus.
+</p>
+
+<p>
+Isso significa que nossa maneira de pensar precisa ser transformada.
+</p>
+
+<p>
+Não podemos avaliar todas as decisões apenas pelo benefício imediato, pela facilidade ou pela satisfação pessoal.
+</p>
+
+<p>
+Precisamos perguntar se nossas escolhas estão de acordo com os princípios das Escrituras.
+</p>
+
+<p>
+A vontade de Deus não deve ser apenas um assunto de nossas orações. Ela precisa orientar a nossa maneira de viver.
+</p>
+
+<!-- SLIDE 16 -->
+
+<div class="slide-marker">
+    SLIDE 16 — BUSCANDO SABEDORIA
+    <span>Ensine como discernir a direção bíblica.</span>
+</div>
+
+<p>
+Como podemos tomar decisões que estejam de acordo com a vontade de Deus?
+</p>
+
+<p>
+Primeiro, precisamos conhecer a Palavra. Não podemos obedecer a uma orientação bíblica que não procuramos compreender.
+</p>
+
+<p>
+Segundo, precisamos orar e buscar sabedoria.
+</p>
+
+<p>
+Em <span class="referencia">Tiago 1:5</span>, encontramos a orientação de pedir sabedoria a Deus.
+</p>
+
+<p>
+Terceiro, precisamos examinar nossas motivações. Nem toda vontade pessoal representa uma direção correta.
+</p>
+
+<p>
+Quarto, precisamos estar dispostos a corrigir nossos caminhos quando a Palavra de Deus nos confrontar.
+</p>
+
+<p>
+A Bíblia é o fundamento para avaliar nossa conduta. Não devemos usar nossos sentimentos como autoridade superior às Escrituras.
+</p>
+
+<p>
+Buscar a vontade de Deus também significa estar disposto a obedecer ao que Ele já revelou em sua Palavra.
+</p>
+
+<!-- SLIDE 17 -->
+
+<div class="slide-marker">
+    SLIDE 17 — CONCLUSÃO
+    <span>Reúna os principais ensinamentos.</span>
+</div>
+
+<p>
+Amados irmãos, ao longo desta lição aprendemos que a obediência começa no coração, exige humildade, aparece nas decisões difíceis e precisa permanecer em todas as áreas da nossa vida.
+</p>
+
+<p>
+Vimos que Jesus Cristo é o nosso maior exemplo. Ele se humilhou e foi obediente até a morte, e morte de cruz.
+</p>
+
+<p>
+Também compreendemos que a vontade de Deus deve estar acima dos nossos desejos e planos.
+</p>
+
+<p>
+Não basta conhecer a verdade. Precisamos praticá-la.
+</p>
+
+<p>
+Não basta admirar a obediência de Jesus. Precisamos seguir seu exemplo de humildade e fidelidade.
+</p>
+
+<p>
+Que nossa vida demonstre que Cristo ocupa o primeiro lugar em nosso coração.
+</p>
+
+<div class="destaque">
+    A verdadeira obediência não consiste em pedir que Deus se ajuste aos nossos planos, mas em colocar nossos planos debaixo da autoridade da sua Palavra.
+    <br><br>
+    <span class="referencia">Filipenses 2:5-8</span>
+</div>
+
+<!-- SLIDE 18 -->
+
+<div class="slide-marker">
+    SLIDE 18 — QUESTIONÁRIO: PRIMEIRA PARTE
+    <span>Conduza a revisão do conteúdo.</span>
+</div>
+
+<p>
+Agora vamos revisar alguns pontos importantes da nossa lição.
+</p>
+
+<p>
+A primeira pergunta é: onde começa a verdadeira obediência?
+</p>
+
+<p>
+A obediência começa no coração. Antes de aparecer em nossas atitudes, ela precisa ser uma disposição interior de reconhecer a autoridade de Deus.
+</p>
+
+<p>
+A segunda pergunta: qual é a relação entre humildade e obediência?
+</p>
+
+<p>
+A humildade nos ajuda a aceitar a correção, reconhecer nossos erros e abandonar o orgulho que nos impede de obedecer.
+</p>
+
+<p>
+A terceira pergunta: por que as decisões difíceis revelam nossa obediência?
+</p>
+
+<p>
+Porque nelas somos confrontados com a necessidade de escolher entre nossos desejos e aquilo que a Palavra de Deus nos ensina.
+</p>
+
+<p>
+A quarta pergunta: quem é o nosso maior exemplo de obediência?
+</p>
+
+<p>
+Jesus Cristo, que se humilhou e foi obediente até a morte, e morte de cruz, conforme Filipenses 2:8.
+</p>
+
+<p class="direcao">
+    Direção: faça uma breve pausa para que os participantes respondam antes de apresentar as respostas.
+</p>
+
+<!-- SLIDE 19 -->
+
+<div class="slide-marker">
+    SLIDE 19 — QUESTIONÁRIO: SEGUNDA PARTE
+    <span>Conclua a revisão e reforce as aplicações.</span>
+</div>
+
+<p>
+Vamos continuar nossa revisão.
+</p>
+
+<p>
+A quinta pergunta: em quais áreas da vida precisamos praticar a obediência?
+</p>
+
+<p>
+Em todas: na família, no trabalho, nos relacionamentos, na igreja, nas decisões pessoais e no nosso serviço cristão.
+</p>
+
+<p>
+A sexta pergunta: o que significa colocar a vontade de Deus acima da nossa?
+</p>
+
+<p>
+Significa submeter nossos desejos, planos e decisões aos princípios da Palavra de Deus.
+</p>
+
+<p>
+A sétima pergunta: como podemos buscar sabedoria para obedecer?
+</p>
+
+<p>
+Conhecendo as Escrituras, orando, examinando nossas motivações e colocando em prática aquilo que Deus já nos ensinou.
+</p>
+
+<p>
+A oitava pergunta: qual é a verdade central desta lição?
+</p>
+
+<p>
+A obediência a Deus exige humildade, renúncia e fidelidade, seguindo o exemplo de Jesus Cristo.
+</p>
+
+<p>
+Que essas respostas não fiquem apenas na memória. Que elas se transformem em atitudes.
+</p>
+
+<!-- SLIDE 20 -->
+
+<div class="slide-marker">
+    SLIDE 20 — REFLEXÃO PESSOAL
+    <span>Conduza cada pessoa ao exame de sua própria vida.</span>
+</div>
+
+<p>
+Antes de encerrarmos, quero convidar você a fazer uma reflexão pessoal.
+</p>
+
+<p>
+Existe alguma área da sua vida em que você conhece o que a Palavra de Deus ensina, mas ainda encontra dificuldade para obedecer?
+</p>
+
+<p>
+Existe algum plano que você está colocando acima da vontade de Deus? Alguma atitude que precisa ser corrigida? Algum relacionamento que exige humildade, perdão ou mudança?
+</p>
+
+<p>
+Não devemos usar esta lição para apontar os erros de outras pessoas. Primeiro, precisamos permitir que a Palavra examine o nosso próprio coração.
+</p>
+
+<p>
+Em <span class="referencia">2 Coríntios 13:5</span>, encontramos o chamado para examinarmos a nós mesmos.
+</p>
+
+<p>
+A obediência começa quando deixamos de procurar justificativas e assumimos a responsabilidade de viver conforme a Palavra.
+</p>
+
+<div class="destaque">
+    Não pergunte apenas se você conhece a vontade de Deus. Pergunte se está disposto a obedecer ao que Ele já ensinou.
+</div>
+
+<!-- SLIDE 21 -->
+
+<div class="slide-marker">
+    SLIDE 21 — ORAÇÃO FINAL
+    <span>Encerre com compromisso e oração.</span>
+</div>
+
+<p>
+Igreja, que o exemplo de Jesus Cristo permaneça diante de nós.
+</p>
+
+<p>
+Que não sejamos pessoas que apenas ouvem a Palavra, mas pessoas que permitem que ela transforme o coração e dirija as decisões.
+</p>
+
+<p>
+Que tenhamos humildade para reconhecer nossos erros, coragem para abandonar aquilo que não agrada a Deus e perseverança para continuar obedecendo.
+</p>
+
+<p>
+Que a vontade do Senhor esteja acima dos nossos desejos, dos nossos planos e dos nossos interesses.
+</p>
+
+<div class="oracao">
+
+<h3>Oração final</h3>
+
+<p>
+Senhor nosso Deus e nosso Pai, nós te agradecemos pela tua Palavra e pelo exemplo de obediência de Jesus Cristo.
+</p>
+
+<p>
+Ajuda-nos a desenvolver um coração humilde e disposto a obedecer. Livra-nos do orgulho, da resistência à tua Palavra e de toda atitude que nos afasta dos teus ensinamentos.
+</p>
+
+<p>
+Ensina-nos a colocar nossos planos, desejos e decisões debaixo da tua direção. Dá-nos sabedoria para discernir o caminho correto e coragem para abandonar aquilo que não te agrada.
+</p>
+
+<p>
+Que nossa obediência não seja apenas de palavras, mas demonstrada em nossa família, em nosso trabalho, em nossos relacionamentos e em nosso serviço cristão.
+</p>
+
+<p>
+Ajuda-nos a seguir o exemplo de Jesus Cristo, vivendo com humildade, fidelidade e perseverança.
+</p>
+
+<p>
+Que a tua vontade prevaleça em nossa vida.
+</p>
+
+<p>
+Em nome de Jesus Cristo. Amém!
+</p>
+
+</div>
+
+</main>
+
+<footer>
+    MINISTÉRIO ATALAIA
+    <br>
+    PROCLAMANDO A VERDADE • FORMANDO DISCÍPULOS
+    <br><br>
+    FIRMES — SUJEITAI-VOS A DEUS
+</footer>
+
+</div>
+
+<div class="controles">
+    <button onclick="window.print()">Imprimir roteiro</button>
+    <button onclick="window.scrollTo({top:0, behavior:'smooth'})">Início ↑</button>
+</div>
+
+</body>
+</html>

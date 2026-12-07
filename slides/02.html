@@ -1,0 +1,1807 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#061f39">
+
+<title>A Obediência que nos Leva à Vontade de Deus | Ministério Atalaia</title>
+
+<meta name="description" content="Apresentação bíblica sobre a obediência de Cristo e a vontade de Deus. Ministério Atalaia.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #061f39;
+    --navy2: #0b2d4e;
+    --gold: #c5a15b;
+    --gold-light: #e4cc98;
+    --cream: #f5f0e5;
+    --white: #fffdf7;
+    --muted: #aab8c5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background: #020e1a;
+    color: var(--cream);
+    font-family: "Inter", sans-serif;
+}
+
+.apresentacao {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(197,161,91,.12), transparent 30%),
+        radial-gradient(circle at 15% 85%, rgba(22,75,112,.25), transparent 35%),
+        linear-gradient(135deg, #061f39, #031323 75%);
+}
+
+.apresentacao::before {
+    content: "";
+    position: absolute;
+    inset: 22px;
+    border: 1px solid rgba(197,161,91,.22);
+    pointer-events: none;
+}
+
+.apresentacao::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(135deg, transparent, rgba(197,161,91,.035));
+    pointer-events: none;
+}
+
+/* SLIDES */
+
+.slide {
+    position: absolute;
+    inset: 0;
+    padding: 8vh 10vw 12vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(35px);
+    transition: opacity .45s ease, transform .45s ease, visibility .45s;
+    z-index: 1;
+    overflow-y: auto;
+}
+
+.slide.ativo {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+    z-index: 2;
+}
+
+.conteudo {
+    max-width: 1100px;
+    width: 100%;
+    margin: auto;
+    position: relative;
+    z-index: 3;
+}
+
+.marca {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.titulo-principal {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(48px, 8vw, 105px);
+    line-height: .92;
+    font-weight: 600;
+    letter-spacing: -2px;
+    color: var(--cream);
+    max-width: 1000px;
+}
+
+.subtitulo-principal {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(25px, 4vw, 45px);
+    line-height: 1.15;
+    color: var(--gold-light);
+    margin-top: 25px;
+    max-width: 850px;
+}
+
+.linha {
+    width: 90px;
+    height: 2px;
+    background: var(--gold);
+    margin: 28px 0;
+}
+
+.referencia-principal {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--gold-light);
+    letter-spacing: 2px;
+}
+
+.assinatura {
+    margin-top: 45px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--muted);
+    text-transform: uppercase;
+}
+
+/* TEXTOS */
+
+.etiqueta {
+    display: inline-block;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.slide h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(34px, 5vw, 62px);
+    line-height: 1;
+    font-weight: 600;
+    color: var(--cream);
+    margin-bottom: 23px;
+    max-width: 1050px;
+}
+
+.slide h3 {
+    font-family: "Cormorant Garamond", serif;
+    color: var(--gold-light);
+    font-size: clamp(23px, 3vw, 32px);
+    margin-bottom: 10px;
+}
+
+.slide p {
+    color: #d3dce3;
+    font-size: clamp(14px, 1.5vw, 19px);
+    line-height: 1.65;
+    max-width: 980px;
+    margin-bottom: 14px;
+}
+
+.destaque {
+    color: var(--gold-light);
+    font-weight: 700;
+}
+
+/* VERSÍCULOS */
+
+.texto-versiculo {
+    max-width: 950px;
+    border-left: 3px solid var(--gold);
+    padding: 18px 28px;
+    margin: 22px 0;
+    background: rgba(255,255,255,.045);
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(21px, 2.8vw, 33px);
+    line-height: 1.4;
+    color: var(--cream);
+}
+
+.texto-versiculo small {
+    display: block;
+    margin-top: 13px;
+    font-family: "Inter", sans-serif;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+/* LISTAS */
+
+.lista {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px 28px;
+    margin-top: 18px;
+    max-width: 1050px;
+}
+
+.lista-item {
+    border-left: 2px solid var(--gold);
+    padding: 10px 15px;
+    background: rgba(255,255,255,.035);
+    color: #dce3e9;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.lista-item strong {
+    color: var(--gold-light);
+    display: block;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+/* REFERÊNCIAS */
+
+.ref {
+    border: 0;
+    background: transparent;
+    color: var(--gold-light);
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 4px;
+}
+
+.ref:hover {
+    color: #fff;
+}
+
+/* DUAS COLUNAS */
+
+.duas-colunas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: start;
+    max-width: 1100px;
+}
+
+.coluna {
+    border-top: 1px solid rgba(197,161,91,.5);
+    padding-top: 18px;
+}
+
+.coluna p {
+    font-size: 14px;
+}
+
+/* FRASE FINAL */
+
+.frase-impacto {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(29px, 4.5vw, 53px);
+    line-height: 1.25;
+    color: var(--cream);
+    max-width: 1000px;
+}
+
+.frase-impacto span {
+    color: var(--gold-light);
+}
+
+/* CONTROLES */
+
+.controles {
+    position: absolute;
+    bottom: 32px;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.controles button {
+    background: transparent;
+    border: 1px solid rgba(197,161,91,.65);
+    color: var(--gold-light);
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .2s;
+}
+
+.controles button:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.controles button:disabled {
+    opacity: .25;
+    cursor: not-allowed;
+}
+
+.contador {
+    color: var(--muted);
+    font-size: 11px;
+    min-width: 85px;
+    text-align: center;
+}
+
+.progresso {
+    position: absolute;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255,255,255,.08);
+    z-index: 25;
+}
+
+.progresso-barra {
+    height: 100%;
+    width: 0;
+    background: var(--gold);
+    transition: width .3s ease;
+}
+
+.numero-slide {
+    position: absolute;
+    right: 7vw;
+    top: 7vh;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    color: rgba(197,161,91,.6);
+    letter-spacing: 2px;
+}
+
+/* MODAL BÍBLICO */
+
+.modal-biblia {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background: rgba(0,0,0,.88);
+    backdrop-filter: blur(5px);
+}
+
+.modal-biblia.aberto {
+    display: flex;
+}
+
+.modal-conteudo {
+    width: 100%;
+    max-width: 650px;
+    max-height: 85vh;
+    overflow-y: auto;
+    background: var(--cream);
+    color: #292820;
+    border: 1px solid var(--gold);
+    padding: 30px;
+    position: relative;
+    border-radius: 4px;
+}
+
+.modal-conteudo h2 {
+    font-family: "Cormorant Garamond", serif;
+    color: var(--navy);
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.modal-conteudo p {
+    color: #49463e;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 14px 0;
+}
+
+.modal-texto {
+    background: #eee5d3;
+    border-left: 3px solid var(--gold);
+    padding: 18px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 20px;
+    line-height: 1.6;
+    margin: 18px 0;
+}
+
+.modal-fechar {
+    position: absolute;
+    right: 14px;
+    top: 10px;
+    border: 0;
+    background: transparent;
+    color: var(--navy);
+    font-size: 27px;
+    cursor: pointer;
+}
+
+.modal-link {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--cream);
+    text-decoration: none;
+    padding: 12px 18px;
+    margin-top: 15px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+@media(max-width: 700px) {
+    .slide {
+        padding: 7vh 8vw 16vh;
+    }
+
+    .lista,
+    .duas-colunas {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .lista-item {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+    .slide p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .numero-slide {
+        top: 4vh;
+        right: 8vw;
+        font-size: 13px;
+    }
+
+    .controles {
+        bottom: 17px;
+        gap: 7px;
+    }
+
+    .controles button {
+        padding: 9px 10px;
+        font-size: 9px;
+    }
+
+    .contador {
+        font-size: 10px;
+        min-width: 58px;
+    }
+
+    .texto-versiculo {
+        padding: 13px 16px;
+    }
+
+    .assinatura {
+        margin-top: 25px;
+    }
+
+    .modal-conteudo {
+        padding: 23px 19px;
+    }
+}
+
+@media(max-height: 650px) {
+    .slide {
+        padding-top: 4vh;
+        padding-bottom: 14vh;
+    }
+
+    .slide h2 {
+        margin-bottom: 13px;
+    }
+
+    .slide p {
+        line-height: 1.4;
+        margin-bottom: 8px;
+    }
+
+    .lista {
+        gap: 7px;
+    }
+
+    .lista-item {
+        padding: 6px 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="apresentacao" id="apresentacao">
+
+<!-- SLIDE 1 -->
+<section class="slide ativo">
+    <div class="conteudo">
+        <div class="marca">Ministério Atalaia</div>
+
+        <h1 class="titulo-principal">
+            A OBEDIÊNCIA<br>QUE NOS LEVA
+        </h1>
+
+        <h2 class="subtitulo-principal">
+            À vontade de Deus
+        </h2>
+
+        <div class="linha"></div>
+
+        <div class="referencia-principal">
+            FILIPENSES 2:5-8
+        </div>
+
+        <p class="assinatura">
+            Série FIRMES • Sujeitai-vos a Deus
+        </p>
+    </div>
+    <span class="numero-slide">01</span>
+</section>
+
+<!-- SLIDE 2 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Apresentação</div>
+
+        <h2>O propósito deste estudo</h2>
+
+        <p>
+            Compreender que a obediência a Deus não deve ser apenas
+            uma atitude exterior, mas uma disposição do coração
+            que alcança nossos pensamentos, escolhas e comportamentos.
+        </p>
+
+        <div class="texto-versiculo">
+            “De sorte que haja em vós o mesmo sentimento que houve também em Cristo Jesus.”
+            <small>Filipenses 2:5 • ARC</small>
+        </div>
+
+        <p class="destaque">
+            O exemplo de Jesus nos ensina a viver com humildade,
+            obediência e compromisso com a vontade do Pai.
+        </p>
+    </div>
+    <span class="numero-slide">02</span>
+</section>
+
+<!-- SLIDE 3 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Objetivos</div>
+
+        <h2>O que vamos aprender?</h2>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>01 • Coração obediente</strong>
+                Desenvolver uma disposição interior para obedecer a Deus.
+            </div>
+
+            <div class="lista-item">
+                <strong>02 • Humildade</strong>
+                Seguir o exemplo de Cristo e abandonar o orgulho.
+            </div>
+
+            <div class="lista-item">
+                <strong>03 • Decisões</strong>
+                Escolher o que agrada ao Senhor, mesmo diante de dificuldades.
+            </div>
+
+            <div class="lista-item">
+                <strong>04 • Compromisso</strong>
+                Permanecer fiel à Palavra e ao chamado de Cristo.
+            </div>
+
+            <div class="lista-item">
+                <strong>05 • Perseverança</strong>
+                Continuar obedecendo mesmo quando o caminho é difícil.
+            </div>
+
+            <div class="lista-item">
+                <strong>06 • Vontade de Deus</strong>
+                Aprender a discernir e praticar aquilo que agrada ao Senhor.
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">03</span>
+</section>
+
+<!-- SLIDE 4 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Introdução</div>
+
+        <h2>Obedecer é mais do que ouvir</h2>
+
+        <p>
+            A Bíblia apresenta a obediência como uma resposta prática
+            à autoridade de Deus. Não basta conhecer seus mandamentos;
+            é necessário colocá-los em prática.
+        </p>
+
+        <div class="texto-versiculo">
+            “E sede cumpridores da palavra, e não somente ouvintes, enganando-vos com falsos discursos.”
+            <small>Tiago 1:22 • ARC</small>
+        </div>
+
+        <p>
+            A obediência verdadeira envolve o coração, os pensamentos,
+            as decisões e a maneira como vivemos diariamente.
+        </p>
+
+        <p class="destaque">
+            Quem ama a Deus deseja viver de acordo com a sua Palavra.
+        </p>
+    </div>
+    <span class="numero-slide">04</span>
+</section>
+
+<!-- SLIDE 5 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Primeiro ensinamento</div>
+
+        <h2>A obediência começa no coração</h2>
+
+        <p>
+            Antes de aparecer nas atitudes, a obediência precisa
+            ser desenvolvida interiormente. Deus não procura apenas
+            comportamentos religiosos, mas um coração disposto
+            a ouvi-lo e obedecer.
+        </p>
+
+        <div class="texto-versiculo">
+            “Dá-me, filho meu, o teu coração, e os teus olhos observem os meus caminhos.”
+            <small>Provérbios 23:26 • ARC</small>
+        </div>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>Disposição</strong>
+                Estar pronto para ouvir a orientação de Deus.
+            </div>
+
+            <div class="lista-item">
+                <strong>Sinceridade</strong>
+                Não esconder de Deus nossas intenções.
+            </div>
+
+            <div class="lista-item">
+                <strong>Entrega</strong>
+                Colocar nossos desejos diante do Senhor.
+            </div>
+
+            <div class="lista-item">
+                <strong>Fidelidade</strong>
+                Permanecer obediente mesmo sem reconhecimento.
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">05</span>
+</section>
+
+<!-- SLIDE 6 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Transformação interior</div>
+
+        <h2>Deus também deseja transformar nossos pensamentos</h2>
+
+        <p>
+            A obediência não envolve somente aquilo que fazemos.
+            Ela alcança a maneira como pensamos, avaliamos situações
+            e tomamos decisões.
+        </p>
+
+        <div class="texto-versiculo">
+            “E não vos conformeis com este mundo, mas transformai-vos pela renovação do vosso entendimento.”
+            <small>Romanos 12:2 • ARC</small>
+        </div>
+
+        <p>
+            A renovação da mente nos ajuda a abandonar padrões
+            contrários à Palavra e a desenvolver uma vida orientada
+            pela vontade de Deus.
+        </p>
+
+        <p>
+            <button class="ref" data-ref="Romanos 12:1-2">Romanos 12:1-2</button>
+            •
+            <button class="ref" data-ref="Filipenses 4:8">Filipenses 4:8</button>
+            •
+            <button class="ref" data-ref="Colossenses 3:1-2">Colossenses 3:1-2</button>
+        </p>
+    </div>
+    <span class="numero-slide">06</span>
+</section>
+
+<!-- SLIDE 7 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Segundo ensinamento</div>
+
+        <h2>A humildade nos conduz à obediência</h2>
+
+        <p>
+            O orgulho faz o ser humano confiar excessivamente
+            em sua própria capacidade. A humildade, por outro lado,
+            reconhece a autoridade de Deus e a necessidade de sua direção.
+        </p>
+
+        <div class="texto-versiculo">
+            “Deus resiste aos soberbos, dá, porém, graça aos humildes.”
+            <small>Tiago 4:6 • ARC</small>
+        </div>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>Orgulho</strong>
+                Coloca a própria vontade acima da orientação divina.
+            </div>
+
+            <div class="lista-item">
+                <strong>Humildade</strong>
+                Reconhece que precisamos da sabedoria do Senhor.
+            </div>
+
+            <div class="lista-item">
+                <strong>Submissão</strong>
+                Aceita a autoridade da Palavra de Deus.
+            </div>
+
+            <div class="lista-item">
+                <strong>Serviço</strong>
+                Considera o próximo e procura fazer o bem.
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">07</span>
+</section>
+
+<!-- SLIDE 8 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">O exemplo de Cristo</div>
+
+        <h2>Jesus demonstrou humildade</h2>
+
+        <p>
+            Jesus não utilizou sua posição para buscar vantagens pessoais.
+            Ele assumiu a forma de servo e demonstrou humildade
+            em sua maneira de viver.
+        </p>
+
+        <div class="texto-versiculo">
+            “Mas aniquilou-se a si mesmo, tomando a forma de servo, fazendo-se semelhante aos homens.”
+            <small>Filipenses 2:7 • ARC</small>
+        </div>
+
+        <p>
+            A humildade de Cristo não foi apenas um ensinamento.
+            Foi demonstrada em suas atitudes, em seu serviço
+            e em sua obediência ao Pai.
+        </p>
+
+        <p>
+            <button class="ref" data-ref="João 13:1-17">João 13:1-17</button>
+            •
+            <button class="ref" data-ref="Mateus 20:26-28">Mateus 20:26-28</button>
+            •
+            <button class="ref" data-ref="Filipenses 2:5-8">Filipenses 2:5-8</button>
+        </p>
+    </div>
+    <span class="numero-slide">08</span>
+</section>
+
+<!-- SLIDE 9 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Humildade e serviço</div>
+
+        <h2>O orgulho precisa dar lugar ao serviço</h2>
+
+        <p>
+            A vida cristã não deve ser conduzida pela busca de posição,
+            reconhecimento ou superioridade. Jesus ensinou que
+            a grandeza no Reino está relacionada ao serviço.
+        </p>
+
+        <div class="duas-colunas">
+            <div class="coluna">
+                <h3>Atitudes que devemos abandonar</h3>
+                <p>Vaidade e desejo de reconhecimento.</p>
+                <p>Competição e sentimento de superioridade.</p>
+                <p>Resistência à correção.</p>
+                <p>Desprezo pelas necessidades do próximo.</p>
+            </div>
+
+            <div class="coluna">
+                <h3>Atitudes que devemos cultivar</h3>
+                <p>Humildade diante de Deus.</p>
+                <p>Disposição para servir.</p>
+                <p>Respeito e consideração.</p>
+                <p>Amor demonstrado em atitudes.</p>
+            </div>
+        </div>
+
+        <p>
+            <button class="ref" data-ref="Filipenses 2:3-4">Filipenses 2:3-4</button>
+            •
+            <button class="ref" data-ref="Marcos 10:43-45">Marcos 10:43-45</button>
+        </p>
+    </div>
+    <span class="numero-slide">09</span>
+</section>
+
+<!-- SLIDE 10 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Terceiro ensinamento</div>
+
+        <h2>Obedecer também exige decisões difíceis</h2>
+
+        <p>
+            Nem sempre a decisão correta será a mais confortável.
+            Em algumas situações, obedecer a Deus exigirá renúncia,
+            paciência e coragem para permanecer fiel.
+        </p>
+
+        <div class="texto-versiculo">
+            “Porém Samuel disse: Tem, porventura, o Senhor tanto prazer em holocaustos e sacrifícios como em que se obedeça à palavra do Senhor?”
+            <small>1 Samuel 15:22 • ARC</small>
+        </div>
+
+        <p>
+            A obediência não deve ser substituída por justificativas
+            religiosas. Deus deseja que sua Palavra seja levada a sério.
+        </p>
+
+        <p>
+            <button class="ref" data-ref="1 Samuel 15:22-23">1 Samuel 15:22-23</button>
+            •
+            <button class="ref" data-ref="Deuteronômio 10:12-13">Deuteronômio 10:12-13</button>
+        </p>
+    </div>
+    <span class="numero-slide">10</span>
+</section>
+
+<!-- SLIDE 11 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Renúncia</div>
+
+        <h2>Obedecer significa renunciar ao que desagrada a Deus</h2>
+
+        <p>
+            Seguir a vontade de Deus pode exigir que abandonemos
+            hábitos, escolhas e comportamentos contrários às Escrituras.
+        </p>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>Renunciar ao pecado</strong>
+                <button class="ref" data-ref="Romanos 6:11-14">Romanos 6:11-14</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Buscar santidade</strong>
+                <button class="ref" data-ref="1 Pedro 1:15-16">1 Pedro 1:15-16</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Negar a si mesmo</strong>
+                <button class="ref" data-ref="Lucas 9:23">Lucas 9:23</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Abandonar práticas antigas</strong>
+                <button class="ref" data-ref="Efésios 4:22-24">Efésios 4:22-24</button>
+            </div>
+        </div>
+
+        <p class="destaque">
+            A renúncia não é perda de propósito; é uma resposta
+            de fidelidade ao Senhor.
+        </p>
+    </div>
+    <span class="numero-slide">11</span>
+</section>
+
+<!-- SLIDE 12 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Quarto ensinamento</div>
+
+        <h2>Jesus é o nosso maior exemplo de obediência</h2>
+
+        <p>
+            O texto de Filipenses apresenta Cristo como modelo
+            de humildade e obediência. Sua atitude deve orientar
+            a maneira como os discípulos vivem.
+        </p>
+
+        <div class="texto-versiculo">
+            “E, achado na forma de homem, humilhou-se a si mesmo, sendo obediente até à morte e morte de cruz.”
+            <small>Filipenses 2:8 • ARC</small>
+        </div>
+
+        <p>
+            A obediência de Jesus esteve presente em toda a sua missão.
+            Ele veio para cumprir a vontade daquele que o enviou.
+        </p>
+
+        <p>
+            <button class="ref" data-ref="João 4:34">João 4:34</button>
+            •
+            <button class="ref" data-ref="João 6:38">João 6:38</button>
+            •
+            <button class="ref" data-ref="Hebreus 5:8-9">Hebreus 5:8-9</button>
+        </p>
+    </div>
+    <span class="numero-slide">12</span>
+</section>
+
+<!-- SLIDE 13 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Quinto ensinamento</div>
+
+        <h2>O compromisso com Cristo aparece na prática</h2>
+
+        <p>
+            O compromisso cristão não pode ser medido somente
+            por palavras, aparência ou frequência religiosa.
+            Ele precisa ser demonstrado por uma vida que procura
+            obedecer aos ensinamentos de Jesus.
+        </p>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>Amar a Cristo</strong>
+                <button class="ref" data-ref="João 14:15">João 14:15</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Guardar sua Palavra</strong>
+                <button class="ref" data-ref="João 14:23">João 14:23</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Praticar o que aprendemos</strong>
+                <button class="ref" data-ref="Tiago 1:22">Tiago 1:22</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Permanecer em Cristo</strong>
+                <button class="ref" data-ref="João 15:4-10">João 15:4-10</button>
+            </div>
+        </div>
+
+        <p class="destaque">
+            O compromisso com Jesus precisa alcançar toda a nossa vida.
+        </p>
+    </div>
+    <span class="numero-slide">13</span>
+</section>
+
+<!-- SLIDE 14 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Obediência diária</div>
+
+        <h2>A obediência dentro e fora da igreja</h2>
+
+        <p>
+            A vontade de Deus deve orientar nossas atitudes
+            em todos os ambientes. A fé não deve ficar restrita
+            aos momentos de culto ou reunião.
+        </p>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>Na família</strong>
+                Amor, respeito, perdão e responsabilidade.
+            </div>
+
+            <div class="lista-item">
+                <strong>No trabalho</strong>
+                Honestidade, dedicação e integridade.
+            </div>
+
+            <div class="lista-item">
+                <strong>Na igreja</strong>
+                Serviço, comunhão e fidelidade à Palavra.
+            </div>
+
+            <div class="lista-item">
+                <strong>Na sociedade</strong>
+                Justiça, respeito e bom testemunho.
+            </div>
+        </div>
+
+        <p>
+            <button class="ref" data-ref="Colossenses 3:17">Colossenses 3:17</button>
+            •
+            <button class="ref" data-ref="Colossenses 3:23-24">Colossenses 3:23-24</button>
+            •
+            <button class="ref" data-ref="Mateus 5:16">Mateus 5:16</button>
+        </p>
+    </div>
+    <span class="numero-slide">14</span>
+</section>
+
+<!-- SLIDE 15 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Sexto ensinamento</div>
+
+        <h2>Perseverar quando obedecer custa caro</h2>
+
+        <p>
+            A obediência não significa ausência de dificuldades.
+            Existem momentos em que permanecer fiel a Deus
+            exige paciência, resistência e confiança.
+        </p>
+
+        <div class="texto-versiculo">
+            “E não nos cansemos de fazer o bem, porque a seu tempo ceifaremos, se não houvermos desfalecido.”
+            <small>Gálatas 6:9 • ARC</small>
+        </div>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>Não desistir</strong>
+                Permanecer firme na caminhada.
+            </div>
+
+            <div class="lista-item">
+                <strong>Confiar</strong>
+                Entregar as preocupações ao Senhor.
+            </div>
+
+            <div class="lista-item">
+                <strong>Continuar praticando o bem</strong>
+                Não permitir que as dificuldades nos afastem da fidelidade.
+            </div>
+
+            <div class="lista-item">
+                <strong>Esperar em Deus</strong>
+                Reconhecer que o Senhor permanece fiel.
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">15</span>
+</section>
+
+<!-- SLIDE 16 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Discernimento</div>
+
+        <h2>Como conhecer a vontade de Deus?</h2>
+
+        <p>
+            A Bíblia orienta o cristão a buscar a vontade do Senhor
+            por meio de uma vida transformada, guiada pelas Escrituras
+            e marcada pela oração.
+        </p>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>Conhecer a Palavra</strong>
+                <button class="ref" data-ref="Salmos 119:105">Salmos 119:105</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Renovar a mente</strong>
+                <button class="ref" data-ref="Romanos 12:2">Romanos 12:2</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Buscar sabedoria</strong>
+                <button class="ref" data-ref="Tiago 1:5">Tiago 1:5</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Orar com perseverança</strong>
+                <button class="ref" data-ref="Filipenses 4:6-7">Filipenses 4:6-7</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Examinar as escolhas</strong>
+                <button class="ref" data-ref="1 Tessalonicenses 5:21">1 Tessalonicenses 5:21</button>
+            </div>
+
+            <div class="lista-item">
+                <strong>Praticar a Palavra</strong>
+                <button class="ref" data-ref="Tiago 1:22">Tiago 1:22</button>
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">16</span>
+</section>
+
+<!-- SLIDE 17 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Conclusão</div>
+
+        <h2>O caminho da obediência</h2>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>01 • Coração</strong>
+                A obediência começa com uma disposição sincera diante de Deus.
+            </div>
+
+            <div class="lista-item">
+                <strong>02 • Humildade</strong>
+                Reconhecemos que a vontade do Senhor é superior à nossa.
+            </div>
+
+            <div class="lista-item">
+                <strong>03 • Renúncia</strong>
+                Abandonamos aquilo que contraria a Palavra.
+            </div>
+
+            <div class="lista-item">
+                <strong>04 • Compromisso</strong>
+                Demonstramos nossa fé por meio de atitudes.
+            </div>
+
+            <div class="lista-item">
+                <strong>05 • Perseverança</strong>
+                Continuamos fiéis mesmo diante das dificuldades.
+            </div>
+
+            <div class="lista-item">
+                <strong>06 • Direção</strong>
+                Buscamos conhecer e praticar a vontade de Deus.
+            </div>
+        </div>
+    </div>
+    <span class="numero-slide">17</span>
+</section>
+
+<!-- SLIDE 18 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Questionário • Parte 1</div>
+
+        <h2>Vamos revisar o que aprendemos?</h2>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>01</strong>
+                Segundo Filipenses 2:5, qual sentimento deve existir em nós?
+            </div>
+
+            <div class="lista-item">
+                <strong>02</strong>
+                Por que a obediência começa no coração?
+            </div>
+
+            <div class="lista-item">
+                <strong>03</strong>
+                Qual é a relação entre humildade e obediência?
+            </div>
+
+            <div class="lista-item">
+                <strong>04</strong>
+                O que Jesus demonstrou ao assumir a forma de servo?
+            </div>
+
+            <div class="lista-item">
+                <strong>05</strong>
+                Por que obedecer pode exigir decisões difíceis?
+            </div>
+
+            <div class="lista-item">
+                <strong>06</strong>
+                O que significa renunciar ao pecado?
+            </div>
+        </div>
+
+        <p class="destaque">
+            Leia os textos bíblicos e procure responder com suas próprias palavras.
+        </p>
+    </div>
+    <span class="numero-slide">18</span>
+</section>
+
+<!-- SLIDE 19 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Questionário • Parte 2</div>
+
+        <h2>Aplicando o ensinamento</h2>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>07</strong>
+                Como Jesus demonstrou obediência ao Pai?
+            </div>
+
+            <div class="lista-item">
+                <strong>08</strong>
+                Como o compromisso com Cristo aparece na prática?
+            </div>
+
+            <div class="lista-item">
+                <strong>09</strong>
+                Como podemos demonstrar obediência na família e no trabalho?
+            </div>
+
+            <div class="lista-item">
+                <strong>10</strong>
+                Por que precisamos perseverar nas dificuldades?
+            </div>
+
+            <div class="lista-item">
+                <strong>11</strong>
+                Qual é a importância da Palavra para discernir a vontade de Deus?
+            </div>
+
+            <div class="lista-item">
+                <strong>12</strong>
+                O que Filipenses 2:8 ensina sobre a obediência de Cristo?
+            </div>
+        </div>
+
+        <p class="destaque">
+            A finalidade do estudo não é apenas responder perguntas,
+            mas permitir que a Palavra transforme nossa maneira de viver.
+        </p>
+    </div>
+    <span class="numero-slide">19</span>
+</section>
+
+<!-- SLIDE 20 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Reflexão pessoal</div>
+
+        <h2>Examinando a nossa obediência</h2>
+
+        <div class="lista">
+            <div class="lista-item">
+                <strong>01</strong>
+                Tenho colocado a vontade de Deus acima dos meus desejos?
+            </div>
+
+            <div class="lista-item">
+                <strong>02</strong>
+                Existe alguma orientação bíblica que conheço, mas não pratico?
+            </div>
+
+            <div class="lista-item">
+                <strong>03</strong>
+                Tenho demonstrado humildade em minhas atitudes?
+            </div>
+
+            <div class="lista-item">
+                <strong>04</strong>
+                Estou disposto a renunciar ao que desagrada ao Senhor?
+            </div>
+
+            <div class="lista-item">
+                <strong>05</strong>
+                Minha vida demonstra compromisso com Cristo?
+            </div>
+
+            <div class="lista-item">
+                <strong>06</strong>
+                Tenho permanecido fiel mesmo diante das dificuldades?
+            </div>
+        </div>
+
+        <p class="destaque">
+            A obediência precisa sair do campo das intenções
+            e alcançar a realidade da nossa vida.
+        </p>
+    </div>
+    <span class="numero-slide">20</span>
+</section>
+
+<!-- SLIDE 21 -->
+<section class="slide">
+    <div class="conteudo">
+        <div class="etiqueta">Oração e encerramento</div>
+
+        <h2>Uma vida entregue à vontade de Deus</h2>
+
+        <p>
+            Senhor nosso Deus e nosso Pai, ensina-nos a viver em obediência
+            à tua Palavra. Dá-nos um coração humilde, disposto a ouvir
+            tua voz e a praticar teus ensinamentos.
+        </p>
+
+        <p>
+            Ajuda-nos a abandonar o orgulho, renunciar ao pecado
+            e permanecer fiéis mesmo quando enfrentarmos dificuldades.
+            Que o exemplo de Jesus Cristo seja nossa referência
+            de humildade, amor e obediência.
+        </p>
+
+        <p>
+            Guia nossas decisões, transforma nossos pensamentos
+            e ensina-nos a colocar tua vontade acima dos nossos desejos.
+        </p>
+
+        <p>
+            Que nossa fé seja demonstrada por atitudes de amor,
+            serviço e fidelidade. Em nome de Jesus. Amém.
+        </p>
+
+        <div class="linha"></div>
+
+        <p class="frase-impacto">
+            A obediência que nos leva à vontade de Deus começa
+            quando deixamos de viver apenas segundo os nossos desejos
+            e escolhemos <span>seguir o exemplo de Jesus.</span>
+        </p>
+
+        <p class="referencia-principal">
+            FILIPENSES 2:5-8
+        </p>
+
+        <p class="assinatura">
+            Ministério Atalaia • Proclamando a Verdade. Formando Discípulos.
+        </p>
+    </div>
+    <span class="numero-slide">21</span>
+</section>
+
+<!-- CONTROLES -->
+
+<div class="controles">
+    <button id="anterior" type="button">← ANTERIOR</button>
+
+    <span class="contador" id="contador">01 / 21</span>
+
+    <button id="proximo" type="button">PRÓXIMO →</button>
+
+    <button id="telaCheia" type="button">⛶ TELA CHEIA</button>
+</div>
+
+<div class="progresso">
+    <div class="progresso-barra" id="barraProgresso"></div>
+</div>
+
+</main>
+
+<!-- POPUP BÍBLICO -->
+
+<div class="modal-biblia" id="modalBiblia" aria-hidden="true">
+    <div class="modal-conteudo" role="dialog" aria-modal="true">
+
+        <button class="modal-fechar" id="fecharModal" type="button" aria-label="Fechar">×</button>
+
+        <div class="marca" style="margin-bottom:12px">
+            Ministério Atalaia
+        </div>
+
+        <h2 id="tituloModal">Referência bíblica</h2>
+
+        <p id="versaoModal">Consulta bíblica</p>
+
+        <div class="modal-texto" id="textoModal">
+            Carregando passagem...
+        </div>
+
+        <h3 style="font-family:'Cormorant Garamond';color:#061f39;font-size:25px">
+            Orientação de leitura
+        </h3>
+
+        <div id="explicacaoModal"></div>
+
+        <a id="linkOnline"
+           class="modal-link"
+           href="https://www.bibliaonline.com.br/arc"
+           target="_blank"
+           rel="noopener noreferrer">
+            CONSULTAR BÍBLIA ONLINE ↗
+        </a>
+    </div>
+</div>
+
+<script>
+"use strict";
+
+/* =========================================
+   NAVEGAÇÃO
+========================================= */
+
+const slides = Array.from(document.querySelectorAll(".slide"));
+
+const anterior = document.getElementById("anterior");
+const proximo = document.getElementById("proximo");
+const contador = document.getElementById("contador");
+const barraProgresso = document.getElementById("barraProgresso");
+const telaCheia = document.getElementById("telaCheia");
+
+let slideAtual = 0;
+
+function mostrarSlide(indice) {
+    if (indice < 0 || indice >= slides.length) return;
+
+    slides.forEach((slide, i) => {
+        slide.classList.toggle("ativo", i === indice);
+    });
+
+    slideAtual = indice;
+
+    contador.textContent =
+        String(indice + 1).padStart(2, "0") +
+        " / " +
+        String(slides.length).padStart(2, "0");
+
+    barraProgresso.style.width =
+        ((indice + 1) / slides.length * 100) + "%";
+
+    anterior.disabled = indice === 0;
+    proximo.disabled = indice === slides.length - 1;
+}
+
+function irProximo() {
+    mostrarSlide(slideAtual + 1);
+}
+
+function irAnterior() {
+    mostrarSlide(slideAtual - 1);
+}
+
+anterior.addEventListener("click", irAnterior);
+proximo.addEventListener("click", irProximo);
+
+document.addEventListener("keydown", function(evento) {
+    if (modal.classList.contains("aberto")) {
+        if (evento.key === "Escape") fecharModalBiblia();
+        return;
+    }
+
+    if (
+        evento.key === "ArrowRight" ||
+        evento.key === " " ||
+        evento.key === "PageDown"
+    ) {
+        evento.preventDefault();
+        irProximo();
+    }
+
+    if (
+        evento.key === "ArrowLeft" ||
+        evento.key === "PageUp"
+    ) {
+        evento.preventDefault();
+        irAnterior();
+    }
+
+    if (evento.key === "Home") mostrarSlide(0);
+    if (evento.key === "End") mostrarSlide(slides.length - 1);
+});
+
+/* TELA CHEIA */
+
+telaCheia.addEventListener("click", async function() {
+    try {
+        if (!document.fullscreenElement) {
+            await document.documentElement.requestFullscreen();
+        } else {
+            await document.exitFullscreen();
+        }
+    } catch (erro) {
+        alert("Não foi possível ativar a tela cheia neste navegador.");
+    }
+});
+
+mostrarSlide(0);
+
+/* =========================================
+   CONSULTA BÍBLICA
+========================================= */
+
+const modal = document.getElementById("modalBiblia");
+const fecharModal = document.getElementById("fecharModal");
+
+const tituloModal = document.getElementById("tituloModal");
+const versaoModal = document.getElementById("versaoModal");
+const textoModal = document.getElementById("textoModal");
+const explicacaoModal = document.getElementById("explicacaoModal");
+const linkOnline = document.getElementById("linkOnline");
+
+const livros = {
+    "Gênesis":"genesis",
+    "Êxodo":"exodus",
+    "Levítico":"leviticus",
+    "Números":"numbers",
+    "Deuteronômio":"deuteronomy",
+    "Josué":"joshua",
+    "Juízes":"judges",
+    "Rute":"ruth",
+    "1 Samuel":"1-samuel",
+    "2 Samuel":"2-samuel",
+    "1 Reis":"1-kings",
+    "2 Reis":"2-kings",
+    "1 Crônicas":"1-chronicles",
+    "2 Crônicas":"2-chronicles",
+    "Esdras":"ezra",
+    "Neemias":"nehemiah",
+    "Ester":"esther",
+    "Jó":"job",
+    "Salmos":"psalms",
+    "Provérbios":"proverbs",
+    "Eclesiastes":"ecclesiastes",
+    "Cantares":"song-of-solomon",
+    "Isaías":"isaiah",
+    "Jeremias":"jeremiah",
+    "Lamentações":"lamentations",
+    "Ezequiel":"ezekiel",
+    "Daniel":"daniel",
+    "Oséias":"hosea",
+    "Joel":"joel",
+    "Amós":"amos",
+    "Obadias":"obadiah",
+    "Jonas":"jonah",
+    "Miqueias":"micah",
+    "Naum":"nahum",
+    "Habacuque":"habakkuk",
+    "Sofonias":"zephaniah",
+    "Ageu":"haggai",
+    "Zacarias":"zechariah",
+    "Malaquias":"malachi",
+    "Mateus":"matthew",
+    "Marcos":"mark",
+    "Lucas":"luke",
+    "João":"john",
+    "Atos":"acts",
+    "Romanos":"romans",
+    "1 Coríntios":"1-corinthians",
+    "2 Coríntios":"2-corinthians",
+    "Gálatas":"galatians",
+    "Efésios":"ephesians",
+    "Filipenses":"philippians",
+    "Colossenses":"colossians",
+    "1 Tessalonicenses":"1-thessalonians",
+    "2 Tessalonicenses":"2-thessalonians",
+    "1 Timóteo":"1-timothy",
+    "2 Timóteo":"2-timothy",
+    "Tito":"titus",
+    "Filemom":"philemon",
+    "Hebreus":"hebrews",
+    "Tiago":"james",
+    "1 Pedro":"1-peter",
+    "2 Pedro":"2-peter",
+    "1 João":"1-john",
+    "2 João":"2-john",
+    "3 João":"3-john",
+    "Judas":"jude",
+    "Apocalipse":"revelation"
+};
+
+const explicacoes = {
+    "Filipenses 2:5-8": `
+        <p>Paulo apresenta Cristo como exemplo de humildade. Jesus assumiu a forma de servo e foi obediente até à morte de cruz.</p>
+        <p><strong>Aplicação:</strong> o discípulo é chamado a desenvolver humildade e disposição para obedecer a Deus.</p>
+    `,
+
+    "Filipenses 2:5": `
+        <p>O versículo orienta os cristãos a terem o mesmo sentimento que houve em Cristo Jesus. O contexto apresenta humildade, serviço e consideração pelo próximo.</p>
+        <p><strong>Aplicação:</strong> nossos pensamentos e atitudes devem ser orientados pelo exemplo de Jesus.</p>
+    `,
+
+    "Filipenses 2:7": `
+        <p>O texto apresenta a atitude de Cristo ao assumir a forma de servo e tornar-se semelhante aos homens.</p>
+        <p><strong>Aplicação:</strong> a humildade deve aparecer no modo como servimos e tratamos as pessoas.</p>
+    `,
+
+    "Filipenses 2:8": `
+        <p>Paulo destaca que Jesus se humilhou e foi obediente até à morte de cruz.</p>
+        <p><strong>Aplicação:</strong> a obediência a Deus precisa ser demonstrada por atitudes concretas.</p>
+    `,
+
+    "Romanos 12:1-2": `
+        <p>Paulo ensina que a vida cristã envolve entregar a própria vida a Deus e permitir que a mente seja transformada. Essa renovação ajuda o cristão a discernir a vontade divina.</p>
+        <p><strong>Aplicação:</strong> a submissão a Deus envolve nossas escolhas, pensamentos e atitudes diárias.</p>
+    `,
+
+    "Tiago 1:22": `
+        <p>Tiago ensina que a Palavra precisa ser praticada, e não apenas ouvida.</p>
+        <p><strong>Aplicação:</strong> o conhecimento bíblico deve produzir transformação na conduta.</p>
+    `,
+
+    "Tiago 4:6": `
+        <p>O texto contrasta a soberba com a humildade e declara que Deus concede graça aos humildes.</p>
+        <p><strong>Aplicação:</strong> devemos reconhecer nossa dependência de Deus.</p>
+    `,
+
+    "João 14:15": `
+        <p>Jesus relaciona o amor a ele à guarda de seus mandamentos.</p>
+        <p><strong>Aplicação:</strong> demonstramos nosso amor a Cristo quando praticamos seus ensinamentos.</p>
+    `,
+
+    "João 6:38": `
+        <p>Jesus declara que veio do céu para fazer a vontade daquele que o enviou.</p>
+        <p><strong>Aplicação:</strong> o propósito de Deus deve orientar nossa vida.</p>
+    `,
+
+    "Hebreus 5:8-9": `
+        <p>O texto apresenta a obediência de Cristo em meio ao sofrimento e sua obra como Salvador.</p>
+        <p><strong>Aplicação:</strong> a fidelidade a Deus deve permanecer mesmo diante das dificuldades.</p>
+    `,
+
+    "1 Samuel 15:22-23": `
+        <p>Samuel confronta Saul e ensina que obedecer à Palavra do Senhor é mais importante do que oferecer sacrifícios enquanto se mantém em desobediência.</p>
+        <p><strong>Aplicação:</strong> práticas religiosas não substituem a obediência a Deus.</p>
+    `,
+
+    "Gálatas 6:9": `
+        <p>Paulo encoraja os cristãos a não se cansarem de fazer o bem, lembrando que existe uma colheita no tempo próprio.</p>
+        <p><strong>Aplicação:</strong> devemos perseverar na prática do bem.</p>
+    `,
+
+    "João 13:1-17": `
+        <p>Jesus lava os pés dos discípulos e apresenta um exemplo de serviço humilde.</p>
+        <p><strong>Aplicação:</strong> seguir a Cristo envolve disposição para servir.</p>
+    `,
+
+    "Mateus 20:26-28": `
+        <p>Jesus ensina que a grandeza entre seus discípulos está relacionada ao serviço, e apresenta sua própria missão como exemplo.</p>
+        <p><strong>Aplicação:</strong> a liderança cristã deve ser marcada pelo serviço.</p>
+    `
+};
+
+function interpretar(referencia) {
+    const texto = referencia.trim();
+
+    const resultado = texto.match(
+        /^(.+?)\s+(\d+)(?::(\d+)(?:[-–](\d+))?)?$/
+    );
+
+    if (!resultado) return null;
+
+    const nomeLivro = resultado[1].trim();
+
+    if (!livros[nomeLivro]) return null;
+
+    return {
+        livro: nomeLivro,
+        slug: livros[nomeLivro],
+        capitulo: resultado[2],
+        versiculo: resultado[3] || "",
+        final: resultado[4] || "",
+        referencia: texto
+    };
+}
+
+function abrirModalBiblia() {
+    modal.classList.add("aberto");
+    modal.setAttribute("aria-hidden", "false");
+}
+
+function fecharModalBiblia() {
+    modal.classList.remove("aberto");
+    modal.setAttribute("aria-hidden", "true");
+}
+
+async function consultarBiblia(referencia) {
+    const dados = interpretar(referencia);
+
+    if (!dados) {
+        alert("Referência bíblica inválida: " + referencia);
+        return;
+    }
+
+    abrirModalBiblia();
+
+    tituloModal.textContent = dados.referencia;
+    versaoModal.textContent = "Carregando texto bíblico...";
+    textoModal.textContent = "Consultando passagem...";
+    explicacaoModal.innerHTML = "";
+
+    linkOnline.href = "https://www.bibliaonline.com.br/arc";
+
+    explicacaoModal.innerHTML = explicacoes[referencia] || `
+        <p>Leia a passagem em seu contexto, observando os versículos anteriores e posteriores.</p>
+        <p><strong>Orientação:</strong> considere o propósito do autor e a relação do texto com o tema da obediência.</p>
+    `;
+
+    try {
+        let endpoint =
+            "https://api.midvash.com/v1/alm1911/" +
+            dados.slug + "/" +
+            dados.capitulo;
+
+        if (dados.versiculo) {
+            endpoint += "/" + dados.versiculo;
+
+            if (dados.final) {
+                endpoint += "-" + dados.final;
+            }
+        }
+
+        const resposta = await fetch(endpoint);
+
+        if (!resposta.ok) {
+            throw new Error("Consulta indisponível.");
+        }
+
+        const resultado = await resposta.json();
+
+        if (!resultado.data || !resultado.data.text) {
+            throw new Error("Texto não encontrado.");
+        }
+
+        textoModal.textContent = resultado.data.text;
+        versaoModal.textContent = "Almeida 1911 • Texto histórico de consulta";
+
+    } catch (erro) {
+        textoModal.textContent =
+            "Não foi possível carregar o texto automaticamente. " +
+            "Consulte a passagem pelo botão abaixo.";
+
+        versaoModal.textContent = "Consulta bíblica online";
+    }
+}
+
+/* LINKS DOS SLIDES */
+
+document.querySelectorAll(".ref").forEach(function(botao) {
+    botao.addEventListener("click", function() {
+        consultarBiblia(botao.dataset.ref);
+    });
+});
+
+/* FECHAMENTO DO POPUP */
+
+fecharModal.addEventListener("click", fecharModalBiblia);
+
+modal.addEventListener("click", function(evento) {
+    if (evento.target === modal) {
+        fecharModalBiblia();
+    }
+});
+
+</script>
+
+<a href="./02roteiro.html" target="_blank" rel="noopener noreferrer"
+   style="
+   position:fixed;
+   right:15px;
+   bottom:15px;
+   z-index:999999;
+   display:flex;
+   align-items:center;
+   justify-content:center;
+   width:32px;
+   height:32px;
+   border-radius:50%;
+   background:#061f39;
+   border:1px solid #c9a45c;
+   color:#c9a45c;
+   text-decoration:none;
+   font:12px Arial;
+   opacity:.65;
+   ">
+   F2
+</a>
+
+</body>
+</html>
